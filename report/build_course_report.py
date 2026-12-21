@@ -242,12 +242,12 @@ def build():
         font_size=9.5,
     )
     add_body(doc, "图 2 是可视化大屏的总览截图。成交金额、订单数、用户数、客单价等指标与 Spark SQL 结果逐一对应。")
-    add_figure(doc, SHOTS / "overview.png", "图 2　Book Pulse 数据大屏总览", 15.0)
+    add_figure(doc, SHOTS / "overview_light.png", "图 2　Book Pulse 数据大屏总览", 15.0)
 
     add_sub(doc, "5.1 品类与价格")
     add_body(doc, "按成交额统计，综合、Nonfiction、互动三个品类排名前三，成交额分别约为 £79,849.94、£61,995.95、£50,975.16。价格带方面，£40 以上图书贡献 £769,448.01，占全部成交额约 55.9%；£20～40 贡献 £471,488.75，低于 £20 贡献 £135,615.64。")
     add_body(doc, "该结果说明在高价书占比较高的品类结构中，客单价对总收入的影响很直接。但需要注意，行为事件是模拟生成的，价格与销量的关系被生成规则影响，不能直接当作真实市场结论。")
-    add_figure(doc, SHOTS / "category3.png", "图 3　品类成交额、价格带与评分分布", 15.0)
+    add_figure(doc, SHOTS / "category_light2.png", "图 3　品类成交额、价格带与评分分布", 15.0)
 
     add_sub(doc, "5.2 月度趋势与渠道")
     add_body(doc, "月度成交额在 1～11 月大致保持 10.9 万～12.7 万英镑，12 月因数据只到 12 月 15 日，金额为 £56,187.15，属于未完整月份。渠道方面，web 占 47.90%，app 占 44.17%，store 占 7.93%，线上渠道合计超过 92%。")
@@ -267,7 +267,7 @@ def build():
 
     add_sub(doc, "5.3 畅销书 TOP 20")
     add_body(doc, "畅销书榜按成交额排序，排名前五的是 Silence in the Dark (Logan Point #4)、Suzie Snowflake: One beautiful flake (a self-esteem story)、Catastrophic Happiness: Finding Joy in Childhood's Messy Years、The Grownup、Amid the Chaos。图书书名和品类来自真实抓取元数据，销量和成交额来自模拟事件。")
-    add_figure(doc, SHOTS / "ranking_top.png", "图 4　畅销书 TOP 20", 15.0)
+    add_figure(doc, SHOTS / "ranking_light.png", "图 4　畅销书 TOP 20", 15.0)
 
     # ---------------------------------------------------------------
     add_h1(doc, "六、Spark MLlib 用户分群")
@@ -299,12 +299,12 @@ def build():
         caption="表 9　RFM 四类用户结果",
         font_size=9.0,
     )
-    add_figure(doc, SHOTS / "users3.png", "图 5　用户分群与消费贡献", 15.0)
+    add_figure(doc, SHOTS / "users_light2.png", "图 5　用户分群与消费贡献", 15.0)
     add_body(doc, "从运营角度，高价值用户应做会员维护和专属推荐；活跃用户可通过提升购买频次向高价值迁移；低价值用户可通过低价品类和优惠券提升；流失风险用户适合做召回。上述建议基于模拟数据，真实业务中还需要结合利润、退货率和生命周期价值进一步验证。")
 
     # ---------------------------------------------------------------
     add_h1(doc, "七、可视化平台")
-    add_body(doc, "前端使用 Vue 3 做数据驱动，ECharts 5.5 做图表渲染，所有依赖文件放在 vendor 目录中，不依赖外部 CDN。页面使用 CSS 自定义深色数据大屏风格，桌面端采用左侧导航 + 主内容区，移动端隐藏侧边栏并单列显示。")
+    add_body(doc, "前端使用 Vue 3 做数据驱动，ECharts 5.5 做图表渲染，所有依赖文件放在 vendor 目录中，不依赖外部 CDN。页面采用暖白底色、分段主题色块和轻阴影卡片：总览用米白，趋势区用浅蓝，品类区用浅绿，用户区用浅紫，榜单用白底表格，结论区用暖陶色，避免全篇单一深色。桌面端采用左侧导航 + 主内容区，移动端隐藏侧边栏并单列显示。")
     add_table(
         doc,
         ["页面模块", "内容"],

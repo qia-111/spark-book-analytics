@@ -1,8 +1,8 @@
 const { createApp, nextTick } = Vue;
 
-const COLORS = ['#62e6d2', '#65a8ff', '#f2c16d', '#ff8395', '#b997ff', '#87e08d'];
-const TEXT = '#9fb0c8';
-const GRID = 'rgba(147, 170, 201, .12)';
+const COLORS = ['#2f8f83', '#4b7fac', '#d39a43', '#c56b61', '#8b76b3', '#7e9c55'];
+const TEXT = '#5e6b77';
+const GRID = 'rgba(31, 41, 55, .10)';
 
 const app = createApp({
   data() {
@@ -113,10 +113,10 @@ const app = createApp({
     baseOption() {
       return {
         backgroundColor: 'transparent',
-        textStyle: { color: TEXT, fontFamily: 'Manrope, Segoe UI, Microsoft YaHei' },
+        textStyle: { color: TEXT, fontFamily: 'Segoe UI, Microsoft YaHei' },
         tooltip: {
-          backgroundColor: '#0b1324', borderColor: 'rgba(98, 230, 210, .25)',
-          textStyle: { color: '#e7eef8', fontSize: 12 },
+          backgroundColor: '#fffdf8', borderColor: '#e2dacb',
+          textStyle: { color: '#26323a', fontSize: 12 },
         },
         grid: { left: 42, right: 18, top: 26, bottom: 28, containLabel: true },
       };
@@ -141,8 +141,8 @@ const app = createApp({
           { type: 'value', name: '人', nameTextStyle: { color: TEXT, fontSize: 9 }, splitLine: { show: false }, axisLabel: { color: TEXT, fontSize: 9 } },
         ],
         series: [
-          { name: '成交额', type: 'bar', data: d.trend.map(x => x.revenue), barWidth: '42%', itemStyle: { borderRadius: [4, 4, 0, 0], color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: '#65a8ff' }, { offset: 1, color: 'rgba(101,168,255,.22)' }]) } },
-          { name: '购买用户', type: 'line', yAxisIndex: 1, smooth: true, symbolSize: 5, data: d.trend.map(x => x.buyers), lineStyle: { color: '#62e6d2', width: 2.5 }, itemStyle: { color: '#62e6d2' } },
+          { name: '成交额', type: 'bar', data: d.trend.map(x => x.revenue), barWidth: '42%', itemStyle: { borderRadius: [4, 4, 0, 0], color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: '#4b7fac' }, { offset: 1, color: 'rgba(75,127,172,.28)' }]) } },
+          { name: '购买用户', type: 'line', yAxisIndex: 1, smooth: true, symbolSize: 5, data: d.trend.map(x => x.buyers), lineStyle: { color: '#2f8f83', width: 2.5 }, itemStyle: { color: '#2f8f83' } },
         ],
       });
     },
@@ -152,10 +152,10 @@ const app = createApp({
         legend: { bottom: 0, textStyle: { color: TEXT, fontSize: 10 }, itemWidth: 8, itemHeight: 8 },
         series: [{
           type: 'pie', radius: ['48%', '72%'], center: ['50%', '46%'],
-          label: { color: '#dbe7f5', fontSize: 10, formatter: '{b}\n{d}%' },
-          labelLine: { length: 8, length2: 8, lineStyle: { color: 'rgba(147,170,201,.35)' } },
+          label: { color: '#3f4c57', fontSize: 10, formatter: '{b}\n{d}%' },
+          labelLine: { length: 8, length2: 8, lineStyle: { color: 'rgba(31,41,55,.25)' } },
           data: d.channel.map(x => ({ name: x.channel.toUpperCase(), value: x.revenue })),
-          itemStyle: { borderColor: '#11182b', borderWidth: 2 },
+          itemStyle: { borderColor: '#ffffff', borderWidth: 2 },
           color: COLORS,
         }],
       });
@@ -166,9 +166,9 @@ const app = createApp({
         ...this.baseOption(),
         grid: { left: 92, right: 22, top: 12, bottom: 18, containLabel: true },
         xAxis: { type: 'value', axisLabel: { color: TEXT, fontSize: 9, formatter: v => '£' + (v / 1000) + 'k' }, splitLine: { lineStyle: { color: GRID } } },
-        yAxis: { type: 'category', data: rows.map(x => x.category), axisLabel: { color: '#c6d3e3', fontSize: 9.5 }, axisLine: { show: false }, axisTick: { show: false } },
+        yAxis: { type: 'category', data: rows.map(x => x.category), axisLabel: { color: '#4b5864', fontSize: 9.5 }, axisLine: { show: false }, axisTick: { show: false } },
         grid: { left: 115, right: 18, top: 10, bottom: 18, containLabel: true },
-        series: [{ type: 'bar', data: rows.map(x => x.revenue), barWidth: '52%', itemStyle: { borderRadius: [0, 4, 4, 0], color: new echarts.graphic.LinearGradient(1, 0, 0, 0, [{ offset: 0, color: '#62e6d2' }, { offset: 1, color: 'rgba(62,120,190,.45)' }]) } }],
+        series: [{ type: 'bar', data: rows.map(x => x.revenue), barWidth: '52%', itemStyle: { borderRadius: [0, 4, 4, 0], color: new echarts.graphic.LinearGradient(1, 0, 0, 0, [{ offset: 0, color: '#2f8f83' }, { offset: 1, color: 'rgba(75,127,172,.35)' }]) } }],
       });
     },
     makePrice(d) {
@@ -179,8 +179,8 @@ const app = createApp({
           type: 'pie', radius: ['45%', '70%'], center: ['50%', '44%'],
           label: { color: TEXT, fontSize: 9, formatter: '{d}%' },
           data: d.price.map(x => ({ name: x.price_band, value: x.revenue })),
-          itemStyle: { borderColor: '#11182b', borderWidth: 2 },
-          color: ['#62e6d2', '#65a8ff', '#f2c16d'],
+          itemStyle: { borderColor: '#ffffff', borderWidth: 2 },
+          color: ['#2f8f83', '#4b7fac', '#d39a43'],
         }],
       });
     },
@@ -193,7 +193,7 @@ const app = createApp({
         yAxis: { type: 'value', splitLine: { lineStyle: { color: GRID } }, axisLabel: { color: TEXT, fontSize: 9 } },
         series: [{
           type: 'bar', data: rows.map(x => x.book_count), barWidth: '45%',
-          itemStyle: { borderRadius: [4, 4, 0, 0], color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: '#f2c16d' }, { offset: 1, color: 'rgba(242,193,109,.25)' }]) },
+          itemStyle: { borderRadius: [4, 4, 0, 0], color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: '#d39a43' }, { offset: 1, color: 'rgba(211,154,67,.25)' }]) },
         }],
       });
     },
@@ -209,8 +209,8 @@ const app = createApp({
           { type: 'value', name: '£', nameTextStyle: { color: TEXT, fontSize: 9 }, splitLine: { show: false }, axisLabel: { color: TEXT, fontSize: 9 } },
         ],
         series: [
-          { name: '用户数', type: 'bar', data: rows.map(x => x.users), barWidth: '38%', itemStyle: { borderRadius: [4, 4, 0, 0], color: '#65a8ff' } },
-          { name: '客单价', type: 'line', yAxisIndex: 1, smooth: true, symbolSize: 5, data: rows.map(x => x.avg_monetary), lineStyle: { color: '#f2c16d', width: 2.5 }, itemStyle: { color: '#f2c16d' } },
+          { name: '用户数', type: 'bar', data: rows.map(x => x.users), barWidth: '38%', itemStyle: { borderRadius: [4, 4, 0, 0], color: '#4b7fac' } },
+          { name: '客单价', type: 'line', yAxisIndex: 1, smooth: true, symbolSize: 5, data: rows.map(x => x.avg_monetary), lineStyle: { color: '#c58b28', width: 2.5 }, itemStyle: { color: '#c58b28' } },
         ],
       });
     },

@@ -54,7 +54,7 @@
       <div v-if="loading" class="loading">正在加载 Spark 分析结果…</div>
       <div v-else-if="error" class="loading error">{{ error }}</div>
       <template v-else>
-        <section id="overview" class="section">
+        <section id="overview" class="section section--overview">
           <div class="section-head">
             <div>
               <div class="section-index">01 / OVERVIEW</div>
@@ -86,7 +86,7 @@
           </div>
         </section>
 
-        <section id="trend" class="section">
+        <section id="trend" class="section section--trend">
           <div class="section-head">
             <div>
               <div class="section-index">02 / SALES TREND</div>
@@ -106,7 +106,7 @@
           </div>
         </section>
 
-        <section id="category" class="section">
+        <section id="category" class="section section--category">
           <div class="section-head">
             <div>
               <div class="section-index">03 / CATEGORY & PRICE</div>
@@ -130,7 +130,7 @@
           </div>
         </section>
 
-        <section id="users" class="section">
+        <section id="users" class="section section--users">
           <div class="section-head">
             <div>
               <div class="section-index">04 / USER SEGMENTS</div>
@@ -156,7 +156,7 @@
           </div>
         </section>
 
-        <section id="ranking" class="section">
+        <section id="ranking" class="section section--ranking">
           <div class="section-head">
             <div>
               <div class="section-index">05 / BESTSELLERS</div>
@@ -185,7 +185,7 @@
           </div>
         </section>
 
-        <section id="search" class="section">
+        <section id="search" class="section section--search">
           <div class="section-head">
             <div>
               <div class="section-index">06 / BOOK EXPLORER</div>
@@ -219,7 +219,7 @@
           </div>
         </section>
 
-        <section id="insights" class="section">
+        <section id="insights" class="section section--insights">
           <div class="section-head">
             <div>
               <div class="section-index">07 / TAKEAWAYS</div>
