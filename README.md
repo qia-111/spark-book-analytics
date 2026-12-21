@@ -116,7 +116,7 @@ git push
 
 ## 课程设计报告
 
-见 `report/构建LLM学习报告...` 之外的本项目报告文件：
+报告文件：
 
 - `report/课程设计报告-基于Spark的图书数据分析平台.docx`
 - `report/课程设计报告-基于Spark的图书数据分析平台.pdf`
