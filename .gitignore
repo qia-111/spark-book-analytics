@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Spark / generated warehouse (reproducible from raw data)
+data/warehouse/
+spark-warehouse/
+*.log
+
+# local / IDE
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# duplicated local preview data (web/data is the source used by the static site)
+web/public/

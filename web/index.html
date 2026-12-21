@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Pulse · 图书销售与阅读行为分析</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">BP</div>
+        <div>
+          <div class="brand-name">Book Pulse</div>
+          <div class="brand-sub">图书数据实验室</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#overview" class="active"><span>01</span>总览</a>
+        <a href="#trend"><span>02</span>销售趋势</a>
+        <a href="#category"><span>03</span>品类与价格</a>
+        <a href="#users"><span>04</span>用户分群</a>
+        <a href="#ranking"><span>05</span>畅销榜</a>
+        <a href="#search"><span>06</span>图书检索</a>
+        <a href="#insights"><span>07</span>分析结论</a>
+      </nav>
+      <div class="side-note">
+        <div class="dot"></div>
+        <div>
+          <b>Spark 离线计算</b><br>
+          <span>PySpark 3.5.3 · 100,000 事件</span>
+        </div>
+      </div>
+      <div class="side-foot">
+        数据说明：图书元数据来自 books.toscrape.com；交易与借阅事件为课程设计模拟数据。
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">BIG DATA COURSE PROJECT · 2026</div>
+          <h1>图书销售与阅读行为分析</h1>
+          <p>从 1,000 本真实图书、100,000 条行为事件，到可读的经营洞察。</p>
+        </div>
+        <div class="top-meta">
+          <span class="pill">Spark SQL</span>
+          <span class="pill">MLlib KMeans</span>
+          <span class="pill">静态可视化</span>
+        </div>
+      </header>
+
+      <div v-if="loading" class="loading">正在加载 Spark 分析结果…</div>
+      <div v-else-if="error" class="loading error">{{ error }}</div>
+      <template v-else>
+        <section id="overview" class="section">
+          <div class="section-head">
+            <div>
+              <div class="section-index">01 / OVERVIEW</div>
+              <h2>一眼看懂这盘图书生意</h2>
+            </div>
+            <div class="section-note">数据截至 2026-12-15 · 金额单位：英镑（£）</div>
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi" v-for="k in kpis" :key="k.label">
+              <div class="kpi-label">{{ k.label }}</div>
+              <div class="kpi-value">{{ k.value }}</div>
+              <div class="kpi-hint">{{ k.hint }}</div>
+            </div>
+          </div>
+          <div class="hero-strip">
+            <div class="hero-copy">
+              <div class="quote-mark">“</div>
+              <p>数据不是目的，<em>看懂用户为什么买</em>才是。</p>
+              <span>从书名、品类、价格到购买频次，把 100,000 条行为事件，变成可以行动的经营判断。</span>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-number">{{ money(overview.total_revenue) }}</div>
+              <div class="hero-label">累计成交金额</div>
+              <div class="hero-split">
+                <span>{{ num(overview.total_orders) }} 笔订单</span>
+                <span>{{ num(overview.total_units) }} 本图书</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="trend" class="section">
+          <div class="section-head">
+            <div>
+              <div class="section-index">02 / SALES TREND</div>
+              <h2>钱在什么时候进来？</h2>
+            </div>
+            <div class="section-note">月度成交额与购买用户数</div>
+          </div>
+          <div class="chart-row">
+            <div class="panel chart-panel wide">
+              <div class="panel-head"><span>月度成交额 / 购买用户</span><span class="legend-note">柱：成交额 · 线：购买用户</span></div>
+              <div id="trendChart" class="chart tall"></div>
+            </div>
+            <div class="panel chart-panel">
+              <div class="panel-head"><span>渠道贡献</span><span class="legend-note">按成交额</span></div>
+              <div id="channelChart" class="chart tall"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="category" class="section">
+          <div class="section-head">
+            <div>
+              <div class="section-index">03 / CATEGORY & PRICE</div>
+              <h2>哪些书撑起了收入？</h2>
+            </div>
+            <div class="section-note">品类收入 TOP 12 · 价格带 · 评分分布</div>
+          </div>
+          <div class="chart-row three">
+            <div class="panel chart-panel wide">
+              <div class="panel-head"><span>品类成交额 TOP 12</span><span class="legend-note">£</span></div>
+              <div id="categoryChart" class="chart"></div>
+            </div>
+            <div class="panel chart-panel">
+              <div class="panel-head"><span>价格带收入</span><span class="legend-note">£20 / £40 分段</span></div>
+              <div id="priceChart" class="chart"></div>
+            </div>
+            <div class="panel chart-panel">
+              <div class="panel-head"><span>评分分布</span><span class="legend-note">图书数量</span></div>
+              <div id="ratingChart" class="chart"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="users" class="section">
+          <div class="section-head">
+            <div>
+              <div class="section-index">04 / USER SEGMENTS</div>
+              <h2>用户不是一整块，而是四种人</h2>
+            </div>
+            <div class="section-note">Spark MLlib KMeans · k=4 · silhouette={{ rfm.silhouette }}</div>
+          </div>
+          <div class="rfm-layout">
+            <div class="rfm-cards">
+              <div class="rfm-card" v-for="(c, i) in rfm.clusters" :key="c.cluster">
+                <div class="rfm-top"><span class="rfm-dot" :style="{ background: rfmColors[i % rfmColors.length] }"></span>{{ c.name }}</div>
+                <div class="rfm-users">{{ num(c.users) }}<small> 人</small></div>
+                <div class="rfm-sub">客单价 {{ money(c.avg_monetary) }} · {{ c.avg_frequency }} 次</div>
+              </div>
+            </div>
+            <div class="panel chart-panel wide">
+              <div class="panel-head"><span>分群人数与消费贡献</span><span class="legend-note">柱：用户数 · 线：客单价</span></div>
+              <div id="rfmChart" class="chart"></div>
+            </div>
+          </div>
+          <div class="insight-line">
+            <b>读法：</b>高价值用户人数不多，但客单和频次都高；流失风险用户最近一次购买距今较久，适合做召回。
+          </div>
+        </section>
+
+        <section id="ranking" class="section">
+          <div class="section-head">
+            <div>
+              <div class="section-index">05 / BESTSELLERS</div>
+              <h2>畅销书 TOP 20</h2>
+            </div>
+            <div class="section-note">按成交额排序 · 真实书名来自抓取数据</div>
+          </div>
+          <div class="panel table-panel">
+            <table>
+              <thead>
+                <tr><th>#</th><th>书名</th><th>品类</th><th>价格</th><th>评分</th><th>订单</th><th>销量</th><th>成交额</th></tr>
+              </thead>
+              <tbody>
+                <tr v-for="(b, i) in topBooks" :key="b.book_id">
+                  <td><span class="rank" :class="{ top: i < 3 }">{{ String(i + 1).padStart(2, '0') }}</span></td>
+                  <td class="book-title">{{ b.title }}</td>
+                  <td><span class="tag">{{ b.category }}</span></td>
+                  <td>{{ money(b.price_gbp) }}</td>
+                  <td><span class="stars">{{ '★'.repeat(Math.round(b.rating)) }}{{ '☆'.repeat(5 - Math.round(b.rating)) }}</span></td>
+                  <td>{{ num(b.orders) }}</td>
+                  <td>{{ num(b.units) }}</td>
+                  <td class="strong">{{ money(b.revenue) }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="search" class="section">
+          <div class="section-head">
+            <div>
+              <div class="section-index">06 / BOOK EXPLORER</div>
+              <h2>翻一翻这 1,000 本书</h2>
+            </div>
+            <div class="section-note">按书名或品类筛选，最多显示 40 条</div>
+          </div>
+          <div class="panel table-panel">
+            <div class="filters">
+              <input v-model.trim="query" placeholder="搜索书名，例如：The / History / Python">
+              <select v-model="categoryFilter">
+                <option value="">全部品类（{{ categories.length }}）</option>
+                <option v-for="c in categories" :key="c" :value="c">{{ c }}</option>
+              </select>
+              <span class="count">{{ filteredBooks.length }} 本匹配</span>
+            </div>
+            <table>
+              <thead><tr><th>ID</th><th>书名</th><th>品类</th><th>价格</th><th>评分</th><th>库存</th><th>价格带</th></tr></thead>
+              <tbody>
+                <tr v-for="b in filteredBooks" :key="b.book_id">
+                  <td>{{ b.book_id }}</td>
+                  <td class="book-title">{{ b.title }}</td>
+                  <td><span class="tag">{{ b.category }}</span></td>
+                  <td>{{ money(b.price_gbp) }}</td>
+                  <td><span class="stars">{{ '★'.repeat(Math.round(b.rating)) }}{{ '☆'.repeat(5 - Math.round(b.rating)) }}</span></td>
+                  <td>{{ b.stock }}</td>
+                  <td>{{ b.price_band }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="insights" class="section">
+          <div class="section-head">
+            <div>
+              <div class="section-index">07 / TAKEAWAYS</div>
+              <h2>如果只记住三句话</h2>
+            </div>
+            <div class="section-note">从数据出发，而不是从感觉出发</div>
+          </div>
+          <div class="takeaway-grid">
+            <div class="takeaway">
+              <div class="takeaway-num">01</div>
+              <h3>品类集中度</h3>
+              <p>{{ insights.topCategory }} 贡献了 {{ insights.topCategoryShare }}% 的成交额。资源应该先向头部品类倾斜，但也要防止单一品类依赖。</p>
+            </div>
+            <div class="takeaway">
+              <div class="takeaway-num">02</div>
+              <h3>价格带策略</h3>
+              <p>{{ insights.topPriceBand }} 是收入最高的价格带；高价书贡献收入，但需搭配评分与库存做精细运营。</p>
+            </div>
+            <div class="takeaway">
+              <div class="takeaway-num">03</div>
+              <h3>用户价值</h3>
+              <p>高价值用户 {{ insights.highValueUsers }} 人，贡献 {{ insights.highValueShare }}% 的成交额；流失风险用户 {{ insights.riskUsers }} 人，值得单独召回。</p>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <span>Book Pulse · 大数据课程设计</span>
+          <span>数据源：books.toscrape.com + 模拟行为事件 · Spark 3.5.3 / PySpark</span>
+        </footer>
+      </template>
+    </main>
+  </div>
+  <script src="./vendor/vue.global.prod.js"></script>
+  <script src="./vendor/echarts.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

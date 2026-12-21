@@ -1,0 +1,2001 @@
+﻿user_id,favorite_categories,activity,price_sensitivity,register_date
+1,"['Philosophy', 'Romance']",0.3643,0.3025,2026-02-07 00:00:00
+2,"['Food and Drink', 'Humor']",0.2336,0.6437,2026-03-06 00:00:00
+3,"['Sequential Art', 'Short Stories', 'Art']",0.1551,0.8227,2026-01-14 00:00:00
+4,"['Horror', 'Fiction']",0.3825,0.5756,2025-06-14 00:00:00
+5,"['History', 'Christian Fiction', 'Business']",0.1117,0.7602,2025-06-30 00:00:00
+6,"['Sequential Art', 'Romance']",0.211,0.3599,2026-01-28 00:00:00
+7,"['Academic', 'Science Fiction', 'Young Adult']",0.098,0.3118,2025-08-13 00:00:00
+8,"['Historical Fiction', 'Poetry']",0.0566,0.6474,2025-10-20 00:00:00
+9,"['Add a comment', 'Default', 'Novels']",0.5568,0.2466,2026-02-12 00:00:00
+10,"['Default', 'Sports and Games']",0.1602,0.8512,2025-12-16 00:00:00
+11,"['Fantasy', 'Christian']",0.1739,0.6008,2026-03-09 00:00:00
+12,"['Politics', 'Humor']",0.2554,0.2701,2025-10-12 00:00:00
+13,"['Biography', 'Fantasy']",0.3648,0.823,2025-08-18 00:00:00
+14,"['History', 'Religion', 'Romance']",0.4074,0.6634,2025-06-29 00:00:00
+15,"['Short Stories', 'History', 'Christian']",0.1853,0.7199,2025-12-06 00:00:00
+16,"['Romance', 'Historical']",0.4285,0.6701,2025-06-13 00:00:00
+17,"['Christian', 'Default', 'Thriller']",0.096,0.5858,2025-10-19 00:00:00
+18,"['Art', 'Cultural', 'Autobiography']",0.6159,0.4653,2025-10-26 00:00:00
+19,"['Sequential Art', 'Historical Fiction', 'Humor']",0.4438,0.2869,2025-12-17 00:00:00
+20,"['Biography', 'Crime', 'Cultural']",0.3341,0.2299,2026-01-05 00:00:00
+21,"['Young Adult', 'New Adult']",0.2151,0.4327,2025-12-04 00:00:00
+22,"['Crime', 'Spirituality', 'Young Adult']",0.3218,0.7989,2025-07-20 00:00:00
+23,"['Sports and Games', 'Classics', 'Short Stories']",0.5097,0.2756,2026-01-07 00:00:00
+24,"['Food and Drink', 'Crime', 'Academic']",0.5299,0.6795,2025-08-12 00:00:00
+25,"['Adult Fiction', 'Christian Fiction', 'Sequential Art']",0.3621,0.2111,2025-07-23 00:00:00
+26,"['Business', 'Cultural']",0.0535,0.3598,2025-12-21 00:00:00
+27,"['Psychology', 'Add a comment', 'Science']",0.2272,0.4408,2025-07-10 00:00:00
+28,"['Poetry', 'Humor']",0.2599,0.7072,2026-03-14 00:00:00
+29,"['Psychology', 'Biography', 'Childrens']",0.7102,0.5739,2025-12-08 00:00:00
+30,"['Academic', 'Poetry', 'Self Help']",0.1812,0.8942,2026-02-04 00:00:00
+31,"['Default', 'Historical', 'Nonfiction']",0.6646,0.3983,2025-08-20 00:00:00
+32,"['Womens Fiction', 'Romance']",0.6953,0.8597,2026-01-31 00:00:00
+33,"['Thriller', 'Erotica']",0.4252,0.2924,2025-11-10 00:00:00
+34,"['Adult Fiction', 'Politics']",0.1268,0.4544,2025-07-23 00:00:00
+35,"['Humor', 'Religion', 'Spirituality']",0.1329,0.657,2026-03-12 00:00:00
+36,"['Adult Fiction', 'Cultural']",0.2075,0.9399,2025-09-21 00:00:00
+37,"['Autobiography', 'Sequential Art', 'Short Stories']",0.1031,0.8232,2026-01-08 00:00:00
+38,"['Mystery', 'Self Help']",0.512,0.4132,2025-11-02 00:00:00
+39,"['Historical Fiction', 'Business']",0.5061,0.462,2025-10-09 00:00:00
+40,"['Politics', 'Christian']",0.2948,0.6283,2025-08-29 00:00:00
+41,"['Philosophy', 'Horror', 'Self Help']",0.2835,0.3619,2025-11-27 00:00:00
+42,"['Suspense', 'Short Stories', 'Humor']",0.3061,0.3099,2025-12-02 00:00:00
+43,"['Thriller', 'Self Help', 'Christian']",0.4845,0.6721,2025-06-16 00:00:00
+44,"['Paranormal', 'Music']",0.7431,0.8111,2025-07-22 00:00:00
+45,"['Humor', 'Music', 'Science']",0.3347,0.7263,2026-01-05 00:00:00
+46,"['Science', 'Suspense']",0.4,0.4914,2025-12-19 00:00:00
+47,"['Womens Fiction', 'Erotica', 'Childrens']",0.4299,0.6424,2026-03-12 00:00:00
+48,"['Paranormal', 'Fiction', 'Science']",0.375,0.8804,2025-09-21 00:00:00
+49,"['Paranormal', 'Young Adult', 'Business']",0.1236,0.4363,2026-03-18 00:00:00
+50,"['History', 'Erotica']",0.3376,0.8695,2025-08-30 00:00:00
+51,"['Biography', 'Poetry']",0.1273,0.2232,2025-08-13 00:00:00
+52,"['History', 'Childrens']",0.3351,0.2043,2026-01-20 00:00:00
+53,"['Adult Fiction', 'Self Help']",0.2864,0.8408,2026-03-18 00:00:00
+54,"['Biography', 'Romance', 'Short Stories']",0.2616,0.704,2026-02-07 00:00:00
+55,"['History', 'Sequential Art']",0.0908,0.9842,2026-01-11 00:00:00
+56,"['Art', 'Humor', 'Adult Fiction']",0.1773,0.3468,2025-06-13 00:00:00
+57,"['Novels', 'Womens Fiction']",0.2966,0.9568,2025-11-10 00:00:00
+58,"['Historical', 'Nonfiction']",0.1869,0.5232,2025-12-27 00:00:00
+59,"['Business', 'History', 'Biography']",0.3802,0.7077,2026-03-19 00:00:00
+60,"['Childrens', 'Historical']",0.0428,0.5793,2025-08-05 00:00:00
+61,"['Contemporary', 'Autobiography']",0.3459,0.453,2025-08-13 00:00:00
+62,"['Fantasy', 'Christian Fiction', 'Mystery']",0.4777,0.9368,2025-12-05 00:00:00
+63,"['Mystery', 'Psychology', 'Humor']",0.2676,0.2445,2025-06-24 00:00:00
+64,"['Fantasy', 'New Adult']",0.445,0.8852,2025-07-22 00:00:00
+65,"['Psychology', 'Food and Drink']",0.0693,0.4488,2026-01-18 00:00:00
+66,"['Business', 'Romance', 'Politics']",0.2223,0.3327,2025-12-10 00:00:00
+67,"['Self Help', 'Thriller']",0.0789,0.5586,2026-02-08 00:00:00
+68,"['Fantasy', 'Autobiography']",0.3399,0.9257,2026-01-13 00:00:00
+69,"['Paranormal', 'Contemporary', 'Adult Fiction']",0.4761,0.3949,2026-02-08 00:00:00
+70,"['New Adult', 'Self Help', 'Parenting']",0.3434,0.4708,2025-12-19 00:00:00
+71,"['Self Help', 'Humor', 'Fantasy']",0.5946,0.8802,2025-09-24 00:00:00
+72,"['Nonfiction', 'Humor']",0.1232,0.342,2025-11-07 00:00:00
+73,"['Erotica', 'Fantasy']",0.1979,0.6788,2025-11-17 00:00:00
+74,"['Cultural', 'Historical']",0.1902,0.8091,2025-12-28 00:00:00
+75,"['Religion', 'Music', 'Spirituality']",0.1708,0.5521,2025-12-12 00:00:00
+76,"['Philosophy', 'Thriller', 'Historical']",0.51,0.8219,2026-03-23 00:00:00
+77,"['Short Stories', 'Horror', 'Young Adult']",0.0699,0.6444,2025-11-10 00:00:00
+78,"['Suspense', 'Crime', 'History']",0.0978,0.7706,2025-06-12 00:00:00
+79,"['Romance', 'Academic', 'Spirituality']",0.4443,0.8865,2025-10-12 00:00:00
+80,"['Music', 'Thriller']",0.3803,0.3901,2025-12-21 00:00:00
+81,"['Mystery', 'Sequential Art']",0.8253,0.4199,2025-11-12 00:00:00
+82,"['Poetry', 'Christian Fiction', 'Sequential Art']",0.035,0.5264,2025-09-11 00:00:00
+83,"['Nonfiction', 'Biography', 'Business']",0.0913,0.5975,2025-09-12 00:00:00
+84,"['Food and Drink', 'Biography']",0.4566,0.4746,2025-06-21 00:00:00
+85,"['Historical', 'Sports and Games']",0.2931,0.3881,2025-11-16 00:00:00
+86,"['Suspense', 'Spirituality']",0.464,0.3244,2025-11-06 00:00:00
+87,"['Academic', 'Short Stories']",0.3447,0.581,2026-03-12 00:00:00
+88,"['Nonfiction', 'Poetry', 'Crime']",0.1502,0.7223,2026-02-26 00:00:00
+89,"['Thriller', 'Science']",0.5136,0.2329,2025-06-16 00:00:00
+90,"['Nonfiction', 'Art']",0.2547,0.5076,2025-10-15 00:00:00
+91,"['Politics', 'Adult Fiction', 'Spirituality']",0.2868,0.2897,2025-10-03 00:00:00
+92,"['Biography', 'Childrens', 'Academic']",0.0821,0.4083,2025-10-25 00:00:00
+93,"['Novels', 'Erotica']",0.0429,0.9443,2025-10-23 00:00:00
+94,"['Humor', 'Horror']",0.2897,0.2074,2025-12-31 00:00:00
+95,"['Self Help', 'Add a comment', 'Christian Fiction']",0.0157,0.8795,2025-10-27 00:00:00
+96,"['Cultural', 'Short Stories']",0.4479,0.935,2025-12-03 00:00:00
+97,"['Historical Fiction', 'Travel', 'Paranormal']",0.3476,0.6806,2025-08-28 00:00:00
+98,"['Music', 'Historical']",0.597,0.3324,2025-09-04 00:00:00
+99,"['Psychology', 'Sequential Art', 'Politics']",0.3329,0.315,2025-12-19 00:00:00
+100,"['Science Fiction', 'Adult Fiction', 'Christian']",0.1414,0.3015,2026-03-25 00:00:00
+101,"['Spirituality', 'Sports and Games', 'Autobiography']",0.1616,0.4358,2025-09-12 00:00:00
+102,"['Self Help', 'Christian Fiction', 'Thriller']",0.4201,0.6428,2025-11-26 00:00:00
+103,"['Health', 'Poetry', 'Religion']",0.589,0.6117,2026-03-10 00:00:00
+104,"['Science Fiction', 'Add a comment']",0.1696,0.7461,2025-11-04 00:00:00
+105,"['Childrens', 'Fiction']",0.3026,0.7868,2025-12-11 00:00:00
+106,"['Historical', 'Parenting', 'Food and Drink']",0.5418,0.8385,2026-01-09 00:00:00
+107,"['Autobiography', 'Classics', 'Academic']",0.2111,0.9101,2025-12-06 00:00:00
+108,"['Erotica', 'Paranormal']",0.2991,0.5741,2025-11-30 00:00:00
+109,"['Fantasy', 'Christian Fiction']",0.2743,0.4716,2025-06-08 00:00:00
+110,"['Contemporary', 'Christian Fiction', 'Politics']",0.2096,0.6176,2026-01-13 00:00:00
+111,"['Young Adult', 'History']",0.2425,0.5964,2026-02-21 00:00:00
+112,"['Crime', 'Contemporary']",0.2291,0.9859,2025-08-28 00:00:00
+113,"['Novels', 'Thriller']",0.3527,0.8766,2026-01-09 00:00:00
+114,"['Mystery', 'Young Adult', 'Health']",0.2787,0.4368,2025-08-15 00:00:00
+115,"['Historical', 'Self Help', 'Fiction']",0.3009,0.9169,2026-01-05 00:00:00
+116,"['Cultural', 'Food and Drink']",0.1274,0.7682,2026-02-09 00:00:00
+117,"['Sequential Art', 'Nonfiction']",0.0787,0.329,2025-06-11 00:00:00
+118,"['Spirituality', 'Art', 'Academic']",0.4932,0.3054,2025-11-03 00:00:00
+119,"['Business', 'Christian Fiction']",0.406,0.3662,2025-07-20 00:00:00
+120,"['Add a comment', 'Short Stories']",0.2518,0.5204,2025-07-06 00:00:00
+121,"['Music', 'Philosophy', 'Christian Fiction']",0.545,0.9365,2025-12-22 00:00:00
+122,"['New Adult', 'Adult Fiction']",0.1932,0.3696,2025-09-11 00:00:00
+123,"['Mystery', 'Suspense']",0.3998,0.2497,2025-09-28 00:00:00
+124,"['Business', 'Science Fiction']",0.2001,0.7809,2025-07-16 00:00:00
+125,"['History', 'Philosophy', 'Default']",0.526,0.7425,2026-03-23 00:00:00
+126,"['Young Adult', 'Nonfiction', 'Add a comment']",0.1609,0.4931,2026-02-23 00:00:00
+127,"['Psychology', 'Health', 'Historical']",0.3664,0.7177,2025-09-29 00:00:00
+128,"['Historical', 'Politics']",0.2104,0.7303,2025-10-11 00:00:00
+129,"['Sports and Games', 'Academic']",0.691,0.7343,2025-07-22 00:00:00
+130,"['Short Stories', 'Cultural']",0.3258,0.6337,2025-07-12 00:00:00
+131,"['Poetry', 'Travel', 'Romance']",0.1899,0.5197,2025-10-11 00:00:00
+132,"['Mystery', 'Young Adult', 'Add a comment']",0.3317,0.4578,2026-02-18 00:00:00
+133,"['Mystery', 'Humor', 'Politics']",0.1935,0.8747,2026-03-08 00:00:00
+134,"['Religion', 'Add a comment', 'Young Adult']",0.4562,0.4315,2026-01-15 00:00:00
+135,"['Crime', 'Horror']",0.2825,0.3342,2025-09-18 00:00:00
+136,"['Fantasy', 'Add a comment']",0.5036,0.5121,2026-01-26 00:00:00
+137,"['Default', 'Womens Fiction']",0.1886,0.3104,2025-11-24 00:00:00
+138,"['Cultural', 'Contemporary', 'Horror']",0.0653,0.6417,2025-12-17 00:00:00
+139,"['Humor', 'Default']",0.1958,0.7823,2025-07-06 00:00:00
+140,"['Default', 'Erotica', 'Womens Fiction']",0.4895,0.8657,2025-10-06 00:00:00
+141,"['Historical', 'Science Fiction', 'Suspense']",0.6301,0.3151,2025-11-18 00:00:00
+142,"['Autobiography', 'Fantasy', 'Spirituality']",0.1284,0.8197,2025-11-08 00:00:00
+143,"['Add a comment', 'Fantasy']",0.5536,0.8585,2025-11-13 00:00:00
+144,"['Self Help', 'Adult Fiction', 'Historical Fiction']",0.4538,0.8002,2025-09-27 00:00:00
+145,"['Food and Drink', 'History', 'Erotica']",0.1435,0.341,2025-07-19 00:00:00
+146,"['Sequential Art', 'Adult Fiction']",0.4771,0.5143,2025-09-28 00:00:00
+147,"['Short Stories', 'Travel']",0.0314,0.4313,2025-08-15 00:00:00
+148,"['Romance', 'Academic', 'New Adult']",0.5719,0.589,2026-02-04 00:00:00
+149,"['Historical', 'Default', 'Crime']",0.0632,0.6175,2025-07-19 00:00:00
+150,"['History', 'Nonfiction']",0.5351,0.717,2025-12-20 00:00:00
+151,"['Sequential Art', 'Sports and Games', 'Christian']",0.3397,0.6686,2025-10-18 00:00:00
+152,"['Poetry', 'Default']",0.1476,0.3078,2025-08-04 00:00:00
+153,"['Fantasy', 'Sequential Art', 'Christian']",0.126,0.3643,2026-01-27 00:00:00
+154,"['Politics', 'Suspense', 'Add a comment']",0.0904,0.8034,2025-07-03 00:00:00
+155,"['Self Help', 'Politics']",0.3294,0.9589,2025-06-26 00:00:00
+156,"['Thriller', 'Science Fiction', 'Spirituality']",0.3057,0.518,2026-03-21 00:00:00
+157,"['Business', 'Nonfiction', 'Horror']",0.2451,0.4869,2025-12-18 00:00:00
+158,"['Historical Fiction', 'Young Adult']",0.2164,0.5608,2025-12-07 00:00:00
+159,"['Horror', 'Food and Drink', 'New Adult']",0.1202,0.2757,2025-08-31 00:00:00
+160,"['Humor', 'Religion']",0.3903,0.8614,2025-09-25 00:00:00
+161,"['Novels', 'Christian', 'Sports and Games']",0.5379,0.6632,2026-03-21 00:00:00
+162,"['Paranormal', 'Add a comment']",0.2197,0.5971,2025-12-22 00:00:00
+163,"['Young Adult', 'History']",0.3035,0.6521,2025-06-18 00:00:00
+164,"['Christian', 'Philosophy']",0.0221,0.8845,2026-01-19 00:00:00
+165,"['Christian Fiction', 'Suspense', 'Novels']",0.0247,0.9857,2026-01-05 00:00:00
+166,"['Thriller', 'Spirituality', 'Historical']",0.1431,0.443,2025-10-04 00:00:00
+167,"['Sequential Art', 'Art', 'Add a comment']",0.1085,0.5014,2026-01-24 00:00:00
+168,"['Business', 'Novels', 'Add a comment']",0.0503,0.2774,2025-11-04 00:00:00
+169,"['Historical', 'Christian Fiction', 'Suspense']",0.4642,0.7074,2025-09-16 00:00:00
+170,"['Historical Fiction', 'Business']",0.0845,0.7646,2025-06-11 00:00:00
+171,"['Suspense', 'Default', 'Music']",0.3139,0.3246,2026-01-03 00:00:00
+172,"['Art', 'Spirituality', 'Sports and Games']",0.4004,0.3515,2025-09-28 00:00:00
+173,"['Christian Fiction', 'Womens Fiction', 'Cultural']",0.6469,0.8737,2025-09-17 00:00:00
+174,"['Business', 'Paranormal', 'Thriller']",0.1809,0.5864,2025-11-11 00:00:00
+175,"['Spirituality', 'History']",0.0334,0.8239,2026-01-04 00:00:00
+176,"['Christian Fiction', 'Thriller']",0.1482,0.9489,2025-12-01 00:00:00
+177,"['Contemporary', 'Thriller', 'Add a comment']",0.2869,0.93,2025-08-18 00:00:00
+178,"['Science Fiction', 'Paranormal', 'Parenting']",0.4505,0.2725,2026-01-27 00:00:00
+179,"['Historical', 'Contemporary']",0.4363,0.3462,2025-12-02 00:00:00
+180,"['Philosophy', 'Christian Fiction']",0.3231,0.9493,2025-12-19 00:00:00
+181,"['Biography', 'Christian Fiction', 'Self Help']",0.3451,0.589,2025-11-01 00:00:00
+182,"['Suspense', 'Historical Fiction']",0.0914,0.9851,2025-06-21 00:00:00
+183,"['History', 'Humor']",0.1473,0.8254,2026-02-27 00:00:00
+184,"['Parenting', 'History']",0.2458,0.9685,2026-02-12 00:00:00
+185,"['Fiction', 'Historical Fiction', 'Novels']",0.4276,0.7962,2025-09-13 00:00:00
+186,"['Christian Fiction', 'Food and Drink']",0.4027,0.3581,2025-12-06 00:00:00
+187,"['Default', 'Fantasy']",0.2172,0.4861,2026-01-23 00:00:00
+188,"['Childrens', 'Science Fiction']",0.2233,0.2559,2025-08-22 00:00:00
+189,"['Horror', 'Crime']",0.185,0.3926,2025-09-10 00:00:00
+190,"['Young Adult', 'Christian']",0.3438,0.4182,2025-10-19 00:00:00
+191,"['Academic', 'Business']",0.6215,0.944,2025-09-18 00:00:00
+192,"['Philosophy', 'Paranormal']",0.1082,0.8332,2026-02-16 00:00:00
+193,"['Science', 'History']",0.1919,0.6545,2026-01-16 00:00:00
+194,"['Young Adult', 'Self Help', 'Paranormal']",0.4914,0.9119,2025-08-07 00:00:00
+195,"['Business', 'Erotica']",0.2689,0.6456,2025-12-02 00:00:00
+196,"['Christian', 'Classics']",0.1859,0.7451,2025-07-29 00:00:00
+197,"['Christian', 'Religion', 'Christian Fiction']",0.2299,0.8516,2025-10-05 00:00:00
+198,"['Cultural', 'Travel']",0.484,0.8206,2026-03-17 00:00:00
+199,"['Romance', 'Nonfiction', 'Food and Drink']",0.0657,0.2309,2025-08-02 00:00:00
+200,"['Spirituality', 'Music']",0.3171,0.3511,2026-01-29 00:00:00
+201,"['Nonfiction', 'Christian Fiction']",0.093,0.9864,2025-07-20 00:00:00
+202,"['Historical', 'Parenting']",0.5053,0.5746,2026-03-05 00:00:00
+203,"['Christian', 'Christian Fiction']",0.446,0.8422,2025-12-08 00:00:00
+204,"['Cultural', 'Novels']",0.2304,0.8773,2025-08-16 00:00:00
+205,"['Crime', 'Add a comment', 'Health']",0.1833,0.8808,2025-08-14 00:00:00
+206,"['Mystery', 'Contemporary', 'Art']",0.097,0.8247,2026-02-16 00:00:00
+207,"['Suspense', 'Biography']",0.4351,0.8564,2025-07-19 00:00:00
+208,"['Historical Fiction', 'Default', 'Novels']",0.1845,0.8295,2025-08-11 00:00:00
+209,"['Spirituality', 'Science Fiction', 'Crime']",0.3743,0.9685,2025-06-03 00:00:00
+210,"['Sports and Games', 'Science Fiction', 'Childrens']",0.1657,0.5299,2025-09-14 00:00:00
+211,"['Short Stories', 'Default', 'Autobiography']",0.2384,0.8162,2025-08-02 00:00:00
+212,"['Paranormal', 'Contemporary']",0.2969,0.6508,2025-12-15 00:00:00
+213,"['Adult Fiction', 'Horror', 'Womens Fiction']",0.1959,0.2407,2025-09-16 00:00:00
+214,"['Crime', 'Music', 'Mystery']",0.2538,0.3966,2026-01-10 00:00:00
+215,"['Contemporary', 'Add a comment', 'Health']",0.4737,0.5809,2025-07-07 00:00:00
+216,"['Philosophy', 'Adult Fiction']",0.5345,0.3128,2025-07-31 00:00:00
+217,"['Travel', 'Christian']",0.1433,0.272,2025-07-27 00:00:00
+218,"['Art', 'Food and Drink']",0.5516,0.8195,2026-03-24 00:00:00
+219,"['Paranormal', 'Historical']",0.4259,0.4769,2025-07-21 00:00:00
+220,"['Christian', 'Art']",0.1736,0.4642,2026-01-25 00:00:00
+221,"['Parenting', 'Philosophy', 'Short Stories']",0.2345,0.9278,2025-07-04 00:00:00
+222,"['Nonfiction', 'Womens Fiction']",0.1857,0.3081,2025-08-26 00:00:00
+223,"['Poetry', 'Paranormal']",0.2629,0.2694,2026-03-26 00:00:00
+224,"['Fantasy', 'History']",0.3247,0.6958,2026-01-09 00:00:00
+225,"['Sports and Games', 'Suspense', 'Humor']",0.0826,0.5853,2025-11-02 00:00:00
+226,"['Fantasy', 'New Adult', 'Humor']",0.045,0.2005,2026-03-16 00:00:00
+227,"['Historical', 'Science', 'Fiction']",0.2273,0.3339,2025-09-29 00:00:00
+228,"['Health', 'Christian Fiction', 'Erotica']",0.2365,0.8049,2025-10-02 00:00:00
+229,"['Sequential Art', 'Fiction']",0.0405,0.666,2026-01-12 00:00:00
+230,"['Biography', 'Academic', 'Womens Fiction']",0.5574,0.5518,2025-12-09 00:00:00
+231,"['Womens Fiction', 'History']",0.225,0.6378,2025-06-25 00:00:00
+232,"['Nonfiction', 'Christian', 'Humor']",0.5561,0.351,2025-10-01 00:00:00
+233,"['Womens Fiction', 'History', 'Self Help']",0.3056,0.3416,2025-08-16 00:00:00
+234,"['Cultural', 'Politics', 'Short Stories']",0.1122,0.6853,2025-06-17 00:00:00
+235,"['Poetry', 'Historical Fiction']",0.4432,0.3429,2025-11-26 00:00:00
+236,"['Politics', 'Mystery', 'Fantasy']",0.2914,0.5953,2025-07-31 00:00:00
+237,"['Suspense', 'Default', 'Horror']",0.037,0.2148,2025-09-06 00:00:00
+238,"['Philosophy', 'Mystery']",0.246,0.58,2025-12-01 00:00:00
+239,"['Politics', 'Crime', 'Nonfiction']",0.1518,0.8595,2025-11-18 00:00:00
+240,"['Historical', 'Christian Fiction', 'Paranormal']",0.3544,0.9762,2025-06-06 00:00:00
+241,"['Sports and Games', 'Contemporary']",0.7569,0.6918,2025-10-23 00:00:00
+242,"['Parenting', 'Nonfiction']",0.0522,0.578,2025-07-17 00:00:00
+243,"['Humor', 'Mystery', 'Erotica']",0.0941,0.5711,2025-11-25 00:00:00
+244,"['Autobiography', 'Psychology', 'Music']",0.3264,0.9413,2026-02-13 00:00:00
+245,"['Crime', 'Autobiography']",0.0734,0.4718,2025-09-02 00:00:00
+246,"['Historical', 'Horror']",0.3714,0.8742,2026-01-13 00:00:00
+247,"['Historical Fiction', 'Self Help']",0.2083,0.3133,2025-08-21 00:00:00
+248,"['Politics', 'Christian Fiction']",0.3443,0.6175,2025-06-15 00:00:00
+249,"['Historical Fiction', 'Cultural']",0.4313,0.211,2025-10-14 00:00:00
+250,"['History', 'Fantasy']",0.2011,0.2175,2025-09-27 00:00:00
+251,"['Romance', 'Humor', 'Fiction']",0.0711,0.6811,2025-08-14 00:00:00
+252,"['Spirituality', 'Cultural', 'Science']",0.2218,0.6376,2025-12-07 00:00:00
+253,"['Fantasy', 'Science', 'Childrens']",0.1668,0.5838,2025-07-16 00:00:00
+254,"['Horror', 'Academic', 'Cultural']",0.5039,0.5389,2025-06-16 00:00:00
+255,"['Suspense', 'Religion']",0.1569,0.5586,2025-07-09 00:00:00
+256,"['Historical', 'Short Stories']",0.2337,0.2249,2025-09-25 00:00:00
+257,"['Nonfiction', 'Health']",0.2866,0.4842,2025-09-29 00:00:00
+258,"['Psychology', 'Default']",0.0665,0.9201,2025-10-18 00:00:00
+259,"['Romance', 'Fantasy']",0.0368,0.3046,2025-08-29 00:00:00
+260,"['Contemporary', 'Spirituality', 'Suspense']",0.4758,0.3423,2025-12-31 00:00:00
+261,"['Fiction', 'Paranormal']",0.3819,0.3922,2025-09-09 00:00:00
+262,"['Add a comment', 'Self Help']",0.0941,0.4623,2025-08-23 00:00:00
+263,"['Paranormal', 'Autobiography']",0.0738,0.6034,2026-01-26 00:00:00
+264,"['Erotica', 'Sports and Games', 'Add a comment']",0.282,0.8451,2026-01-16 00:00:00
+265,"['Thriller', 'Default', 'Art']",0.7106,0.2273,2025-12-18 00:00:00
+266,"['Psychology', 'Self Help', 'Science Fiction']",0.1304,0.5586,2026-02-13 00:00:00
+267,"['Womens Fiction', 'Crime']",0.2164,0.5408,2026-01-14 00:00:00
+268,"['Music', 'Religion']",0.2562,0.6526,2025-10-04 00:00:00
+269,"['Horror', 'Health', 'Sequential Art']",0.5599,0.3137,2026-03-05 00:00:00
+270,"['Christian', 'Mystery', 'Contemporary']",0.1043,0.7768,2025-11-23 00:00:00
+271,"['Adult Fiction', 'Fantasy']",0.3922,0.7303,2025-09-22 00:00:00
+272,"['Thriller', 'Health']",0.451,0.5541,2026-02-24 00:00:00
+273,"['Psychology', 'Childrens']",0.3945,0.2912,2025-11-23 00:00:00
+274,"['Thriller', 'Fiction', 'Parenting']",0.2004,0.4026,2025-09-15 00:00:00
+275,"['Paranormal', 'Politics']",0.1908,0.2752,2026-01-26 00:00:00
+276,"['Religion', 'Short Stories', 'Historical']",0.1597,0.2485,2025-07-11 00:00:00
+277,"['New Adult', 'Food and Drink']",0.3071,0.5105,2025-08-13 00:00:00
+278,"['Poetry', 'Mystery']",0.1942,0.9278,2026-01-18 00:00:00
+279,"['Fiction', 'Science', 'Adult Fiction']",0.2655,0.6496,2025-06-10 00:00:00
+280,"['Romance', 'Politics']",0.1648,0.8037,2025-10-31 00:00:00
+281,"['Music', 'Spirituality', 'Self Help']",0.1435,0.5362,2025-06-07 00:00:00
+282,"['Spirituality', 'Fantasy']",0.1384,0.3598,2025-12-29 00:00:00
+283,"['Default', 'Christian Fiction']",0.1056,0.2316,2025-06-22 00:00:00
+284,"['Sports and Games', 'Adult Fiction', 'Novels']",0.0944,0.5489,2026-01-05 00:00:00
+285,"['Erotica', 'Science Fiction']",0.2518,0.263,2025-09-26 00:00:00
+286,"['Academic', 'Christian Fiction']",0.408,0.9354,2025-09-14 00:00:00
+287,"['Thriller', 'Art', 'Add a comment']",0.8209,0.3585,2025-07-10 00:00:00
+288,"['Sequential Art', 'Historical', 'Humor']",0.3818,0.8946,2025-09-22 00:00:00
+289,"['Nonfiction', 'Fiction', 'New Adult']",0.2292,0.779,2025-06-01 00:00:00
+290,"['Womens Fiction', 'Spirituality']",0.2288,0.3878,2026-02-06 00:00:00
+291,"['Science', 'Mystery']",0.1909,0.3201,2025-11-19 00:00:00
+292,"['Default', 'Suspense', 'Adult Fiction']",0.3702,0.4933,2026-02-21 00:00:00
+293,"['Cultural', 'Music']",0.4523,0.32,2026-01-28 00:00:00
+294,"['Novels', 'Nonfiction', 'Classics']",0.1253,0.2378,2025-12-26 00:00:00
+295,"['Romance', 'Christian']",0.3076,0.8049,2026-02-09 00:00:00
+296,"['Academic', 'New Adult']",0.1743,0.6442,2025-11-26 00:00:00
+297,"['Nonfiction', 'Classics', 'Science Fiction']",0.5877,0.4379,2026-02-17 00:00:00
+298,"['Mystery', 'Thriller']",0.1055,0.2858,2025-12-22 00:00:00
+299,"['Contemporary', 'Womens Fiction']",0.2231,0.8123,2026-02-07 00:00:00
+300,"['Childrens', 'Suspense']",0.3358,0.8626,2026-01-04 00:00:00
+301,"['Novels', 'Politics', 'Spirituality']",0.5779,0.5497,2025-12-19 00:00:00
+302,"['Womens Fiction', 'Humor', 'Food and Drink']",0.4482,0.5234,2025-07-31 00:00:00
+303,"['New Adult', 'Novels', 'Romance']",0.4972,0.63,2025-06-08 00:00:00
+304,"['Biography', 'Autobiography', 'Romance']",0.0315,0.3774,2025-11-06 00:00:00
+305,"['Psychology', 'Sports and Games']",0.5447,0.8913,2025-06-11 00:00:00
+306,"['Cultural', 'Fiction', 'Music']",0.1422,0.6041,2025-06-16 00:00:00
+307,"['Thriller', 'Biography', 'Contemporary']",0.1382,0.2887,2026-03-05 00:00:00
+308,"['Christian Fiction', 'Spirituality', 'Thriller']",0.2002,0.3694,2025-06-16 00:00:00
+309,"['Poetry', 'Humor', 'Science Fiction']",0.1463,0.2427,2025-11-27 00:00:00
+310,"['Parenting', 'Adult Fiction', 'Suspense']",0.6593,0.3862,2025-12-10 00:00:00
+311,"['Food and Drink', 'Self Help']",0.1483,0.6507,2026-01-29 00:00:00
+312,"['Parenting', 'Romance']",0.1619,0.705,2026-03-01 00:00:00
+313,"['Novels', 'Parenting', 'Paranormal']",0.3065,0.5018,2025-09-07 00:00:00
+314,"['Music', 'Science Fiction']",0.393,0.3383,2025-10-31 00:00:00
+315,"['Erotica', 'Default', 'Suspense']",0.8269,0.7542,2026-03-25 00:00:00
+316,"['Cultural', 'Contemporary']",0.2546,0.6133,2025-10-18 00:00:00
+317,"['Health', 'Nonfiction', 'Erotica']",0.4291,0.6461,2025-12-10 00:00:00
+318,"['Food and Drink', 'History', 'Self Help']",0.2496,0.2614,2025-12-03 00:00:00
+319,"['Academic', 'Christian Fiction', 'Fiction']",0.3144,0.8141,2025-12-09 00:00:00
+320,"['Spirituality', 'Parenting', 'Romance']",0.113,0.9605,2025-08-28 00:00:00
+321,"['Historical', 'Sequential Art']",0.4403,0.6914,2026-01-28 00:00:00
+322,"['Poetry', 'Science']",0.5125,0.4169,2025-09-14 00:00:00
+323,"['Default', 'Humor']",0.4389,0.9677,2025-09-14 00:00:00
+324,"['Nonfiction', 'Thriller']",0.5262,0.3931,2025-11-19 00:00:00
+325,"['Art', 'Nonfiction', 'Humor']",0.3355,0.3674,2025-08-14 00:00:00
+326,"['Food and Drink', 'Christian Fiction', 'Psychology']",0.2305,0.7835,2026-01-14 00:00:00
+327,"['Poetry', 'Academic', 'Science']",0.4966,0.5623,2026-03-01 00:00:00
+328,"['Classics', 'Historical', 'Health']",0.1911,0.3968,2025-07-02 00:00:00
+329,"['Humor', 'Nonfiction']",0.3784,0.6914,2025-11-18 00:00:00
+330,"['Health', 'Cultural']",0.1181,0.7965,2025-10-20 00:00:00
+331,"['Fantasy', 'Philosophy']",0.5598,0.7913,2025-09-17 00:00:00
+332,"['Poetry', 'Religion']",0.282,0.9896,2025-08-16 00:00:00
+333,"['Christian', 'Short Stories']",0.4713,0.751,2025-12-19 00:00:00
+334,"['Add a comment', 'Health', 'Religion']",0.3199,0.7142,2025-12-30 00:00:00
+335,"['Art', 'Crime', 'Thriller']",0.3783,0.9927,2025-09-30 00:00:00
+336,"['Historical', 'New Adult']",0.4117,0.7927,2025-11-01 00:00:00
+337,"['Erotica', 'Business', 'Romance']",0.2834,0.4673,2025-11-13 00:00:00
+338,"['Novels', 'Horror']",0.2717,0.8755,2025-07-25 00:00:00
+339,"['Classics', 'Christian', 'Science']",0.1567,0.2263,2026-03-11 00:00:00
+340,"['Add a comment', 'Religion']",0.1437,0.7587,2026-02-07 00:00:00
+341,"['Philosophy', 'Mystery', 'New Adult']",0.2279,0.9558,2025-10-30 00:00:00
+342,"['Poetry', 'Autobiography']",0.0067,0.2391,2026-02-08 00:00:00
+343,"['Paranormal', 'Religion']",0.2326,0.2936,2026-01-23 00:00:00
+344,"['Parenting', 'Autobiography']",0.0739,0.948,2025-09-14 00:00:00
+345,"['Food and Drink', 'Mystery']",0.1762,0.6637,2025-11-06 00:00:00
+346,"['Self Help', 'Fiction', 'Mystery']",0.7044,0.2952,2026-01-18 00:00:00
+347,"['Parenting', 'Contemporary']",0.4955,0.8986,2025-08-02 00:00:00
+348,"['Add a comment', 'History', 'Historical']",0.4183,0.4302,2025-11-15 00:00:00
+349,"['Philosophy', 'Novels', 'Adult Fiction']",0.0458,0.85,2025-11-04 00:00:00
+350,"['Business', 'Spirituality', 'Classics']",0.439,0.4164,2025-10-17 00:00:00
+351,"['Adult Fiction', 'Novels', 'Fiction']",0.2116,0.6703,2026-02-21 00:00:00
+352,"['Art', 'Nonfiction']",0.3226,0.4567,2026-01-17 00:00:00
+353,"['Religion', 'Thriller', 'Cultural']",0.4996,0.6202,2025-08-04 00:00:00
+354,"['Biography', 'Music']",0.5334,0.229,2025-10-03 00:00:00
+355,"['Spirituality', 'History', 'Novels']",0.1022,0.6232,2025-11-09 00:00:00
+356,"['Christian', 'Business']",0.3002,0.2194,2025-06-29 00:00:00
+357,"['Health', 'Thriller']",0.1452,0.6882,2025-11-11 00:00:00
+358,"['Autobiography', 'Psychology', 'Health']",0.1334,0.3194,2025-08-01 00:00:00
+359,"['Humor', 'Womens Fiction']",0.1947,0.6542,2025-12-01 00:00:00
+360,"['Music', 'Sequential Art', 'Childrens']",0.2781,0.2276,2025-12-20 00:00:00
+361,"['Politics', 'Science']",0.2858,0.6718,2025-08-16 00:00:00
+362,"['Horror', 'Health', 'Nonfiction']",0.0551,0.7335,2025-12-27 00:00:00
+363,"['Religion', 'History', 'Fantasy']",0.1454,0.8519,2026-03-25 00:00:00
+364,"['Philosophy', 'Default']",0.2905,0.3229,2025-10-04 00:00:00
+365,"['Christian Fiction', 'Science']",0.2789,0.2094,2025-09-06 00:00:00
+366,"['Suspense', 'Poetry']",0.1177,0.6344,2026-01-26 00:00:00
+367,"['Sequential Art', 'Erotica']",0.1068,0.3025,2025-08-18 00:00:00
+368,"['Humor', 'Sports and Games', 'Historical']",0.193,0.4226,2025-12-14 00:00:00
+369,"['Psychology', 'Paranormal', 'Autobiography']",0.1691,0.6883,2025-11-29 00:00:00
+370,"['Childrens', 'Self Help', 'Sports and Games']",0.3375,0.9834,2025-11-12 00:00:00
+371,"['Autobiography', 'Sequential Art', 'Paranormal']",0.569,0.2636,2026-01-14 00:00:00
+372,"['Default', 'Crime', 'Erotica']",0.4229,0.2732,2026-01-15 00:00:00
+373,"['Contemporary', 'Erotica', 'Historical Fiction']",0.025,0.313,2025-09-25 00:00:00
+374,"['Short Stories', 'Sequential Art']",0.3342,0.3841,2025-11-28 00:00:00
+375,"['Womens Fiction', 'Business']",0.4486,0.5038,2025-08-10 00:00:00
+376,"['History', 'Philosophy', 'Romance']",0.0953,0.3989,2026-01-11 00:00:00
+377,"['Humor', 'Spirituality']",0.3773,0.6939,2025-07-30 00:00:00
+378,"['Sequential Art', 'Classics']",0.3132,0.4991,2025-08-20 00:00:00
+379,"['Suspense', 'Historical Fiction']",0.0751,0.9712,2025-06-21 00:00:00
+380,"['Psychology', 'Music', 'Autobiography']",0.134,0.3776,2026-02-28 00:00:00
+381,"['Biography', 'Crime']",0.1418,0.5629,2026-01-10 00:00:00
+382,"['Suspense', 'Science', 'Health']",0.5814,0.4061,2026-03-02 00:00:00
+383,"['Christian', 'Thriller']",0.0795,0.7408,2025-11-21 00:00:00
+384,"['Philosophy', 'Politics']",0.3476,0.7252,2025-07-27 00:00:00
+385,"['History', 'Horror']",0.1296,0.3297,2026-03-03 00:00:00
+386,"['Science Fiction', 'Fantasy']",0.5268,0.7511,2025-10-15 00:00:00
+387,"['Historical Fiction', 'Business', 'Suspense']",0.1089,0.8744,2025-11-16 00:00:00
+388,"['Science', 'Art']",0.1583,0.8616,2025-09-21 00:00:00
+389,"['Parenting', 'Add a comment']",0.4851,0.6788,2025-08-30 00:00:00
+390,"['Business', 'Science Fiction']",0.1432,0.4497,2025-07-26 00:00:00
+391,"['Biography', 'Travel', 'Womens Fiction']",0.4913,0.3508,2025-11-10 00:00:00
+392,"['Paranormal', 'Science Fiction']",0.136,0.2321,2026-03-23 00:00:00
+393,"['Religion', 'Short Stories']",0.1952,0.5932,2026-02-03 00:00:00
+394,"['Add a comment', 'Adult Fiction']",0.4716,0.356,2025-06-25 00:00:00
+395,"['Add a comment', 'New Adult', 'Crime']",0.2527,0.3234,2025-11-18 00:00:00
+396,"['Music', 'Romance', 'Erotica']",0.3944,0.2501,2026-03-03 00:00:00
+397,"['Young Adult', 'Biography']",0.3965,0.3171,2026-02-11 00:00:00
+398,"['Paranormal', 'Fiction', 'Crime']",0.1521,0.7564,2025-08-24 00:00:00
+399,"['Business', 'Science Fiction']",0.1456,0.5515,2025-08-11 00:00:00
+400,"['Music', 'Business']",0.1337,0.4842,2025-06-30 00:00:00
+401,"['Erotica', 'Philosophy', 'Sports and Games']",0.2799,0.4764,2025-08-24 00:00:00
+402,"['Erotica', 'Novels', 'Spirituality']",0.3311,0.8432,2026-03-19 00:00:00
+403,"['Self Help', 'Autobiography']",0.5225,0.2574,2025-06-05 00:00:00
+404,"['Fantasy', 'Sequential Art']",0.242,0.9677,2025-08-08 00:00:00
+405,"['Novels', 'Christian']",0.4882,0.6267,2025-07-13 00:00:00
+406,"['Thriller', 'Biography']",0.2463,0.711,2025-12-17 00:00:00
+407,"['Business', 'Paranormal']",0.1034,0.6632,2025-11-11 00:00:00
+408,"['Humor', 'Contemporary']",0.5101,0.954,2026-03-17 00:00:00
+409,"['History', 'Erotica']",0.4081,0.2573,2025-07-05 00:00:00
+410,"['Science', 'Mystery', 'Suspense']",0.5207,0.2684,2025-12-02 00:00:00
+411,"['Fantasy', 'Default', 'Academic']",0.4803,0.5252,2025-06-28 00:00:00
+412,"['Humor', 'Nonfiction', 'Short Stories']",0.2659,0.4811,2026-03-11 00:00:00
+413,"['Music', 'Nonfiction']",0.0636,0.3261,2025-07-28 00:00:00
+414,"['Music', 'Politics']",0.1698,0.2263,2025-12-19 00:00:00
+415,"['Spirituality', 'Add a comment', 'Biography']",0.0392,0.7424,2025-07-23 00:00:00
+416,"['Christian', 'Sequential Art', 'Erotica']",0.106,0.7179,2025-11-23 00:00:00
+417,"['Food and Drink', 'Business']",0.2885,0.6058,2026-01-04 00:00:00
+418,"['Novels', 'Academic']",0.3577,0.3621,2026-03-02 00:00:00
+419,"['Philosophy', 'Travel', 'New Adult']",0.3477,0.9793,2025-12-12 00:00:00
+420,"['Crime', 'Romance']",0.4171,0.2551,2026-03-06 00:00:00
+421,"['Self Help', 'Mystery', 'Historical Fiction']",0.298,0.6048,2026-01-04 00:00:00
+422,"['Science', 'Philosophy']",0.1864,0.696,2025-07-11 00:00:00
+423,"['Psychology', 'Science']",0.6955,0.5221,2025-09-12 00:00:00
+424,"['Fiction', 'Mystery']",0.2076,0.6461,2025-06-26 00:00:00
+425,"['Historical Fiction', 'Travel', 'Crime']",0.1763,0.677,2025-09-03 00:00:00
+426,"['Christian Fiction', 'Romance']",0.109,0.8052,2025-06-13 00:00:00
+427,"['Fantasy', 'Thriller']",0.0782,0.9927,2025-12-08 00:00:00
+428,"['Suspense', 'Default', 'Christian Fiction']",0.3867,0.4306,2025-06-07 00:00:00
+429,"['Science Fiction', 'Autobiography', 'Religion']",0.3718,0.5577,2026-01-25 00:00:00
+430,"['History', 'Food and Drink', 'Historical']",0.4047,0.8707,2025-10-08 00:00:00
+431,"['Politics', 'Mystery', 'New Adult']",0.1754,0.6706,2026-03-25 00:00:00
+432,"['Thriller', 'Short Stories']",0.4086,0.5136,2025-12-01 00:00:00
+433,"['Suspense', 'Sequential Art']",0.4627,0.6537,2026-01-09 00:00:00
+434,"['Historical Fiction', 'Self Help']",0.2701,0.977,2025-12-22 00:00:00
+435,"['Suspense', 'Sports and Games']",0.1285,0.6167,2025-11-30 00:00:00
+436,"['Self Help', 'Novels', 'Biography']",0.2355,0.5875,2025-10-30 00:00:00
+437,"['Womens Fiction', 'Adult Fiction']",0.0326,0.3826,2025-12-31 00:00:00
+438,"['Childrens', 'Contemporary', 'Science']",0.563,0.5768,2026-02-22 00:00:00
+439,"['Horror', 'Womens Fiction']",0.3274,0.4752,2025-07-15 00:00:00
+440,"['Cultural', 'Default', 'Add a comment']",0.381,0.6031,2025-10-28 00:00:00
+441,"['Young Adult', 'Sports and Games']",0.3239,0.8698,2025-08-07 00:00:00
+442,"['Christian', 'Science']",0.1169,0.8561,2025-07-13 00:00:00
+443,"['Crime', 'Religion']",0.3646,0.778,2025-09-28 00:00:00
+444,"['Young Adult', 'Spirituality', 'Science Fiction']",0.1953,0.8448,2025-10-24 00:00:00
+445,"['Cultural', 'Autobiography']",0.4417,0.5507,2025-12-22 00:00:00
+446,"['Business', 'Crime']",0.3593,0.3972,2025-10-29 00:00:00
+447,"['Christian Fiction', 'Contemporary', 'Crime']",0.0969,0.7556,2025-10-11 00:00:00
+448,"['Fiction', 'Childrens']",0.1053,0.8684,2025-09-05 00:00:00
+449,"['Philosophy', 'Fiction']",0.264,0.2851,2026-01-13 00:00:00
+450,"['Science', 'Humor', 'Novels']",0.2298,0.6275,2025-11-24 00:00:00
+451,"['Add a comment', 'Politics', 'Cultural']",0.1417,0.5115,2025-08-21 00:00:00
+452,"['Historical Fiction', 'Short Stories']",0.0758,0.2663,2025-08-29 00:00:00
+453,"['Childrens', 'Spirituality', 'Historical']",0.1551,0.7436,2025-09-26 00:00:00
+454,"['Historical', 'Crime']",0.248,0.6887,2025-08-03 00:00:00
+455,"['Default', 'Add a comment', 'Fiction']",0.1414,0.2427,2025-06-19 00:00:00
+456,"['Academic', 'Young Adult', 'Christian']",0.3285,0.2311,2025-10-25 00:00:00
+457,"['Parenting', 'Novels']",0.3187,0.2379,2025-10-24 00:00:00
+458,"['Add a comment', 'Historical Fiction']",0.0296,0.3225,2026-02-21 00:00:00
+459,"['Contemporary', 'Erotica', 'Poetry']",0.1447,0.8035,2026-02-22 00:00:00
+460,"['Self Help', 'Spirituality', 'Health']",0.4586,0.8808,2026-01-27 00:00:00
+461,"['Historical Fiction', 'Religion']",0.4931,0.8055,2025-11-11 00:00:00
+462,"['Classics', 'History', 'Sports and Games']",0.2019,0.8366,2025-11-21 00:00:00
+463,"['Classics', 'Historical Fiction', 'Parenting']",0.1753,0.4001,2026-02-14 00:00:00
+464,"['Nonfiction', 'Erotica', 'Religion']",0.2373,0.4751,2025-06-26 00:00:00
+465,"['Default', 'Crime']",0.6023,0.2707,2025-09-03 00:00:00
+466,"['Adult Fiction', 'Science Fiction']",0.2283,0.9519,2026-01-24 00:00:00
+467,"['Travel', 'Historical']",0.04,0.2626,2026-01-29 00:00:00
+468,"['Travel', 'Poetry', 'Biography']",0.163,0.9682,2026-02-06 00:00:00
+469,"['Business', 'Fiction', 'Suspense']",0.1685,0.6499,2025-07-06 00:00:00
+470,"['Mystery', 'Parenting', 'Humor']",0.3186,0.3426,2025-10-03 00:00:00
+471,"['Adult Fiction', 'Academic']",0.2449,0.6542,2026-02-08 00:00:00
+472,"['Nonfiction', 'Spirituality']",0.3345,0.7487,2025-06-19 00:00:00
+473,"['Self Help', 'Science', 'Parenting']",0.1153,0.4166,2025-07-09 00:00:00
+474,"['Science Fiction', 'Thriller']",0.4009,0.4322,2025-12-05 00:00:00
+475,"['Historical Fiction', 'Psychology']",0.2363,0.7142,2025-11-02 00:00:00
+476,"['Art', 'Novels', 'Adult Fiction']",0.2216,0.5392,2025-10-31 00:00:00
+477,"['Suspense', 'Cultural', 'Food and Drink']",0.3923,0.765,2025-10-09 00:00:00
+478,"['Academic', 'Horror']",0.4587,0.651,2025-06-09 00:00:00
+479,"['Crime', 'Christian']",0.4306,0.2959,2025-11-22 00:00:00
+480,"['Historical', 'Classics', 'Paranormal']",0.111,0.7703,2026-03-13 00:00:00
+481,"['Cultural', 'Womens Fiction', 'History']",0.0442,0.314,2026-02-08 00:00:00
+482,"['Horror', 'Psychology', 'Music']",0.011,0.3539,2026-03-05 00:00:00
+483,"['Childrens', 'Religion']",0.1237,0.905,2025-11-06 00:00:00
+484,"['Childrens', 'Poetry', 'Self Help']",0.4745,0.615,2025-10-21 00:00:00
+485,"['Food and Drink', 'Mystery', 'Poetry']",0.0513,0.3659,2025-09-03 00:00:00
+486,"['Mystery', 'Contemporary', 'Romance']",0.3619,0.2288,2025-07-12 00:00:00
+487,"['Cultural', 'Horror', 'Art']",0.1855,0.3485,2026-02-01 00:00:00
+488,"['Erotica', 'Paranormal']",0.4076,0.4363,2025-07-24 00:00:00
+489,"['Historical', 'Fantasy']",0.2315,0.9913,2025-07-10 00:00:00
+490,"['Adult Fiction', 'Philosophy', 'Biography']",0.3143,0.2723,2025-09-03 00:00:00
+491,"['Poetry', 'Humor']",0.2003,0.6175,2026-01-02 00:00:00
+492,"['Nonfiction', 'Art']",0.2336,0.2699,2025-07-31 00:00:00
+493,"['Adult Fiction', 'Novels', 'Historical Fiction']",0.0165,0.9924,2025-10-20 00:00:00
+494,"['Short Stories', 'New Adult', 'Womens Fiction']",0.3901,0.5626,2025-06-25 00:00:00
+495,"['Fantasy', 'Christian Fiction', 'Business']",0.0308,0.3473,2025-06-20 00:00:00
+496,"['Childrens', 'Science Fiction']",0.1468,0.2344,2025-07-19 00:00:00
+497,"['New Adult', 'Crime']",0.2034,0.3774,2026-03-22 00:00:00
+498,"['Erotica', 'Historical']",0.2794,0.584,2026-02-26 00:00:00
+499,"['Health', 'Music', 'Spirituality']",0.3714,0.8775,2025-11-07 00:00:00
+500,"['Adult Fiction', 'Sequential Art']",0.3283,0.4078,2025-10-11 00:00:00
+501,"['Cultural', 'Contemporary', 'Fantasy']",0.5149,0.8797,2025-07-26 00:00:00
+502,"['Travel', 'Erotica']",0.2314,0.6689,2025-09-27 00:00:00
+503,"['Biography', 'Business']",0.3713,0.5143,2025-09-29 00:00:00
+504,"['Historical', 'Young Adult', 'Nonfiction']",0.3721,0.5606,2025-06-09 00:00:00
+505,"['Fantasy', 'Food and Drink']",0.4133,0.6314,2025-06-07 00:00:00
+506,"['Art', 'Poetry', 'Childrens']",0.3586,0.4586,2025-07-01 00:00:00
+507,"['Nonfiction', 'Childrens']",0.516,0.6478,2025-10-20 00:00:00
+508,"['Erotica', 'Suspense']",0.3503,0.4573,2025-06-29 00:00:00
+509,"['Science Fiction', 'Science', 'Spirituality']",0.4558,0.4544,2025-11-04 00:00:00
+510,"['Politics', 'Travel']",0.3693,0.615,2026-01-26 00:00:00
+511,"['Horror', 'Science Fiction', 'New Adult']",0.659,0.6074,2025-09-12 00:00:00
+512,"['Music', 'Business']",0.1407,0.2268,2026-02-12 00:00:00
+513,"['Music', 'Food and Drink']",0.3003,0.5325,2026-03-23 00:00:00
+514,"['Mystery', 'Humor']",0.3831,0.2569,2025-10-10 00:00:00
+515,"['Historical Fiction', 'Classics', 'Contemporary']",0.3342,0.3991,2025-12-31 00:00:00
+516,"['Historical', 'Womens Fiction']",0.5777,0.436,2025-11-08 00:00:00
+517,"['Romance', 'New Adult', 'Business']",0.4376,0.3019,2026-02-20 00:00:00
+518,"['Fantasy', 'Horror', 'Humor']",0.6758,0.2646,2026-01-29 00:00:00
+519,"['Psychology', 'Young Adult']",0.413,0.9077,2025-12-19 00:00:00
+520,"['Spirituality', 'Biography']",0.2648,0.8009,2025-08-01 00:00:00
+521,"['Politics', 'Christian Fiction']",0.2361,0.5595,2025-08-18 00:00:00
+522,"['Nonfiction', 'New Adult']",0.2547,0.3454,2025-07-26 00:00:00
+523,"['Romance', 'Academic']",0.3133,0.3412,2026-03-17 00:00:00
+524,"['Health', 'Crime', 'Romance']",0.5973,0.5074,2025-06-10 00:00:00
+525,"['Sequential Art', 'Mystery', 'History']",0.4164,0.7744,2025-10-05 00:00:00
+526,"['Short Stories', 'History']",0.5849,0.3494,2025-06-07 00:00:00
+527,"['Mystery', 'Academic']",0.5943,0.4232,2025-11-21 00:00:00
+528,"['Historical Fiction', 'Spirituality', 'Politics']",0.102,0.8345,2026-02-01 00:00:00
+529,"['Romance', 'Music']",0.2203,0.2337,2025-10-31 00:00:00
+530,"['Thriller', 'Short Stories']",0.6278,0.3038,2025-08-26 00:00:00
+531,"['Thriller', 'Spirituality']",0.1017,0.2675,2025-08-17 00:00:00
+532,"['Christian Fiction', 'Art']",0.2909,0.6264,2025-11-24 00:00:00
+533,"['Sequential Art', 'Poetry']",0.2279,0.3005,2025-09-26 00:00:00
+534,"['Fantasy', 'Christian', 'Science']",0.3223,0.2024,2025-12-06 00:00:00
+535,"['Paranormal', 'History']",0.3784,0.6407,2025-06-13 00:00:00
+536,"['Self Help', 'Adult Fiction', 'Philosophy']",0.3989,0.2814,2025-11-13 00:00:00
+537,"['Erotica', 'Suspense', 'Art']",0.4266,0.609,2025-11-22 00:00:00
+538,"['Academic', 'Business', 'Short Stories']",0.1976,0.9017,2025-11-18 00:00:00
+539,"['Sequential Art', 'Humor', 'Historical Fiction']",0.5352,0.7532,2026-02-13 00:00:00
+540,"['Humor', 'Politics', 'Erotica']",0.4567,0.7958,2026-01-09 00:00:00
+541,"['Biography', 'Food and Drink', 'Horror']",0.1709,0.6096,2025-06-26 00:00:00
+542,"['Novels', 'Thriller']",0.5801,0.6176,2025-07-21 00:00:00
+543,"['Default', 'Contemporary', 'Erotica']",0.1083,0.3608,2025-07-07 00:00:00
+544,"['Young Adult', 'Crime', 'Music']",0.1391,0.8226,2025-09-16 00:00:00
+545,"['Romance', 'Science', 'Womens Fiction']",0.2612,0.5005,2025-09-20 00:00:00
+546,"['Religion', 'Humor', 'Christian']",0.0198,0.6278,2025-06-16 00:00:00
+547,"['Academic', 'Default', 'Young Adult']",0.4714,0.6738,2025-08-16 00:00:00
+548,"['Mystery', 'Christian Fiction']",0.0907,0.8651,2025-07-12 00:00:00
+549,"['Food and Drink', 'Romance']",0.071,0.4414,2025-10-16 00:00:00
+550,"['Erotica', 'Cultural']",0.1533,0.5915,2026-02-19 00:00:00
+551,"['Religion', 'New Adult']",0.1193,0.6224,2025-08-10 00:00:00
+552,"['Poetry', 'Childrens']",0.0894,0.4617,2025-11-23 00:00:00
+553,"['Poetry', 'Travel']",0.3803,0.3884,2025-06-29 00:00:00
+554,"['Academic', 'Sports and Games', 'Cultural']",0.1202,0.8628,2025-06-13 00:00:00
+555,"['History', 'Travel']",0.3898,0.4242,2025-09-07 00:00:00
+556,"['Science', 'Biography', 'Christian']",0.4039,0.4171,2025-11-08 00:00:00
+557,"['Young Adult', 'Fiction']",0.1235,0.564,2026-01-18 00:00:00
+558,"['History', 'Academic', 'Romance']",0.1714,0.6712,2025-09-28 00:00:00
+559,"['Short Stories', 'Humor', 'Spirituality']",0.3977,0.8105,2026-03-22 00:00:00
+560,"['Psychology', 'Autobiography']",0.2226,0.7794,2025-10-03 00:00:00
+561,"['Philosophy', 'Sequential Art', 'Contemporary']",0.3076,0.6025,2025-07-05 00:00:00
+562,"['Poetry', 'Add a comment']",0.2207,0.9917,2026-02-15 00:00:00
+563,"['Fiction', 'Horror', 'Childrens']",0.0493,0.2564,2025-10-21 00:00:00
+564,"['Academic', 'Contemporary', 'Horror']",0.2697,0.763,2025-08-15 00:00:00
+565,"['Womens Fiction', 'Crime', 'Travel']",0.1565,0.2297,2025-12-08 00:00:00
+566,"['Nonfiction', 'Music', 'Sports and Games']",0.2932,0.8571,2026-02-18 00:00:00
+567,"['Humor', 'Art', 'Self Help']",0.3995,0.7376,2025-11-10 00:00:00
+568,"['Humor', 'Art', 'Historical Fiction']",0.157,0.3622,2025-12-11 00:00:00
+569,"['Classics', 'Business']",0.2075,0.6985,2025-09-10 00:00:00
+570,"['Food and Drink', 'Paranormal', 'Womens Fiction']",0.1409,0.9786,2025-12-27 00:00:00
+571,"['Historical Fiction', 'Short Stories']",0.0996,0.3088,2025-10-21 00:00:00
+572,"['Philosophy', 'Mystery', 'Historical Fiction']",0.4198,0.6983,2025-08-04 00:00:00
+573,"['Spirituality', 'Sequential Art']",0.3043,0.4608,2025-11-08 00:00:00
+574,"['Politics', 'Philosophy']",0.4459,0.3605,2025-06-16 00:00:00
+575,"['Young Adult', 'Academic']",0.2182,0.3721,2026-01-12 00:00:00
+576,"['Horror', 'Sequential Art']",0.3354,0.6594,2026-02-09 00:00:00
+577,"['Childrens', 'Default']",0.1923,0.5268,2025-12-10 00:00:00
+578,"['Suspense', 'Fantasy', 'Health']",0.3292,0.7281,2025-08-22 00:00:00
+579,"['Biography', 'Business', 'Add a comment']",0.4696,0.8081,2025-09-10 00:00:00
+580,"['Fantasy', 'Romance', 'Womens Fiction']",0.2949,0.3957,2025-08-25 00:00:00
+581,"['Psychology', 'Science Fiction']",0.2003,0.6199,2026-02-22 00:00:00
+582,"['History', 'Young Adult', 'Travel']",0.1141,0.3339,2025-09-11 00:00:00
+583,"['Fantasy', 'Horror']",0.42,0.355,2026-02-11 00:00:00
+584,"['Novels', 'Historical']",0.2655,0.69,2025-10-30 00:00:00
+585,"['Art', 'Romance', 'Fantasy']",0.3202,0.9329,2025-07-08 00:00:00
+586,"['Parenting', 'Contemporary']",0.7564,0.7107,2026-02-28 00:00:00
+587,"['Classics', 'Contemporary', 'Academic']",0.2427,0.6937,2025-09-27 00:00:00
+588,"['Biography', 'Thriller', 'Sports and Games']",0.166,0.5321,2025-11-06 00:00:00
+589,"['Travel', 'Health', 'Art']",0.3474,0.5507,2025-12-20 00:00:00
+590,"['Philosophy', 'Mystery']",0.4674,0.2035,2025-11-18 00:00:00
+591,"['Travel', 'Historical Fiction']",0.3342,0.7244,2025-11-13 00:00:00
+592,"['Parenting', 'Young Adult']",0.2863,0.7997,2026-03-02 00:00:00
+593,"['Business', 'Young Adult']",0.3207,0.4527,2025-08-09 00:00:00
+594,"['Christian Fiction', 'Womens Fiction']",0.579,0.2369,2025-10-22 00:00:00
+595,"['History', 'Horror']",0.0987,0.6632,2025-07-24 00:00:00
+596,"['Spirituality', 'Christian Fiction', 'Poetry']",0.2724,0.6325,2026-03-10 00:00:00
+597,"['Psychology', 'Mystery', 'Fiction']",0.3309,0.3431,2026-03-20 00:00:00
+598,"['Sequential Art', 'Science Fiction']",0.5023,0.4658,2026-02-28 00:00:00
+599,"['Art', 'Science Fiction', 'Spirituality']",0.0089,0.4199,2025-12-25 00:00:00
+600,"['Health', 'Cultural']",0.3285,0.3614,2025-08-30 00:00:00
+601,"['Psychology', 'Art']",0.1943,0.7042,2025-12-02 00:00:00
+602,"['New Adult', 'Cultural']",0.2305,0.2922,2025-10-30 00:00:00
+603,"['Health', 'Contemporary', 'Default']",0.4765,0.6676,2025-12-30 00:00:00
+604,"['Science Fiction', 'New Adult', 'Default']",0.263,0.6821,2025-12-22 00:00:00
+605,"['Fantasy', 'Psychology']",0.2756,0.9998,2025-09-05 00:00:00
+606,"['Default', 'Womens Fiction']",0.3106,0.6051,2025-10-11 00:00:00
+607,"['Politics', 'Short Stories', 'Science Fiction']",0.1413,0.6577,2025-09-11 00:00:00
+608,"['Biography', 'Humor', 'Crime']",0.3392,0.7991,2025-08-05 00:00:00
+609,"['Philosophy', 'Novels']",0.1733,0.9038,2025-12-16 00:00:00
+610,"['Christian Fiction', 'Fiction']",0.6185,0.7038,2025-08-04 00:00:00
+611,"['Romance', 'Crime', 'Cultural']",0.1595,0.3503,2025-09-28 00:00:00
+612,"['Food and Drink', 'Crime', 'Adult Fiction']",0.2307,0.7245,2026-03-23 00:00:00
+613,"['Contemporary', 'Nonfiction', 'Poetry']",0.2019,0.4887,2025-12-19 00:00:00
+614,"['Childrens', 'Psychology', 'Classics']",0.0741,0.4546,2025-10-24 00:00:00
+615,"['Add a comment', 'Parenting', 'Paranormal']",0.1082,0.5296,2025-06-18 00:00:00
+616,"['Music', 'Classics']",0.3493,0.3285,2026-01-30 00:00:00
+617,"['Christian Fiction', 'Erotica']",0.3089,0.2055,2025-09-11 00:00:00
+618,"['Crime', 'Humor', 'Politics']",0.0852,0.6922,2025-11-26 00:00:00
+619,"['Classics', 'Mystery']",0.3331,0.8192,2025-12-24 00:00:00
+620,"['Young Adult', 'Self Help', 'Politics']",0.4836,0.433,2025-08-10 00:00:00
+621,"['Humor', 'Young Adult', 'Science']",0.5897,0.7036,2025-09-05 00:00:00
+622,"['Science Fiction', 'Erotica', 'Novels']",0.1368,0.2371,2025-09-05 00:00:00
+623,"['Erotica', 'Paranormal', 'Music']",0.2834,0.3926,2025-08-05 00:00:00
+624,"['Christian', 'Erotica']",0.3984,0.3804,2025-09-28 00:00:00
+625,"['Horror', 'Historical', 'New Adult']",0.4221,0.6821,2025-10-31 00:00:00
+626,"['New Adult', 'Christian']",0.2514,0.6989,2025-07-19 00:00:00
+627,"['Health', 'Fiction']",0.1778,0.6046,2025-11-27 00:00:00
+628,"['Health', 'Novels', 'Classics']",0.049,0.5334,2025-07-15 00:00:00
+629,"['Adult Fiction', 'Short Stories']",0.2003,0.4324,2026-02-01 00:00:00
+630,"['Academic', 'Romance']",0.4667,0.7148,2025-09-12 00:00:00
+631,"['Spirituality', 'Travel', 'Science Fiction']",0.5777,0.5604,2026-02-13 00:00:00
+632,"['Self Help', 'Default']",0.3513,0.9488,2025-10-31 00:00:00
+633,"['Biography', 'Add a comment']",0.3465,0.6981,2025-11-15 00:00:00
+634,"['Historical Fiction', 'Biography']",0.5325,0.9334,2025-11-14 00:00:00
+635,"['Christian', 'Thriller', 'Default']",0.0516,0.2319,2026-02-12 00:00:00
+636,"['Fantasy', 'Short Stories']",0.293,0.868,2025-12-04 00:00:00
+637,"['Science', 'Spirituality']",0.1848,0.5791,2025-12-13 00:00:00
+638,"['Art', 'Autobiography']",0.3441,0.993,2025-06-02 00:00:00
+639,"['Music', 'Thriller']",0.3173,0.797,2025-08-14 00:00:00
+640,"['Spirituality', 'Fantasy']",0.2279,0.2388,2026-01-01 00:00:00
+641,"['Paranormal', 'Christian Fiction']",0.2979,0.2026,2025-08-13 00:00:00
+642,"['Adult Fiction', 'Fantasy', 'Business']",0.4801,0.7453,2025-06-07 00:00:00
+643,"['Poetry', 'Christian', 'Biography']",0.4134,0.6343,2026-03-25 00:00:00
+644,"['Poetry', 'Christian']",0.124,0.9439,2025-07-22 00:00:00
+645,"['Romance', 'Art']",0.0774,0.5238,2025-11-21 00:00:00
+646,"['Contemporary', 'Food and Drink']",0.1046,0.279,2025-06-12 00:00:00
+647,"['Historical Fiction', 'Biography']",0.4179,0.3887,2026-03-20 00:00:00
+648,"['Classics', 'Academic', 'Sports and Games']",0.173,0.5501,2025-09-30 00:00:00
+649,"['Cultural', 'New Adult', 'Business']",0.5454,0.6075,2025-10-04 00:00:00
+650,"['Mystery', 'Biography']",0.4609,0.8014,2026-02-02 00:00:00
+651,"['Paranormal', 'Short Stories', 'Womens Fiction']",0.1828,0.3239,2026-02-18 00:00:00
+652,"['Crime', 'Food and Drink', 'Self Help']",0.0325,0.9002,2025-09-07 00:00:00
+653,"['Short Stories', 'Science Fiction', 'Sequential Art']",0.2167,0.7851,2026-01-15 00:00:00
+654,"['Default', 'Erotica', 'Womens Fiction']",0.0721,0.4457,2025-09-22 00:00:00
+655,"['Fantasy', 'Novels', 'Religion']",0.5935,0.9931,2025-12-11 00:00:00
+656,"['Erotica', 'Cultural']",0.5542,0.2098,2025-06-28 00:00:00
+657,"['Paranormal', 'Add a comment']",0.2996,0.4007,2026-03-19 00:00:00
+658,"['Cultural', 'Parenting']",0.2505,0.4625,2025-09-12 00:00:00
+659,"['Autobiography', 'Science Fiction']",0.1185,0.6818,2025-08-15 00:00:00
+660,"['Religion', 'Childrens', 'Historical Fiction']",0.0934,0.8205,2026-01-16 00:00:00
+661,"['Politics', 'Religion']",0.2614,0.895,2025-12-30 00:00:00
+662,"['Food and Drink', 'Default', 'Self Help']",0.3624,0.8025,2026-01-04 00:00:00
+663,"['Parenting', 'Paranormal', 'Philosophy']",0.4598,0.8553,2025-10-03 00:00:00
+664,"['Short Stories', 'Art', 'Add a comment']",0.3027,0.8626,2026-02-26 00:00:00
+665,"['Novels', 'Erotica']",0.6565,0.4045,2026-01-07 00:00:00
+666,"['Classics', 'Childrens', 'Novels']",0.1726,0.8233,2025-08-05 00:00:00
+667,"['Young Adult', 'Autobiography', 'Christian Fiction']",0.3555,0.571,2025-07-06 00:00:00
+668,"['Historical', 'Paranormal']",0.3691,0.361,2025-09-02 00:00:00
+669,"['Childrens', 'Religion', 'Food and Drink']",0.5086,0.8545,2026-02-25 00:00:00
+670,"['Biography', 'Science']",0.082,0.968,2025-09-08 00:00:00
+671,"['Adult Fiction', 'Childrens']",0.3572,0.946,2025-07-10 00:00:00
+672,"['Sports and Games', 'Thriller', 'Default']",0.2766,0.5415,2026-03-06 00:00:00
+673,"['Cultural', 'Psychology']",0.1065,0.3033,2025-09-21 00:00:00
+674,"['Self Help', 'Childrens', 'Academic']",0.4916,0.5565,2026-03-16 00:00:00
+675,"['Academic', 'Add a comment']",0.4991,0.3426,2025-06-06 00:00:00
+676,"['Business', 'Christian Fiction', 'Historical']",0.085,0.8478,2025-12-23 00:00:00
+677,"['Horror', 'Science Fiction']",0.2891,0.9556,2026-01-22 00:00:00
+678,"['Politics', 'Sports and Games']",0.1964,0.4803,2025-07-09 00:00:00
+679,"['Sports and Games', 'Add a comment', 'Fiction']",0.2318,0.4501,2026-03-02 00:00:00
+680,"['Contemporary', 'Sequential Art', 'Short Stories']",0.2052,0.4039,2026-02-14 00:00:00
+681,"['Music', 'Christian', 'Parenting']",0.1649,0.52,2026-02-17 00:00:00
+682,"['History', 'Nonfiction', 'Childrens']",0.2248,0.3408,2025-11-09 00:00:00
+683,"['History', 'Christian Fiction']",0.7053,0.4254,2026-02-11 00:00:00
+684,"['Erotica', 'Business', 'Sports and Games']",0.3231,0.4774,2026-03-14 00:00:00
+685,"['Sequential Art', 'Food and Drink']",0.4974,0.9695,2025-12-17 00:00:00
+686,"['Historical Fiction', 'Academic', 'Novels']",0.6205,0.5638,2025-11-13 00:00:00
+687,"['Travel', 'Art', 'Cultural']",0.1069,0.4663,2025-09-12 00:00:00
+688,"['Childrens', 'Default', 'Crime']",0.1237,0.7298,2025-09-18 00:00:00
+689,"['Childrens', 'Christian Fiction', 'Religion']",0.3129,0.4608,2025-06-02 00:00:00
+690,"['Biography', 'Young Adult']",0.04,0.4595,2025-12-21 00:00:00
+691,"['Politics', 'Psychology', 'Religion']",0.3454,0.5414,2025-12-01 00:00:00
+692,"['Young Adult', 'Nonfiction', 'Cultural']",0.2047,0.58,2025-11-18 00:00:00
+693,"['Art', 'Historical', 'Music']",0.2243,0.6784,2025-11-13 00:00:00
+694,"['Default', 'Psychology']",0.1607,0.3815,2025-06-15 00:00:00
+695,"['Historical Fiction', 'Autobiography']",0.6609,0.7133,2025-07-20 00:00:00
+696,"['Spirituality', 'Sports and Games', 'Academic']",0.2631,0.3438,2026-01-07 00:00:00
+697,"['Childrens', 'Historical', 'Art']",0.2324,0.6502,2025-07-21 00:00:00
+698,"['Business', 'Science Fiction']",0.1722,0.265,2026-01-22 00:00:00
+699,"['Historical', 'Cultural', 'Christian Fiction']",0.6003,0.3623,2025-12-29 00:00:00
+700,"['Childrens', 'Science Fiction', 'Science']",0.3569,0.3679,2026-01-11 00:00:00
+701,"['Poetry', 'Crime', 'Thriller']",0.4208,0.4893,2025-12-07 00:00:00
+702,"['Classics', 'Music', 'Parenting']",0.0555,0.4984,2025-07-20 00:00:00
+703,"['Religion', 'Christian', 'Novels']",0.3002,0.9136,2025-08-15 00:00:00
+704,"['Autobiography', 'Crime', 'Biography']",0.4554,0.243,2026-02-12 00:00:00
+705,"['Adult Fiction', 'Self Help']",0.0957,0.9231,2025-10-13 00:00:00
+706,"['Romance', 'Parenting', 'Adult Fiction']",0.4227,0.3586,2026-01-18 00:00:00
+707,"['Contemporary', 'Young Adult', 'Science Fiction']",0.2284,0.9111,2026-03-27 00:00:00
+708,"['Romance', 'Science', 'Spirituality']",0.2923,0.7447,2025-09-05 00:00:00
+709,"['Short Stories', 'Childrens', 'Religion']",0.4238,0.7757,2025-06-09 00:00:00
+710,"['Science', 'Sequential Art', 'Erotica']",0.4862,0.9739,2025-12-22 00:00:00
+711,"['Romance', 'Add a comment']",0.2106,0.3143,2026-01-11 00:00:00
+712,"['Contemporary', 'Historical Fiction']",0.2727,0.4812,2025-06-16 00:00:00
+713,"['Self Help', 'Science Fiction', 'Psychology']",0.0131,0.7663,2025-12-18 00:00:00
+714,"['Psychology', 'Spirituality', 'Fiction']",0.6311,0.7901,2026-03-26 00:00:00
+715,"['Short Stories', 'Travel', 'Self Help']",0.4462,0.2913,2026-02-25 00:00:00
+716,"['Autobiography', 'Poetry', 'Paranormal']",0.2737,0.8082,2026-02-28 00:00:00
+717,"['New Adult', 'Music', 'Paranormal']",0.3051,0.611,2026-01-20 00:00:00
+718,"['Parenting', 'Poetry']",0.2467,0.4806,2026-01-01 00:00:00
+719,"['Historical', 'Music']",0.072,0.3267,2025-10-21 00:00:00
+720,"['Politics', 'Fiction', 'Crime']",0.2769,0.6396,2026-01-24 00:00:00
+721,"['Autobiography', 'Suspense']",0.1797,0.4663,2025-12-01 00:00:00
+722,"['Nonfiction', 'Parenting']",0.2176,0.8283,2025-10-17 00:00:00
+723,"['Sequential Art', 'Spirituality', 'Travel']",0.1853,0.611,2025-10-12 00:00:00
+724,"['Sports and Games', 'Horror', 'Crime']",0.3499,0.861,2025-06-10 00:00:00
+725,"['Business', 'Psychology']",0.5098,0.324,2025-06-24 00:00:00
+726,"['Biography', 'Horror']",0.3215,0.3788,2025-11-30 00:00:00
+727,"['Science', 'Psychology']",0.0802,0.8742,2026-03-16 00:00:00
+728,"['Biography', 'Womens Fiction']",0.3182,0.2933,2025-11-24 00:00:00
+729,"['Sequential Art', 'History']",0.2034,0.8383,2026-02-03 00:00:00
+730,"['Cultural', 'Sports and Games']",0.452,0.2838,2025-12-08 00:00:00
+731,"['Cultural', 'Music', 'New Adult']",0.4941,0.4343,2025-11-07 00:00:00
+732,"['Academic', 'Politics']",0.4296,0.8538,2026-01-11 00:00:00
+733,"['Adult Fiction', 'Crime', 'Short Stories']",0.0562,0.3918,2025-11-18 00:00:00
+734,"['Parenting', 'Philosophy']",0.4054,0.2298,2026-02-06 00:00:00
+735,"['Christian', 'Crime']",0.1047,0.5646,2025-10-31 00:00:00
+736,"['Self Help', 'Adult Fiction']",0.1979,0.4471,2025-10-08 00:00:00
+737,"['Art', 'Academic', 'Childrens']",0.1613,0.4292,2025-09-13 00:00:00
+738,"['Default', 'Novels', 'Science Fiction']",0.1723,0.8046,2025-06-15 00:00:00
+739,"['Sequential Art', 'Fantasy']",0.1871,0.4692,2025-12-05 00:00:00
+740,"['Fiction', 'Nonfiction', 'Philosophy']",0.3495,0.9707,2025-09-22 00:00:00
+741,"['Sports and Games', 'Womens Fiction']",0.1679,0.8551,2025-10-31 00:00:00
+742,"['Art', 'Biography']",0.5507,0.8833,2025-11-18 00:00:00
+743,"['Science', 'Autobiography']",0.2736,0.2964,2026-01-02 00:00:00
+744,"['Childrens', 'Womens Fiction']",0.3418,0.3063,2026-02-02 00:00:00
+745,"['Sequential Art', 'Business', 'Short Stories']",0.2412,0.4949,2025-06-15 00:00:00
+746,"['Business', 'Crime']",0.4686,0.3761,2025-06-07 00:00:00
+747,"['Health', 'Historical', 'History']",0.2636,0.5142,2025-11-19 00:00:00
+748,"['Cultural', 'Erotica']",0.0861,0.2221,2025-10-29 00:00:00
+749,"['Thriller', 'Add a comment']",0.3378,0.5225,2025-08-24 00:00:00
+750,"['Suspense', 'Historical']",0.7704,0.3092,2025-09-08 00:00:00
+751,"['Art', 'Suspense']",0.3634,0.7007,2025-12-14 00:00:00
+752,"['Art', 'Spirituality']",0.3187,0.2766,2026-02-12 00:00:00
+753,"['Music', 'Humor', 'Science']",0.0761,0.693,2025-07-10 00:00:00
+754,"['Religion', 'Christian', 'Travel']",0.3153,0.3582,2025-06-20 00:00:00
+755,"['Cultural', 'Self Help', 'Sequential Art']",0.168,0.5061,2025-10-22 00:00:00
+756,"['Christian Fiction', 'Travel']",0.2947,0.2003,2025-10-02 00:00:00
+757,"['Music', 'Adult Fiction']",0.2454,0.396,2026-03-19 00:00:00
+758,"['Mystery', 'Thriller']",0.4044,0.4634,2025-07-05 00:00:00
+759,"['Travel', 'Contemporary', 'Cultural']",0.3748,0.2767,2025-10-18 00:00:00
+760,"['Politics', 'Crime', 'Novels']",0.5198,0.4264,2026-01-18 00:00:00
+761,"['Autobiography', 'Historical', 'Classics']",0.4853,0.6495,2026-03-04 00:00:00
+762,"['Nonfiction', 'Christian Fiction']",0.2619,0.9848,2026-02-23 00:00:00
+763,"['Nonfiction', 'Historical']",0.4184,0.4873,2026-03-19 00:00:00
+764,"['Historical Fiction', 'Womens Fiction']",0.1407,0.7824,2025-06-12 00:00:00
+765,"['Business', 'Psychology']",0.0661,0.3559,2025-11-08 00:00:00
+766,"['Adult Fiction', 'Romance']",0.26,0.6047,2025-10-03 00:00:00
+767,"['Humor', 'Erotica']",0.4909,0.4319,2026-03-05 00:00:00
+768,"['Childrens', 'Short Stories']",0.3046,0.7565,2025-06-10 00:00:00
+769,"['Mystery', 'Christian Fiction']",0.0861,0.6078,2025-12-13 00:00:00
+770,"['Humor', 'Sequential Art']",0.6565,0.8548,2025-09-02 00:00:00
+771,"['Historical Fiction', 'Fiction', 'Classics']",0.2278,0.7121,2025-06-07 00:00:00
+772,"['Add a comment', 'Historical']",0.2466,0.693,2026-01-24 00:00:00
+773,"['Food and Drink', 'Christian']",0.0871,0.9358,2026-03-24 00:00:00
+774,"['Science Fiction', 'Travel', 'Biography']",0.2115,0.5626,2025-08-13 00:00:00
+775,"['Christian Fiction', 'Sequential Art']",0.1355,0.377,2025-12-02 00:00:00
+776,"['Add a comment', 'Art', 'Science Fiction']",0.2648,0.4147,2026-01-05 00:00:00
+777,"['Food and Drink', 'History', 'Autobiography']",0.5069,0.9126,2025-10-29 00:00:00
+778,"['Spirituality', 'Suspense', 'Short Stories']",0.3002,0.4231,2026-03-25 00:00:00
+779,"['Self Help', 'Travel']",0.2749,0.8789,2025-06-21 00:00:00
+780,"['Add a comment', 'Psychology']",0.1099,0.6047,2025-07-18 00:00:00
+781,"['Mystery', 'Fiction']",0.7226,0.8922,2025-08-23 00:00:00
+782,"['Young Adult', 'Novels']",0.0949,0.5495,2025-07-26 00:00:00
+783,"['Thriller', 'Cultural']",0.5166,0.771,2025-11-06 00:00:00
+784,"['Sports and Games', 'Travel', 'Autobiography']",0.1701,0.5959,2025-10-14 00:00:00
+785,"['Poetry', 'Science', 'Sports and Games']",0.2002,0.4625,2025-10-05 00:00:00
+786,"['Autobiography', 'Sequential Art', 'Humor']",0.2911,0.4872,2025-09-13 00:00:00
+787,"['Historical', 'Classics', 'Contemporary']",0.1207,0.3636,2025-09-17 00:00:00
+788,"['Spirituality', 'Philosophy']",0.2652,0.8025,2025-08-27 00:00:00
+789,"['Spirituality', 'Christian', 'Christian Fiction']",0.3254,0.7008,2026-03-23 00:00:00
+790,"['Business', 'Christian Fiction']",0.2548,0.8509,2025-11-28 00:00:00
+791,"['Erotica', 'Classics', 'Childrens']",0.1116,0.367,2025-10-15 00:00:00
+792,"['Classics', 'Historical Fiction', 'Business']",0.4397,0.5598,2026-01-14 00:00:00
+793,"['Christian Fiction', 'Biography']",0.1449,0.8263,2025-08-17 00:00:00
+794,"['Add a comment', 'Sports and Games']",0.3368,0.5533,2025-07-05 00:00:00
+795,"['Biography', 'Novels']",0.688,0.8835,2025-08-13 00:00:00
+796,"['Psychology', 'Humor', 'Politics']",0.3296,0.5749,2026-02-07 00:00:00
+797,"['Poetry', 'Food and Drink']",0.0832,0.7338,2026-03-23 00:00:00
+798,"['Psychology', 'Horror', 'Autobiography']",0.2682,0.4133,2025-11-01 00:00:00
+799,"['New Adult', 'Historical']",0.6067,0.9934,2025-12-22 00:00:00
+800,"['Academic', 'Biography', 'New Adult']",0.1947,0.5722,2026-01-24 00:00:00
+801,"['Religion', 'Science', 'Sequential Art']",0.271,0.9929,2025-09-18 00:00:00
+802,"['Poetry', 'Philosophy']",0.284,0.5776,2026-02-10 00:00:00
+803,"['Food and Drink', 'Contemporary']",0.2175,0.8184,2025-07-30 00:00:00
+804,"['Travel', 'Sports and Games']",0.112,0.3435,2025-06-14 00:00:00
+805,"['Classics', 'Religion']",0.1886,0.4432,2025-06-20 00:00:00
+806,"['Fiction', 'Historical Fiction', 'Contemporary']",0.3126,0.4193,2025-08-05 00:00:00
+807,"['Womens Fiction', 'Erotica']",0.1051,0.6697,2025-06-11 00:00:00
+808,"['Religion', 'Sports and Games', 'Cultural']",0.3742,0.2284,2025-08-14 00:00:00
+809,"['New Adult', 'Adult Fiction']",0.2182,0.2628,2026-01-27 00:00:00
+810,"['Health', 'Business']",0.1792,0.4822,2026-02-12 00:00:00
+811,"['Biography', 'Mystery']",0.4906,0.6933,2026-01-12 00:00:00
+812,"['Default', 'Add a comment', 'Politics']",0.0582,0.9751,2025-12-11 00:00:00
+813,"['Travel', 'Fiction']",0.1331,0.4058,2025-11-17 00:00:00
+814,"['Add a comment', 'Womens Fiction']",0.1833,0.8427,2026-02-15 00:00:00
+815,"['Romance', 'Travel', 'Fiction']",0.2092,0.2915,2026-03-27 00:00:00
+816,"['Food and Drink', 'Childrens']",0.2936,0.2081,2026-01-06 00:00:00
+817,"['Historical', 'Psychology']",0.1579,0.5295,2025-07-25 00:00:00
+818,"['Academic', 'Contemporary', 'Suspense']",0.3873,0.9278,2026-01-29 00:00:00
+819,"['Novels', 'Paranormal', 'Music']",0.334,0.6635,2025-08-07 00:00:00
+820,"['Humor', 'Crime', 'Historical Fiction']",0.3546,0.3649,2025-12-28 00:00:00
+821,"['Religion', 'Parenting', 'Fantasy']",0.2006,0.7285,2025-11-22 00:00:00
+822,"['Music', 'Paranormal', 'Philosophy']",0.3379,0.5394,2025-11-04 00:00:00
+823,"['Fantasy', 'Psychology']",0.2848,0.845,2026-03-13 00:00:00
+824,"['Art', 'Christian Fiction']",0.629,0.7464,2026-02-09 00:00:00
+825,"['Fiction', 'Business']",0.4013,0.9102,2025-10-26 00:00:00
+826,"['Self Help', 'New Adult', 'Add a comment']",0.2348,0.5609,2025-09-14 00:00:00
+827,"['Adult Fiction', 'Christian Fiction', 'Sports and Games']",0.2834,0.7774,2025-11-19 00:00:00
+828,"['Default', 'Spirituality', 'Contemporary']",0.6186,0.6253,2026-03-21 00:00:00
+829,"['Historical Fiction', 'Childrens', 'Novels']",0.4282,0.8713,2025-12-05 00:00:00
+830,"['Mystery', 'Health', 'Sequential Art']",0.2858,0.5392,2025-10-13 00:00:00
+831,"['Fantasy', 'Health']",0.4445,0.6342,2026-01-15 00:00:00
+832,"['Horror', 'Science Fiction', 'Classics']",0.2716,0.6789,2026-03-21 00:00:00
+833,"['Erotica', 'Fiction']",0.4654,0.6207,2026-01-18 00:00:00
+834,"['Politics', 'Biography']",0.366,0.2652,2025-06-06 00:00:00
+835,"['Science Fiction', 'Default']",0.2516,0.9279,2026-03-15 00:00:00
+836,"['Self Help', 'Parenting', 'Erotica']",0.4909,0.6664,2026-02-05 00:00:00
+837,"['Womens Fiction', 'Sports and Games', 'History']",0.3167,0.7783,2025-08-23 00:00:00
+838,"['Art', 'Health']",0.3557,0.7754,2025-12-03 00:00:00
+839,"['Short Stories', 'Religion', 'Contemporary']",0.6833,0.6444,2025-10-31 00:00:00
+840,"['Thriller', 'Biography', 'Christian Fiction']",0.348,0.908,2025-07-18 00:00:00
+841,"['Romance', 'Science']",0.3218,0.4286,2025-06-24 00:00:00
+842,"['Biography', 'Young Adult']",0.2268,0.9753,2025-10-29 00:00:00
+843,"['Philosophy', 'Young Adult']",0.069,0.212,2025-12-11 00:00:00
+844,"['Politics', 'Paranormal', 'Autobiography']",0.0137,0.3299,2025-10-27 00:00:00
+845,"['Adult Fiction', 'Contemporary']",0.1127,0.7783,2025-07-13 00:00:00
+846,"['Crime', 'Paranormal']",0.5474,0.9965,2025-06-24 00:00:00
+847,"['Psychology', 'Fiction', 'Nonfiction']",0.1677,0.372,2025-08-06 00:00:00
+848,"['Fantasy', 'Classics']",0.1258,0.6141,2026-02-27 00:00:00
+849,"['Adult Fiction', 'Horror', 'Philosophy']",0.2644,0.3811,2025-10-04 00:00:00
+850,"['Sports and Games', 'Add a comment', 'Suspense']",0.5364,0.8415,2025-12-21 00:00:00
+851,"['Psychology', 'Sports and Games', 'Travel']",0.3056,0.4574,2026-03-20 00:00:00
+852,"['Classics', 'Romance']",0.4329,0.6217,2025-07-17 00:00:00
+853,"['Sequential Art', 'Erotica', 'Poetry']",0.2728,0.4963,2025-10-09 00:00:00
+854,"['Nonfiction', 'Contemporary', 'Novels']",0.3769,0.8009,2026-01-08 00:00:00
+855,"['Novels', 'Science']",0.1964,0.9297,2025-07-03 00:00:00
+856,"['Adult Fiction', 'Womens Fiction']",0.5408,0.7654,2025-08-12 00:00:00
+857,"['Sports and Games', 'Young Adult']",0.3611,0.6388,2025-08-27 00:00:00
+858,"['Thriller', 'Food and Drink', 'Science']",0.4388,0.9737,2026-01-04 00:00:00
+859,"['Biography', 'Sports and Games']",0.1282,0.4918,2025-08-12 00:00:00
+860,"['Fantasy', 'Fiction', 'Cultural']",0.2728,0.3386,2025-11-20 00:00:00
+861,"['Nonfiction', 'Science Fiction', 'Young Adult']",0.0868,0.2217,2025-12-29 00:00:00
+862,"['Christian Fiction', 'Sequential Art', 'Romance']",0.1828,0.4535,2025-12-29 00:00:00
+863,"['Christian Fiction', 'Paranormal', 'Novels']",0.2749,0.9256,2025-08-15 00:00:00
+864,"['Romance', 'Science Fiction', 'Childrens']",0.5666,0.9213,2026-01-07 00:00:00
+865,"['Mystery', 'Christian Fiction', 'Nonfiction']",0.3614,0.6226,2025-11-09 00:00:00
+866,"['Sports and Games', 'Womens Fiction']",0.4443,0.2218,2025-06-02 00:00:00
+867,"['Add a comment', 'New Adult', 'Womens Fiction']",0.4853,0.4008,2025-12-17 00:00:00
+868,"['Self Help', 'Sports and Games', 'Travel']",0.4553,0.2822,2025-08-08 00:00:00
+869,"['Sports and Games', 'Crime', 'Psychology']",0.3218,0.9699,2025-07-17 00:00:00
+870,"['Young Adult', 'Fantasy']",0.187,0.5435,2025-11-01 00:00:00
+871,"['Art', 'Business']",0.0423,0.3364,2026-02-16 00:00:00
+872,"['Cultural', 'Art']",0.3712,0.5416,2025-06-19 00:00:00
+873,"['Politics', 'Autobiography']",0.169,0.5695,2026-01-31 00:00:00
+874,"['Young Adult', 'History']",0.2236,0.3665,2025-07-05 00:00:00
+875,"['Romance', 'Psychology', 'Paranormal']",0.2935,0.659,2025-11-08 00:00:00
+876,"['Romance', 'Horror', 'Suspense']",0.1798,0.4716,2025-08-19 00:00:00
+877,"['Self Help', 'Crime', 'Nonfiction']",0.213,0.47,2025-10-10 00:00:00
+878,"['Suspense', 'Travel']",0.2452,0.5062,2025-11-23 00:00:00
+879,"['Sports and Games', 'Poetry']",0.1734,0.8948,2025-08-05 00:00:00
+880,"['Travel', 'Young Adult']",0.415,0.7325,2025-09-04 00:00:00
+881,"['Womens Fiction', 'Historical Fiction', 'Business']",0.4275,0.325,2025-11-28 00:00:00
+882,"['Psychology', 'Fantasy']",0.2644,0.811,2026-01-16 00:00:00
+883,"['Psychology', 'Erotica']",0.4397,0.847,2025-07-13 00:00:00
+884,"['Sequential Art', 'Food and Drink', 'Spirituality']",0.3002,0.8384,2025-07-28 00:00:00
+885,"['Art', 'Suspense']",0.0904,0.603,2025-08-18 00:00:00
+886,"['Childrens', 'Christian Fiction', 'Religion']",0.4489,0.4601,2025-09-16 00:00:00
+887,"['Short Stories', 'Crime']",0.5773,0.4085,2025-12-10 00:00:00
+888,"['Default', 'Christian']",0.2635,0.8368,2025-12-15 00:00:00
+889,"['Paranormal', 'Thriller']",0.3445,0.4751,2026-02-19 00:00:00
+890,"['Mystery', 'Young Adult']",0.2485,0.6987,2025-11-29 00:00:00
+891,"['Humor', 'Travel', 'Science Fiction']",0.1479,0.7725,2026-03-06 00:00:00
+892,"['Young Adult', 'Christian Fiction']",0.5409,0.2841,2025-08-04 00:00:00
+893,"['Contemporary', 'Add a comment', 'Erotica']",0.3319,0.4991,2026-01-17 00:00:00
+894,"['Nonfiction', 'Travel', 'Science']",0.359,0.7629,2025-12-05 00:00:00
+895,"['Science Fiction', 'Add a comment', 'Horror']",0.2318,0.6278,2025-11-01 00:00:00
+896,"['Default', 'Fiction', 'Sequential Art']",0.1897,0.2408,2025-11-09 00:00:00
+897,"['Short Stories', 'Horror', 'Sequential Art']",0.3125,0.7031,2025-09-18 00:00:00
+898,"['Philosophy', 'Fiction', 'Cultural']",0.4732,0.5139,2026-03-03 00:00:00
+899,"['Philosophy', 'Mystery']",0.061,0.3062,2025-07-15 00:00:00
+900,"['Christian', 'Sports and Games', 'Fiction']",0.0829,0.8631,2025-07-06 00:00:00
+901,"['Business', 'Philosophy', 'Mystery']",0.1692,0.565,2026-01-12 00:00:00
+902,"['Thriller', 'Biography', 'Spirituality']",0.1877,0.5157,2025-11-07 00:00:00
+903,"['New Adult', 'Food and Drink']",0.2819,0.8955,2025-06-08 00:00:00
+904,"['History', 'Poetry', 'Add a comment']",0.4536,0.4794,2025-06-15 00:00:00
+905,"['Health', 'Travel']",0.1291,0.4889,2025-08-25 00:00:00
+906,"['Health', 'New Adult', 'Thriller']",0.0911,0.428,2025-12-10 00:00:00
+907,"['Adult Fiction', 'Short Stories', 'Contemporary']",0.1632,0.3041,2025-06-25 00:00:00
+908,"['Paranormal', 'Childrens']",0.4846,0.313,2026-03-13 00:00:00
+909,"['Cultural', 'Fantasy']",0.1846,0.3474,2025-07-14 00:00:00
+910,"['Thriller', 'Christian']",0.1293,0.629,2026-01-22 00:00:00
+911,"['Self Help', 'Default']",0.1763,0.4804,2025-11-11 00:00:00
+912,"['Paranormal', 'Food and Drink']",0.1117,0.3028,2026-03-11 00:00:00
+913,"['Humor', 'Add a comment']",0.397,0.8843,2026-03-14 00:00:00
+914,"['Philosophy', 'Health', 'Historical Fiction']",0.2882,0.6123,2026-03-27 00:00:00
+915,"['Self Help', 'Mystery']",0.1487,0.812,2025-08-28 00:00:00
+916,"['Politics', 'Christian', 'Autobiography']",0.4362,0.2772,2025-12-15 00:00:00
+917,"['Mystery', 'Biography']",0.4624,0.9941,2025-11-10 00:00:00
+918,"['Erotica', 'Novels']",0.1963,0.2077,2026-03-06 00:00:00
+919,"['Young Adult', 'Historical Fiction']",0.2459,0.8552,2026-02-12 00:00:00
+920,"['Young Adult', 'Childrens', 'Psychology']",0.2338,0.3919,2025-12-14 00:00:00
+921,"['Historical', 'Cultural', 'Erotica']",0.1258,0.2908,2025-09-15 00:00:00
+922,"['Mystery', 'Christian', 'Horror']",0.195,0.3442,2025-06-12 00:00:00
+923,"['Novels', 'Romance', 'Cultural']",0.5282,0.6171,2025-06-13 00:00:00
+924,"['Cultural', 'Historical Fiction']",0.2212,0.4349,2025-10-06 00:00:00
+925,"['Health', 'Science']",0.2296,1.0,2025-08-20 00:00:00
+926,"['Autobiography', 'Biography', 'Academic']",0.4858,0.6012,2026-01-10 00:00:00
+927,"['Christian Fiction', 'Psychology', 'Nonfiction']",0.3365,0.6972,2025-06-10 00:00:00
+928,"['Psychology', 'Business', 'Novels']",0.1198,0.7379,2025-06-18 00:00:00
+929,"['Paranormal', 'Fiction', 'Academic']",0.5729,0.3842,2025-11-19 00:00:00
+930,"['Poetry', 'Psychology', 'Romance']",0.0561,0.4669,2025-07-22 00:00:00
+931,"['Thriller', 'Music', 'Paranormal']",0.386,0.7187,2025-08-15 00:00:00
+932,"['Mystery', 'Suspense', 'History']",0.1991,0.737,2025-11-07 00:00:00
+933,"['Default', 'Contemporary', 'Paranormal']",0.5445,0.9147,2026-02-20 00:00:00
+934,"['Default', 'Business', 'Art']",0.3008,0.9249,2025-10-10 00:00:00
+935,"['Travel', 'Biography']",0.5493,0.9849,2025-11-08 00:00:00
+936,"['Psychology', 'Add a comment', 'Parenting']",0.196,0.5019,2025-09-19 00:00:00
+937,"['Childrens', 'Paranormal']",0.0278,0.857,2025-06-07 00:00:00
+938,"['Classics', 'Paranormal', 'Travel']",0.0967,0.9876,2025-08-29 00:00:00
+939,"['Music', 'Historical']",0.2036,0.4581,2026-01-21 00:00:00
+940,"['Romance', 'Historical', 'Adult Fiction']",0.1484,0.7479,2025-12-18 00:00:00
+941,"['Psychology', 'Travel']",0.0857,0.5339,2025-09-11 00:00:00
+942,"['Christian', 'Travel']",0.355,0.9095,2026-02-26 00:00:00
+943,"['Fiction', 'New Adult', 'Biography']",0.4171,0.4617,2025-11-30 00:00:00
+944,"['Politics', 'Autobiography', 'Psychology']",0.3194,0.378,2025-06-20 00:00:00
+945,"['Womens Fiction', 'Music']",0.3131,0.3139,2025-10-10 00:00:00
+946,"['Romance', 'Historical', 'Christian']",0.3586,0.4943,2025-12-14 00:00:00
+947,"['Paranormal', 'Parenting']",0.0033,0.5744,2025-06-16 00:00:00
+948,"['Cultural', 'Crime', 'Nonfiction']",0.1315,0.8675,2026-03-01 00:00:00
+949,"['Poetry', 'Horror', 'Fantasy']",0.232,0.3798,2025-09-26 00:00:00
+950,"['Novels', 'Default']",0.2543,0.6226,2025-09-04 00:00:00
+951,"['Suspense', 'Philosophy', 'Mystery']",0.4074,0.7329,2025-06-03 00:00:00
+952,"['Food and Drink', 'Science']",0.4398,0.8647,2025-10-06 00:00:00
+953,"['Historical Fiction', 'Religion', 'History']",0.4449,0.5145,2026-02-26 00:00:00
+954,"['Food and Drink', 'Cultural']",0.2557,0.3927,2025-11-28 00:00:00
+955,"['Mystery', 'Self Help']",0.3501,0.6062,2026-01-21 00:00:00
+956,"['Nonfiction', 'Self Help']",0.2738,0.4303,2026-03-01 00:00:00
+957,"['Historical Fiction', 'Science', 'Short Stories']",0.2461,0.2964,2025-11-06 00:00:00
+958,"['Fiction', 'Default']",0.1839,0.7079,2025-11-17 00:00:00
+959,"['Academic', 'Sequential Art']",0.1898,0.2741,2026-01-23 00:00:00
+960,"['Travel', 'Poetry']",0.0632,0.7653,2025-12-23 00:00:00
+961,"['Classics', 'Romance']",0.2577,0.7545,2026-03-03 00:00:00
+962,"['Mystery', 'Young Adult', 'Philosophy']",0.2039,0.7883,2025-12-31 00:00:00
+963,"['Contemporary', 'Sports and Games']",0.1687,0.4833,2025-12-27 00:00:00
+964,"['Biography', 'Contemporary']",0.1734,0.3064,2025-12-23 00:00:00
+965,"['Psychology', 'Nonfiction', 'Poetry']",0.3294,0.9782,2025-12-22 00:00:00
+966,"['Politics', 'Philosophy']",0.2499,0.8322,2025-11-21 00:00:00
+967,"['Childrens', 'Historical']",0.4948,0.7545,2025-09-09 00:00:00
+968,"['Fantasy', 'Crime', 'Historical Fiction']",0.2101,0.2857,2026-01-02 00:00:00
+969,"['Cultural', 'Biography']",0.2233,0.8718,2025-07-26 00:00:00
+970,"['Adult Fiction', 'Horror', 'Spirituality']",0.3818,0.6903,2026-01-24 00:00:00
+971,"['Politics', 'Add a comment', 'Business']",0.7075,0.671,2025-12-23 00:00:00
+972,"['Young Adult', 'Add a comment', 'Sequential Art']",0.0999,0.8218,2025-08-18 00:00:00
+973,"['Travel', 'Mystery']",0.4342,0.2478,2025-12-14 00:00:00
+974,"['Default', 'Science']",0.2329,0.2825,2025-08-05 00:00:00
+975,"['Childrens', 'Sports and Games', 'Health']",0.5903,0.4872,2025-12-28 00:00:00
+976,"['Science', 'Health', 'Thriller']",0.0709,0.4897,2026-03-14 00:00:00
+977,"['Childrens', 'Travel', 'Young Adult']",0.3537,0.5425,2025-11-19 00:00:00
+978,"['Philosophy', 'Health', 'Short Stories']",0.3762,0.2038,2025-11-20 00:00:00
+979,"['Science Fiction', 'Poetry']",0.3066,0.4445,2025-07-12 00:00:00
+980,"['Contemporary', 'Romance']",0.1004,0.4007,2025-08-04 00:00:00
+981,"['Academic', 'Sports and Games', 'Historical']",0.5507,0.2468,2025-11-28 00:00:00
+982,"['Food and Drink', 'Science Fiction', 'Poetry']",0.323,0.7529,2025-08-16 00:00:00
+983,"['Christian', 'Horror', 'Politics']",0.1093,0.7096,2025-08-02 00:00:00
+984,"['Humor', 'Mystery']",0.3522,0.9225,2025-06-05 00:00:00
+985,"['Politics', 'Historical Fiction']",0.378,0.3616,2026-01-31 00:00:00
+986,"['Short Stories', 'Parenting', 'Thriller']",0.2342,0.2444,2026-02-13 00:00:00
+987,"['Fiction', 'Fantasy']",0.0617,0.9182,2026-03-13 00:00:00
+988,"['Health', 'Add a comment']",0.1024,0.6703,2026-01-19 00:00:00
+989,"['Travel', 'New Adult']",0.3328,0.8111,2025-07-24 00:00:00
+990,"['Default', 'Nonfiction', 'Fantasy']",0.2741,0.5897,2025-07-29 00:00:00
+991,"['Religion', 'Spirituality', 'Food and Drink']",0.0654,0.4555,2025-10-15 00:00:00
+992,"['Politics', 'Spirituality']",0.1084,0.5285,2025-10-07 00:00:00
+993,"['Self Help', 'History', 'Spirituality']",0.6715,0.7537,2026-02-26 00:00:00
+994,"['Food and Drink', 'Romance']",0.5503,0.4437,2026-02-28 00:00:00
+995,"['Sports and Games', 'New Adult', 'Politics']",0.1567,0.3253,2025-06-11 00:00:00
+996,"['Historical Fiction', 'Historical']",0.3199,0.5593,2025-07-08 00:00:00
+997,"['Autobiography', 'Travel', 'Humor']",0.1483,0.662,2026-01-19 00:00:00
+998,"['Mystery', 'Self Help']",0.2367,0.2521,2026-03-09 00:00:00
+999,"['Crime', 'Spirituality']",0.1266,0.5617,2025-08-07 00:00:00
+1000,"['Christian Fiction', 'Religion', 'Romance']",0.4177,0.6818,2026-01-11 00:00:00
+1001,"['Default', 'Parenting', 'Cultural']",0.4694,0.4667,2025-08-11 00:00:00
+1002,"['Religion', 'Fantasy']",0.0819,0.4849,2025-09-21 00:00:00
+1003,"['Historical', 'Science']",0.494,0.8402,2025-07-27 00:00:00
+1004,"['Art', 'Science', 'Crime']",0.4697,0.4074,2025-11-14 00:00:00
+1005,"['Politics', 'Cultural']",0.0832,0.8611,2026-02-24 00:00:00
+1006,"['Music', 'Novels']",0.2023,0.3929,2025-11-04 00:00:00
+1007,"['Politics', 'Fantasy']",0.2245,0.7376,2026-01-23 00:00:00
+1008,"['Travel', 'Sports and Games', 'Mystery']",0.4363,0.2604,2025-09-26 00:00:00
+1009,"['Parenting', 'Poetry', 'Short Stories']",0.3251,0.6077,2025-08-07 00:00:00
+1010,"['Health', 'Mystery']",0.6945,0.88,2026-03-06 00:00:00
+1011,"['Biography', 'Parenting']",0.2031,0.3622,2025-09-06 00:00:00
+1012,"['Childrens', 'Young Adult']",0.307,0.468,2025-08-17 00:00:00
+1013,"['Default', 'Paranormal', 'Womens Fiction']",0.3238,0.2503,2026-01-05 00:00:00
+1014,"['Childrens', 'Business', 'Nonfiction']",0.0943,0.4144,2026-01-30 00:00:00
+1015,"['Business', 'Self Help']",0.2899,0.3671,2025-12-01 00:00:00
+1016,"['Novels', 'Default', 'Suspense']",0.1477,0.2473,2025-07-04 00:00:00
+1017,"['Thriller', 'Christian']",0.0884,0.2585,2025-10-28 00:00:00
+1018,"['Add a comment', 'Adult Fiction']",0.1861,0.3604,2025-09-27 00:00:00
+1019,"['Religion', 'Crime', 'Novels']",0.1072,0.9517,2026-03-06 00:00:00
+1020,"['New Adult', 'Travel', 'Paranormal']",0.6779,0.9798,2025-07-29 00:00:00
+1021,"['Cultural', 'Politics', 'Spirituality']",0.4437,0.578,2025-06-20 00:00:00
+1022,"['Historical', 'Biography', 'Health']",0.4024,0.3998,2025-07-02 00:00:00
+1023,"['Thriller', 'Travel', 'Psychology']",0.3446,0.4222,2026-03-09 00:00:00
+1024,"['Biography', 'Fiction']",0.1521,0.2955,2025-12-29 00:00:00
+1025,"['Poetry', 'Historical']",0.2957,0.3638,2025-10-31 00:00:00
+1026,"['Fiction', 'Suspense', 'Autobiography']",0.2902,0.9509,2025-08-31 00:00:00
+1027,"['Romance', 'Short Stories']",0.3627,0.3534,2025-06-27 00:00:00
+1028,"['Psychology', 'Thriller', 'Art']",0.2969,0.7868,2025-08-03 00:00:00
+1029,"['Christian', 'Classics']",0.4958,0.7016,2026-01-09 00:00:00
+1030,"['Add a comment', 'Christian Fiction']",0.4064,0.6204,2025-06-16 00:00:00
+1031,"['Biography', 'Science', 'Poetry']",0.3265,0.4983,2025-09-23 00:00:00
+1032,"['Womens Fiction', 'Spirituality', 'Short Stories']",0.1333,0.3648,2026-01-14 00:00:00
+1033,"['Health', 'Parenting', 'Crime']",0.1081,0.5974,2025-07-09 00:00:00
+1034,"['Sequential Art', 'Biography', 'Crime']",0.1361,0.6527,2025-07-22 00:00:00
+1035,"['Biography', 'Philosophy']",0.5833,0.6379,2026-01-03 00:00:00
+1036,"['Womens Fiction', 'Sequential Art', 'Sports and Games']",0.2731,0.8602,2025-10-30 00:00:00
+1037,"['Christian Fiction', 'Default']",0.1812,0.7096,2025-12-08 00:00:00
+1038,"['Autobiography', 'Default']",0.4574,0.4241,2026-02-04 00:00:00
+1039,"['Sequential Art', 'Mystery']",0.098,0.3872,2025-11-17 00:00:00
+1040,"['Novels', 'Christian', 'New Adult']",0.2419,0.5364,2025-06-08 00:00:00
+1041,"['Science Fiction', 'Historical']",0.4688,0.5302,2026-03-04 00:00:00
+1042,"['Romance', 'Business', 'Add a comment']",0.1037,0.3583,2025-12-22 00:00:00
+1043,"['Travel', 'Erotica', 'Art']",0.3664,0.7267,2025-09-15 00:00:00
+1044,"['Nonfiction', 'Classics', 'Philosophy']",0.1729,0.8415,2025-09-25 00:00:00
+1045,"['Science', 'Add a comment', 'Health']",0.5247,0.8486,2025-07-02 00:00:00
+1046,"['Self Help', 'Christian']",0.3649,0.2507,2026-02-04 00:00:00
+1047,"['Science Fiction', 'Biography']",0.3318,0.6841,2025-12-06 00:00:00
+1048,"['Childrens', 'Academic', 'Young Adult']",0.3018,0.679,2025-11-14 00:00:00
+1049,"['Fiction', 'Poetry']",0.2638,0.4304,2025-08-24 00:00:00
+1050,"['Romance', 'Humor', 'Default']",0.4773,0.2845,2025-09-27 00:00:00
+1051,"['Crime', 'Paranormal']",0.3592,0.8567,2025-08-14 00:00:00
+1052,"['Young Adult', 'Religion', 'Suspense']",0.2268,0.3845,2025-12-10 00:00:00
+1053,"['Crime', 'Biography', 'Travel']",0.259,0.9793,2026-02-09 00:00:00
+1054,"['Music', 'Young Adult']",0.1267,0.7197,2026-01-10 00:00:00
+1055,"['Science Fiction', 'Nonfiction']",0.2288,0.44,2026-02-28 00:00:00
+1056,"['Historical Fiction', 'Default', 'Spirituality']",0.6614,0.5642,2026-02-16 00:00:00
+1057,"['Poetry', 'Science Fiction', 'Christian Fiction']",0.1626,0.6197,2025-12-21 00:00:00
+1058,"['Cultural', 'Parenting']",0.4522,0.2015,2025-12-04 00:00:00
+1059,"['Food and Drink', 'Self Help', 'Nonfiction']",0.5071,0.2348,2025-09-24 00:00:00
+1060,"['History', 'Contemporary', 'Fiction']",0.2544,0.6291,2026-01-18 00:00:00
+1061,"['Adult Fiction', 'Default', 'Christian Fiction']",0.2731,0.4082,2026-02-16 00:00:00
+1062,"['Childrens', 'Crime']",0.2011,0.6569,2026-01-05 00:00:00
+1063,"['Sequential Art', 'Poetry']",0.1552,0.7436,2025-12-24 00:00:00
+1064,"['Self Help', 'Adult Fiction']",0.1369,0.6136,2025-08-30 00:00:00
+1065,"['Academic', 'Thriller']",0.5095,0.6297,2025-07-25 00:00:00
+1066,"['Business', 'Default']",0.2849,0.7478,2026-03-24 00:00:00
+1067,"['Historical', 'Crime']",0.2373,0.2957,2025-08-04 00:00:00
+1068,"['Classics', 'Default']",0.1574,0.4229,2025-07-27 00:00:00
+1069,"['Fantasy', 'Travel', 'Thriller']",0.3075,0.9114,2025-06-26 00:00:00
+1070,"['Add a comment', 'Fiction']",0.0866,0.7378,2026-03-23 00:00:00
+1071,"['Philosophy', 'Politics', 'Romance']",0.0295,0.3019,2025-09-30 00:00:00
+1072,"['Crime', 'Christian', 'Romance']",0.2871,0.8341,2026-02-03 00:00:00
+1073,"['Childrens', 'Horror', 'Classics']",0.3783,0.368,2025-12-27 00:00:00
+1074,"['Horror', 'Fantasy']",0.3471,0.775,2025-10-05 00:00:00
+1075,"['Business', 'Health']",0.0903,0.2449,2025-06-28 00:00:00
+1076,"['Add a comment', 'Travel', 'Horror']",0.038,0.9922,2025-10-26 00:00:00
+1077,"['Biography', 'Fiction', 'Business']",0.5014,0.8106,2025-06-23 00:00:00
+1078,"['Religion', 'Mystery']",0.2975,0.3361,2025-09-09 00:00:00
+1079,"['Short Stories', 'Politics', 'Nonfiction']",0.4237,0.7782,2025-10-15 00:00:00
+1080,"['Young Adult', 'Science Fiction']",0.2592,0.514,2026-02-04 00:00:00
+1081,"['Christian Fiction', 'Suspense']",0.0864,0.5372,2025-07-03 00:00:00
+1082,"['Sports and Games', 'Biography', 'Womens Fiction']",0.099,0.7406,2025-06-24 00:00:00
+1083,"['Music', 'Christian']",0.4533,0.3257,2025-11-19 00:00:00
+1084,"['Crime', 'Business', 'Horror']",0.0819,0.9083,2025-08-09 00:00:00
+1085,"['Christian', 'Sequential Art']",0.4092,0.6802,2025-09-07 00:00:00
+1086,"['Historical', 'Default']",0.1965,0.6399,2025-07-24 00:00:00
+1087,"['Science Fiction', 'Womens Fiction', 'Add a comment']",0.3737,0.9701,2025-11-25 00:00:00
+1088,"['Fantasy', 'Erotica', 'Mystery']",0.1841,0.712,2026-01-24 00:00:00
+1089,"['Psychology', 'Spirituality', 'Womens Fiction']",0.4431,0.2514,2025-12-16 00:00:00
+1090,"['Mystery', 'Nonfiction', 'Autobiography']",0.3259,0.7555,2025-09-26 00:00:00
+1091,"['Health', 'Christian']",0.2729,0.8475,2025-08-06 00:00:00
+1092,"['Science Fiction', 'Religion', 'Christian']",0.1758,0.3474,2025-09-26 00:00:00
+1093,"['Spirituality', 'Academic']",0.4026,0.8826,2025-09-29 00:00:00
+1094,"['Music', 'Add a comment', 'Art']",0.2541,0.8998,2025-06-28 00:00:00
+1095,"['Academic', 'Add a comment']",0.3385,0.3376,2025-09-11 00:00:00
+1096,"['Religion', 'Childrens']",0.6492,0.6788,2026-03-09 00:00:00
+1097,"['Add a comment', 'Mystery', 'Romance']",0.2669,0.2958,2025-11-18 00:00:00
+1098,"['New Adult', 'Erotica']",0.1424,0.4756,2025-09-04 00:00:00
+1099,"['Psychology', 'Thriller']",0.3569,0.4948,2025-08-20 00:00:00
+1100,"['Crime', 'Romance', 'Paranormal']",0.2745,0.7979,2025-10-08 00:00:00
+1101,"['Historical', 'Poetry']",0.1849,0.799,2026-01-04 00:00:00
+1102,"['Science Fiction', 'Psychology', 'Food and Drink']",0.2393,0.9668,2025-12-01 00:00:00
+1103,"['Academic', 'Classics', 'Short Stories']",0.2757,0.812,2026-02-18 00:00:00
+1104,"['Travel', 'Politics', 'Horror']",0.1559,0.4637,2026-01-03 00:00:00
+1105,"['Poetry', 'Travel']",0.0264,0.6948,2025-10-02 00:00:00
+1106,"['Food and Drink', 'Travel']",0.1985,0.4555,2025-12-29 00:00:00
+1107,"['Spirituality', 'Mystery', 'Romance']",0.3409,0.2625,2025-06-25 00:00:00
+1108,"['Christian Fiction', 'Suspense']",0.1907,0.8613,2026-01-02 00:00:00
+1109,"['Novels', 'Womens Fiction']",0.3271,0.9056,2026-03-02 00:00:00
+1110,"['Self Help', 'Childrens']",0.1226,0.9784,2025-09-18 00:00:00
+1111,"['Psychology', 'Spirituality', 'Paranormal']",0.3993,0.2946,2026-02-17 00:00:00
+1112,"['Philosophy', 'Politics', 'Sequential Art']",0.4283,0.8756,2025-10-13 00:00:00
+1113,"['Autobiography', 'Parenting']",0.3735,0.9269,2025-10-09 00:00:00
+1114,"['Religion', 'Self Help']",0.2654,0.4692,2025-11-05 00:00:00
+1115,"['Health', 'History', 'Sports and Games']",0.358,0.4884,2025-08-28 00:00:00
+1116,"['Biography', 'Sports and Games']",0.1808,0.4118,2025-07-12 00:00:00
+1117,"['Historical', 'History']",0.4688,0.8294,2025-08-22 00:00:00
+1118,"['Mystery', 'Fiction', 'Suspense']",0.2203,0.5825,2026-03-26 00:00:00
+1119,"['Erotica', 'Science']",0.0572,0.4777,2025-12-12 00:00:00
+1120,"['Art', 'Fantasy']",0.112,0.7505,2025-12-17 00:00:00
+1121,"['Suspense', 'Add a comment', 'Fantasy']",0.4224,0.2745,2025-11-12 00:00:00
+1122,"['Self Help', 'Novels']",0.1559,0.378,2025-11-05 00:00:00
+1123,"['Self Help', 'Horror', 'Nonfiction']",0.2301,0.5843,2025-08-16 00:00:00
+1124,"['Psychology', 'New Adult', 'Travel']",0.4116,0.4918,2025-07-31 00:00:00
+1125,"['Science', 'Young Adult', 'Horror']",0.3992,0.881,2025-11-28 00:00:00
+1126,"['Contemporary', 'Travel', 'Science Fiction']",0.3586,0.4254,2025-09-13 00:00:00
+1127,"['Add a comment', 'Parenting']",0.2672,0.7564,2025-07-03 00:00:00
+1128,"['Science Fiction', 'Parenting']",0.1608,0.7407,2025-09-03 00:00:00
+1129,"['Psychology', 'Adult Fiction', 'Womens Fiction']",0.0373,0.4801,2025-12-24 00:00:00
+1130,"['Religion', 'Christian Fiction', 'Travel']",0.566,0.4603,2026-03-02 00:00:00
+1131,"['Sequential Art', 'Academic', 'Poetry']",0.615,0.33,2026-01-03 00:00:00
+1132,"['Christian', 'Cultural']",0.2393,0.5901,2025-12-21 00:00:00
+1133,"['Humor', 'Nonfiction']",0.3334,0.9871,2025-08-08 00:00:00
+1134,"['Business', 'Womens Fiction', 'Humor']",0.5326,0.6161,2025-11-30 00:00:00
+1135,"['Politics', 'Humor', 'Crime']",0.3921,0.33,2025-11-11 00:00:00
+1136,"['Erotica', 'Psychology', 'Historical Fiction']",0.3828,0.7961,2025-06-09 00:00:00
+1137,"['Science', 'Thriller']",0.2695,0.9851,2026-03-17 00:00:00
+1138,"['Science', 'Religion', 'Academic']",0.0977,0.8606,2026-03-21 00:00:00
+1139,"['Travel', 'Academic', 'Science']",0.3326,0.9275,2026-01-16 00:00:00
+1140,"['Erotica', 'Contemporary']",0.1616,0.5949,2025-09-17 00:00:00
+1141,"['Romance', 'Add a comment', 'Crime']",0.3959,0.8629,2025-08-08 00:00:00
+1142,"['Academic', 'Fiction']",0.4911,0.92,2025-12-29 00:00:00
+1143,"['Paranormal', 'Health']",0.775,0.3206,2025-07-22 00:00:00
+1144,"['Horror', 'Classics', 'Religion']",0.5665,0.6971,2026-02-28 00:00:00
+1145,"['Nonfiction', 'Academic', 'Adult Fiction']",0.1206,0.9935,2025-10-13 00:00:00
+1146,"['Christian', 'Adult Fiction']",0.4034,0.2636,2025-10-25 00:00:00
+1147,"['Health', 'Biography', 'Spirituality']",0.1781,0.9472,2025-07-10 00:00:00
+1148,"['Humor', 'Autobiography', 'Default']",0.0645,0.875,2025-09-19 00:00:00
+1149,"['Sports and Games', 'New Adult', 'Fiction']",0.4324,0.3374,2025-08-05 00:00:00
+1150,"['Historical', 'Self Help', 'Spirituality']",0.3241,0.7426,2026-01-19 00:00:00
+1151,"['History', 'Mystery', 'Religion']",0.5748,0.2377,2026-03-21 00:00:00
+1152,"['Paranormal', 'Add a comment']",0.0331,0.4496,2025-12-15 00:00:00
+1153,"['Short Stories', 'Adult Fiction']",0.3445,0.5197,2025-08-31 00:00:00
+1154,"['Politics', 'Religion', 'Thriller']",0.4747,0.4485,2026-01-20 00:00:00
+1155,"['Travel', 'Philosophy', 'Art']",0.468,0.6102,2025-06-10 00:00:00
+1156,"['Crime', 'Add a comment', 'Health']",0.3238,0.7578,2026-01-31 00:00:00
+1157,"['Travel', 'New Adult']",0.1861,0.5351,2026-03-19 00:00:00
+1158,"['Thriller', 'History']",0.2901,0.2103,2025-10-22 00:00:00
+1159,"['Paranormal', 'Historical']",0.3931,0.652,2026-02-18 00:00:00
+1160,"['Science', 'Academic', 'Travel']",0.1261,0.6884,2025-12-17 00:00:00
+1161,"['Horror', 'Business', 'Psychology']",0.125,0.9695,2025-10-27 00:00:00
+1162,"['Self Help', 'Romance', 'New Adult']",0.2582,0.6549,2026-01-08 00:00:00
+1163,"['Christian Fiction', 'Default']",0.2552,0.8671,2025-08-20 00:00:00
+1164,"['Psychology', 'Classics']",0.5187,0.8035,2025-11-23 00:00:00
+1165,"['New Adult', 'Music']",0.3558,0.7687,2025-09-28 00:00:00
+1166,"['Childrens', 'New Adult']",0.4991,0.8408,2025-11-05 00:00:00
+1167,"['Philosophy', 'Autobiography']",0.2368,0.9787,2025-09-24 00:00:00
+1168,"['Add a comment', 'Biography', 'Fantasy']",0.3362,0.6449,2025-07-18 00:00:00
+1169,"['Nonfiction', 'Classics', 'Poetry']",0.4449,0.6378,2026-02-22 00:00:00
+1170,"['Paranormal', 'Erotica', 'Young Adult']",0.2578,0.6088,2026-03-17 00:00:00
+1171,"['Thriller', 'Science']",0.2312,0.2657,2025-07-15 00:00:00
+1172,"['Science', 'Art']",0.2248,0.7049,2025-07-03 00:00:00
+1173,"['Classics', 'Thriller']",0.2455,0.2586,2025-07-19 00:00:00
+1174,"['Historical Fiction', 'Business', 'Contemporary']",0.1431,0.4441,2026-01-29 00:00:00
+1175,"['Business', 'Sequential Art', 'Suspense']",0.282,0.6072,2025-06-12 00:00:00
+1176,"['Self Help', 'Mystery']",0.4372,0.9339,2025-08-18 00:00:00
+1177,"['History', 'Short Stories', 'Fiction']",0.0369,0.5538,2025-10-26 00:00:00
+1178,"['Novels', 'Young Adult', 'Add a comment']",0.1804,0.292,2025-12-20 00:00:00
+1179,"['Add a comment', 'Paranormal']",0.3106,0.6172,2025-10-24 00:00:00
+1180,"['Classics', 'Poetry', 'Novels']",0.3259,0.8486,2025-06-18 00:00:00
+1181,"['Art', 'Academic']",0.1416,0.2418,2025-06-27 00:00:00
+1182,"['Childrens', 'Nonfiction', 'Young Adult']",0.3226,0.8598,2025-07-06 00:00:00
+1183,"['Fantasy', 'Short Stories', 'Science']",0.2205,0.278,2025-07-02 00:00:00
+1184,"['Travel', 'Default', 'Parenting']",0.0847,0.6234,2025-10-24 00:00:00
+1185,"['Contemporary', 'Christian Fiction', 'Politics']",0.1693,0.9851,2025-07-31 00:00:00
+1186,"['Travel', 'Parenting']",0.39,0.2081,2025-12-26 00:00:00
+1187,"['Art', 'Business', 'Novels']",0.3129,0.8278,2025-07-15 00:00:00
+1188,"['Academic', 'Suspense', 'Contemporary']",0.5189,0.4573,2026-03-12 00:00:00
+1189,"['Erotica', 'Parenting']",0.4713,0.9158,2026-03-26 00:00:00
+1190,"['Spirituality', 'Young Adult']",0.2511,0.8798,2025-10-28 00:00:00
+1191,"['Science', 'Christian', 'Default']",0.0812,0.9449,2025-11-10 00:00:00
+1192,"['Food and Drink', 'Parenting']",0.3715,0.9726,2026-01-14 00:00:00
+1193,"['Travel', 'Food and Drink', 'Thriller']",0.2571,0.5217,2025-11-14 00:00:00
+1194,"['Novels', 'Childrens']",0.3069,0.9663,2025-12-28 00:00:00
+1195,"['Novels', 'Cultural', 'Childrens']",0.3395,0.5583,2025-06-16 00:00:00
+1196,"['Historical', 'Religion']",0.0795,0.3225,2025-06-18 00:00:00
+1197,"['Fiction', 'Classics']",0.2275,0.9393,2025-12-27 00:00:00
+1198,"['Historical', 'Paranormal', 'Nonfiction']",0.109,0.4117,2025-09-30 00:00:00
+1199,"['Novels', 'Short Stories', 'Autobiography']",0.1655,0.3922,2025-08-22 00:00:00
+1200,"['Fiction', 'Paranormal']",0.1618,0.2616,2026-03-09 00:00:00
+1201,"['Add a comment', 'Nonfiction', 'Parenting']",0.3187,0.8428,2025-06-12 00:00:00
+1202,"['Philosophy', 'Contemporary', 'Young Adult']",0.2347,0.2161,2026-02-07 00:00:00
+1203,"['Nonfiction', 'Parenting', 'Historical Fiction']",0.1335,0.2302,2025-06-07 00:00:00
+1204,"['Thriller', 'Sports and Games', 'Default']",0.3189,0.4991,2025-11-07 00:00:00
+1205,"['Psychology', 'Religion', 'Autobiography']",0.162,0.7547,2025-09-04 00:00:00
+1206,"['Romance', 'Health', 'Christian']",0.013,0.5005,2025-12-16 00:00:00
+1207,"['Classics', 'Poetry']",0.0256,0.3533,2025-08-03 00:00:00
+1208,"['Childrens', 'Academic', 'Science']",0.2334,0.7851,2025-06-18 00:00:00
+1209,"['Classics', 'Christian Fiction']",0.3206,0.4487,2025-10-09 00:00:00
+1210,"['Poetry', 'Parenting']",0.1413,0.5196,2025-06-17 00:00:00
+1211,"['Spirituality', 'Romance']",0.383,0.2371,2026-02-10 00:00:00
+1212,"['Historical', 'Short Stories', 'Humor']",0.3008,0.8796,2025-11-02 00:00:00
+1213,"['Nonfiction', 'Academic']",0.2304,0.3697,2026-02-28 00:00:00
+1214,"['Womens Fiction', 'Parenting']",0.2898,0.2289,2025-08-03 00:00:00
+1215,"['Politics', 'Crime', 'Historical']",0.1616,0.6901,2025-09-13 00:00:00
+1216,"['Biography', 'Humor', 'Christian']",0.242,0.2005,2025-10-29 00:00:00
+1217,"['Fantasy', 'Science']",0.1515,0.3998,2026-01-01 00:00:00
+1218,"['Young Adult', 'Fiction']",0.0468,0.2981,2026-02-04 00:00:00
+1219,"['Fiction', 'Parenting', 'Historical Fiction']",0.6384,0.9321,2025-07-17 00:00:00
+1220,"['Academic', 'Humor', 'Religion']",0.1698,0.7543,2026-02-25 00:00:00
+1221,"['Autobiography', 'Suspense']",0.1129,0.7668,2025-06-07 00:00:00
+1222,"['Music', 'Science', 'Travel']",0.4803,0.4615,2026-02-13 00:00:00
+1223,"['Default', 'Health']",0.3438,0.6273,2025-11-13 00:00:00
+1224,"['Add a comment', 'Autobiography', 'Politics']",0.2406,0.2602,2026-03-19 00:00:00
+1225,"['Health', 'Humor', 'Philosophy']",0.2362,0.814,2025-09-22 00:00:00
+1226,"['Self Help', 'Sports and Games', 'Novels']",0.0781,0.3929,2026-01-22 00:00:00
+1227,"['Paranormal', 'Christian Fiction']",0.3583,0.7443,2025-12-03 00:00:00
+1228,"['Romance', 'Christian Fiction']",0.245,0.3145,2025-07-11 00:00:00
+1229,"['Paranormal', 'Travel']",0.0979,0.6266,2026-02-16 00:00:00
+1230,"['Philosophy', 'Autobiography', 'Spirituality']",0.2211,0.2842,2025-09-10 00:00:00
+1231,"['Historical', 'Business', 'Default']",0.4203,0.8656,2025-10-31 00:00:00
+1232,"['New Adult', 'Paranormal', 'Fantasy']",0.4429,0.5574,2025-08-27 00:00:00
+1233,"['Religion', 'Erotica']",0.0395,0.3622,2025-10-19 00:00:00
+1234,"['Erotica', 'Politics']",0.2455,0.7801,2025-07-18 00:00:00
+1235,"['Add a comment', 'Humor']",0.1691,0.8339,2025-10-24 00:00:00
+1236,"['Music', 'Religion']",0.5712,0.3034,2025-07-21 00:00:00
+1237,"['Christian', 'Suspense']",0.4076,0.7808,2026-02-26 00:00:00
+1238,"['Philosophy', 'Young Adult']",0.357,0.2119,2026-03-10 00:00:00
+1239,"['Humor', 'Fantasy']",0.3335,0.5426,2026-03-17 00:00:00
+1240,"['Humor', 'Politics', 'Add a comment']",0.211,0.2111,2025-06-07 00:00:00
+1241,"['Food and Drink', 'Religion', 'Romance']",0.2803,0.6578,2025-12-10 00:00:00
+1242,"['Health', 'Autobiography', 'Cultural']",0.1657,0.8401,2025-08-06 00:00:00
+1243,"['Romance', 'Poetry', 'Christian']",0.1017,0.3804,2025-12-13 00:00:00
+1244,"['Travel', 'Art']",0.1514,0.5976,2025-12-14 00:00:00
+1245,"['Science', 'Biography', 'Philosophy']",0.2785,0.9763,2026-03-15 00:00:00
+1246,"['Contemporary', 'Health']",0.4162,0.4276,2026-03-20 00:00:00
+1247,"['Erotica', 'Travel', 'Christian']",0.179,0.8885,2025-10-10 00:00:00
+1248,"['Academic', 'Historical Fiction']",0.3998,0.3796,2026-03-10 00:00:00
+1249,"['Adult Fiction', 'Autobiography']",0.2987,0.2991,2025-08-25 00:00:00
+1250,"['Sports and Games', 'Spirituality']",0.1677,0.7884,2025-07-02 00:00:00
+1251,"['Politics', 'Poetry']",0.0494,0.3102,2025-12-19 00:00:00
+1252,"['Suspense', 'Science', 'Christian Fiction']",0.5417,0.2353,2025-06-17 00:00:00
+1253,"['History', 'Fantasy']",0.4905,0.7956,2025-07-12 00:00:00
+1254,"['Nonfiction', 'Academic']",0.2285,0.8611,2025-09-21 00:00:00
+1255,"['Short Stories', 'Young Adult', 'Childrens']",0.5715,0.7494,2025-10-01 00:00:00
+1256,"['Religion', 'Music']",0.2845,0.2393,2025-08-20 00:00:00
+1257,"['Romance', 'Adult Fiction']",0.7695,0.9589,2025-12-21 00:00:00
+1258,"['Erotica', 'Paranormal']",0.2121,0.7031,2025-10-20 00:00:00
+1259,"['Science Fiction', 'Young Adult']",0.157,0.6547,2025-06-12 00:00:00
+1260,"['Classics', 'Young Adult', 'Historical']",0.2456,0.7632,2025-09-16 00:00:00
+1261,"['New Adult', 'Add a comment']",0.1938,0.7742,2025-12-02 00:00:00
+1262,"['Politics', 'Science Fiction', 'Romance']",0.2379,0.6221,2026-01-04 00:00:00
+1263,"['Historical', 'Religion', 'Fantasy']",0.405,0.4876,2025-12-30 00:00:00
+1264,"['Default', 'Womens Fiction']",0.6986,0.2379,2025-06-02 00:00:00
+1265,"['Food and Drink', 'Add a comment', 'Science Fiction']",0.139,0.7533,2025-07-23 00:00:00
+1266,"['Sports and Games', 'Autobiography']",0.1729,0.2532,2025-10-02 00:00:00
+1267,"['Sequential Art', 'Contemporary']",0.285,0.3786,2026-01-02 00:00:00
+1268,"['Short Stories', 'Contemporary', 'Sequential Art']",0.081,0.2371,2025-09-15 00:00:00
+1269,"['Poetry', 'Parenting', 'Travel']",0.5159,0.9123,2025-07-27 00:00:00
+1270,"['Humor', 'Mystery', 'Cultural']",0.4079,0.7326,2025-08-31 00:00:00
+1271,"['Short Stories', 'Religion']",0.1287,0.6393,2025-09-15 00:00:00
+1272,"['Business', 'Historical Fiction', 'Novels']",0.3405,0.658,2025-07-07 00:00:00
+1273,"['Psychology', 'Crime', 'Travel']",0.5203,0.8458,2026-01-16 00:00:00
+1274,"['Self Help', 'Sequential Art', 'Classics']",0.3491,0.9109,2025-08-05 00:00:00
+1275,"['Food and Drink', 'Adult Fiction', 'Short Stories']",0.3102,0.9436,2025-06-12 00:00:00
+1276,"['Psychology', 'Cultural']",0.1485,0.8704,2026-01-18 00:00:00
+1277,"['Mystery', 'Add a comment']",0.6085,0.6481,2026-02-14 00:00:00
+1278,"['Contemporary', 'Horror', 'New Adult']",0.3661,0.7437,2025-10-24 00:00:00
+1279,"['Art', 'Romance', 'Classics']",0.2457,0.2156,2025-11-12 00:00:00
+1280,"['Crime', 'Adult Fiction']",0.3365,0.212,2026-01-04 00:00:00
+1281,"['Poetry', 'Humor']",0.2826,0.7083,2026-02-12 00:00:00
+1282,"['Thriller', 'Childrens', 'Politics']",0.3399,0.5525,2025-12-22 00:00:00
+1283,"['Historical Fiction', 'Adult Fiction']",0.3387,0.6048,2026-03-19 00:00:00
+1284,"['Classics', 'Business', 'Academic']",0.1435,0.2185,2026-01-21 00:00:00
+1285,"['Business', 'Politics']",0.1346,0.2143,2025-09-11 00:00:00
+1286,"['Christian', 'Poetry', 'Thriller']",0.221,0.8278,2025-10-06 00:00:00
+1287,"['Historical', 'Suspense']",0.2876,0.4382,2025-11-06 00:00:00
+1288,"['Classics', 'Contemporary', 'Young Adult']",0.4023,0.695,2026-03-03 00:00:00
+1289,"['Mystery', 'Politics', 'Add a comment']",0.5531,0.9162,2025-09-06 00:00:00
+1290,"['Cultural', 'Biography', 'Christian Fiction']",0.3706,0.9786,2026-01-21 00:00:00
+1291,"['Parenting', 'Academic', 'Business']",0.2689,0.5744,2025-12-24 00:00:00
+1292,"['Contemporary', 'Science']",0.2954,0.5872,2025-11-19 00:00:00
+1293,"['Romance', 'Historical Fiction']",0.2464,0.7166,2026-01-30 00:00:00
+1294,"['Parenting', 'Spirituality']",0.4273,0.551,2025-07-09 00:00:00
+1295,"['Science', 'Young Adult', 'Spirituality']",0.3688,0.2418,2026-03-01 00:00:00
+1296,"['Science', 'Paranormal']",0.2201,0.8257,2026-01-19 00:00:00
+1297,"['Mystery', 'Historical']",0.409,0.2492,2025-09-12 00:00:00
+1298,"['Novels', 'Crime', 'History']",0.2648,0.2876,2026-02-27 00:00:00
+1299,"['Business', 'Humor', 'Politics']",0.1782,0.7519,2025-08-05 00:00:00
+1300,"['Art', 'Music', 'Historical']",0.1239,0.8743,2026-03-05 00:00:00
+1301,"['Art', 'Nonfiction']",0.2563,0.9425,2025-06-28 00:00:00
+1302,"['Childrens', 'Science']",0.3247,0.469,2026-03-03 00:00:00
+1303,"['Contemporary', 'Humor', 'Self Help']",0.1948,0.4597,2025-08-19 00:00:00
+1304,"['History', 'Music', 'New Adult']",0.1972,0.5369,2025-10-05 00:00:00
+1305,"['Religion', 'Crime']",0.1684,0.5449,2025-08-16 00:00:00
+1306,"['Business', 'Novels', 'Young Adult']",0.1989,0.5427,2025-07-12 00:00:00
+1307,"['Art', 'Science Fiction']",0.077,0.7848,2025-10-06 00:00:00
+1308,"['Erotica', 'Short Stories', 'Food and Drink']",0.6026,0.8143,2025-10-08 00:00:00
+1309,"['Young Adult', 'Science Fiction', 'Christian Fiction']",0.2462,0.7419,2025-10-20 00:00:00
+1310,"['Academic', 'Suspense', 'Science']",0.2281,0.3897,2025-10-11 00:00:00
+1311,"['Art', 'Short Stories', 'Erotica']",0.3715,0.7089,2025-10-11 00:00:00
+1312,"['Womens Fiction', 'Philosophy']",0.2961,0.8289,2026-02-23 00:00:00
+1313,"['New Adult', 'Parenting', 'Thriller']",0.0786,0.7799,2025-09-07 00:00:00
+1314,"['Classics', 'Self Help']",0.4841,0.5648,2025-07-14 00:00:00
+1315,"['Paranormal', 'Horror']",0.1164,0.2241,2025-07-05 00:00:00
+1316,"['Parenting', 'Biography']",0.1195,0.6594,2025-07-29 00:00:00
+1317,"['Horror', 'Academic']",0.6596,0.8514,2026-02-21 00:00:00
+1318,"['Nonfiction', 'Suspense', 'Politics']",0.6759,0.6084,2026-02-04 00:00:00
+1319,"['Psychology', 'Art']",0.1813,0.9027,2025-07-05 00:00:00
+1320,"['Science Fiction', 'Academic', 'Romance']",0.1724,0.6402,2025-07-13 00:00:00
+1321,"['Poetry', 'History', 'Paranormal']",0.3038,0.4366,2025-07-06 00:00:00
+1322,"['Romance', 'Academic', 'Paranormal']",0.4938,0.9893,2025-11-17 00:00:00
+1323,"['Psychology', 'Academic', 'Travel']",0.3169,0.7675,2026-03-16 00:00:00
+1324,"['Horror', 'Music', 'Crime']",0.1999,0.8317,2025-09-17 00:00:00
+1325,"['Add a comment', 'Music', 'Self Help']",0.4579,0.3276,2025-06-13 00:00:00
+1326,"['Contemporary', 'Cultural']",0.2724,0.588,2025-12-22 00:00:00
+1327,"['Suspense', 'Sports and Games', 'Erotica']",0.3506,0.4353,2025-11-18 00:00:00
+1328,"['Music', 'Historical Fiction']",0.6003,0.6685,2026-01-27 00:00:00
+1329,"['Childrens', 'Art', 'Fantasy']",0.1504,0.6975,2025-11-27 00:00:00
+1330,"['Womens Fiction', 'Crime']",0.4968,0.3403,2026-03-24 00:00:00
+1331,"['Suspense', 'Cultural']",0.2659,0.3466,2025-07-29 00:00:00
+1332,"['Travel', 'Cultural']",0.2334,0.6401,2026-02-16 00:00:00
+1333,"['Default', 'Nonfiction', 'Add a comment']",0.3832,0.4413,2025-06-12 00:00:00
+1334,"['Young Adult', 'Autobiography', 'Parenting']",0.0987,0.2835,2026-01-10 00:00:00
+1335,"['Novels', 'Christian']",0.3647,0.689,2026-03-07 00:00:00
+1336,"['Science', 'Adult Fiction']",0.4156,0.476,2025-06-13 00:00:00
+1337,"['Spirituality', 'Politics']",0.1219,0.8442,2025-06-04 00:00:00
+1338,"['Novels', 'Suspense']",0.1616,0.5364,2025-12-29 00:00:00
+1339,"['Novels', 'Crime']",0.3065,0.7398,2025-07-11 00:00:00
+1340,"['Health', 'Mystery']",0.1423,0.2266,2026-01-15 00:00:00
+1341,"['Adult Fiction', 'Classics']",0.1215,0.4091,2025-12-04 00:00:00
+1342,"['Adult Fiction', 'New Adult', 'Contemporary']",0.5617,0.8139,2025-10-27 00:00:00
+1343,"['Food and Drink', 'Sequential Art', 'Sports and Games']",0.2275,0.4333,2025-06-07 00:00:00
+1344,"['Spirituality', 'Religion']",0.3959,0.2182,2025-10-18 00:00:00
+1345,"['Christian', 'Autobiography', 'Suspense']",0.5866,0.742,2025-11-30 00:00:00
+1346,"['Science', 'Self Help']",0.2961,0.9454,2026-03-06 00:00:00
+1347,"['Self Help', 'Travel']",0.3111,0.495,2026-01-18 00:00:00
+1348,"['Christian Fiction', 'Paranormal']",0.6357,0.831,2025-11-15 00:00:00
+1349,"['Autobiography', 'Politics', 'Music']",0.4741,0.9434,2026-03-20 00:00:00
+1350,"['History', 'Mystery']",0.2242,0.3682,2026-03-09 00:00:00
+1351,"['Food and Drink', 'Young Adult']",0.2743,0.9581,2025-12-02 00:00:00
+1352,"['Humor', 'Christian', 'Food and Drink']",0.2409,0.3056,2025-08-05 00:00:00
+1353,"['Humor', 'New Adult', 'Travel']",0.2999,0.5201,2025-10-07 00:00:00
+1354,"['Historical', 'Psychology', 'Cultural']",0.4201,0.3208,2025-08-05 00:00:00
+1355,"['Food and Drink', 'Business', 'Psychology']",0.1109,0.6487,2025-11-07 00:00:00
+1356,"['Short Stories', 'Historical']",0.1137,0.8423,2026-02-04 00:00:00
+1357,"['Spirituality', 'Psychology', 'Add a comment']",0.0694,0.4711,2025-06-12 00:00:00
+1358,"['Novels', 'New Adult', 'Nonfiction']",0.4837,0.5228,2025-12-19 00:00:00
+1359,"['Business', 'Short Stories']",0.1133,0.394,2025-12-14 00:00:00
+1360,"['Add a comment', 'Music', 'Womens Fiction']",0.4688,0.6245,2025-10-27 00:00:00
+1361,"['Short Stories', 'Crime']",0.1952,0.9717,2025-08-28 00:00:00
+1362,"['Religion', 'Add a comment']",0.5238,0.4958,2025-08-25 00:00:00
+1363,"['Philosophy', 'Business', 'Crime']",0.152,0.3725,2025-06-25 00:00:00
+1364,"['Thriller', 'Philosophy']",0.2994,0.3775,2025-06-25 00:00:00
+1365,"['Fantasy', 'Young Adult']",0.3139,0.2938,2025-07-07 00:00:00
+1366,"['Fantasy', 'Health', 'Paranormal']",0.1033,0.7258,2025-09-03 00:00:00
+1367,"['Philosophy', 'Christian Fiction', 'Politics']",0.2746,0.6422,2026-02-19 00:00:00
+1368,"['Thriller', 'Poetry']",0.3208,0.3254,2025-09-21 00:00:00
+1369,"['Short Stories', 'Historical', 'Psychology']",0.2958,0.8398,2025-08-12 00:00:00
+1370,"['Historical Fiction', 'Science']",0.3976,0.7216,2025-09-17 00:00:00
+1371,"['Historical Fiction', 'Humor']",0.1027,0.6403,2025-09-05 00:00:00
+1372,"['Art', 'Self Help', 'Childrens']",0.0165,0.3924,2025-09-03 00:00:00
+1373,"['New Adult', 'Cultural']",0.0606,0.925,2025-09-17 00:00:00
+1374,"['Art', 'Christian']",0.4024,0.7463,2025-09-07 00:00:00
+1375,"['Psychology', 'Adult Fiction', 'Biography']",0.1971,0.8007,2026-02-01 00:00:00
+1376,"['Academic', 'Add a comment']",0.2841,0.7756,2026-02-27 00:00:00
+1377,"['Crime', 'Self Help']",0.1441,0.7822,2025-10-05 00:00:00
+1378,"['Parenting', 'Art', 'Fantasy']",0.449,0.761,2026-01-28 00:00:00
+1379,"['Suspense', 'Short Stories']",0.4185,0.2528,2025-09-05 00:00:00
+1380,"['Travel', 'Classics']",0.2268,0.6737,2025-10-29 00:00:00
+1381,"['Parenting', 'Childrens']",0.1808,0.7884,2025-08-05 00:00:00
+1382,"['Sequential Art', 'Poetry']",0.0822,0.8495,2025-07-24 00:00:00
+1383,"['Business', 'Crime', 'Paranormal']",0.5193,0.9098,2026-03-14 00:00:00
+1384,"['History', 'Mystery']",0.0479,0.4347,2026-01-17 00:00:00
+1385,"['Politics', 'Poetry', 'Classics']",0.1128,0.7922,2025-07-26 00:00:00
+1386,"['Spirituality', 'Historical Fiction', 'Add a comment']",0.2799,0.8574,2026-01-08 00:00:00
+1387,"['Thriller', 'History']",0.5067,0.8244,2025-09-07 00:00:00
+1388,"['Science', 'Christian Fiction']",0.2114,0.4155,2025-10-21 00:00:00
+1389,"['Mystery', 'Spirituality', 'Politics']",0.2838,0.747,2025-08-07 00:00:00
+1390,"['Christian Fiction', 'Health']",0.4265,0.4824,2025-09-04 00:00:00
+1391,"['Music', 'Young Adult', 'Business']",0.324,0.2617,2025-12-26 00:00:00
+1392,"['Religion', 'Cultural', 'Fiction']",0.1098,0.3308,2026-03-07 00:00:00
+1393,"['Mystery', 'Humor', 'Womens Fiction']",0.6347,0.6001,2025-10-12 00:00:00
+1394,"['Thriller', 'Mystery', 'Self Help']",0.1855,0.382,2026-01-19 00:00:00
+1395,"['Health', 'Adult Fiction', 'Novels']",0.1898,0.2112,2025-07-26 00:00:00
+1396,"['Philosophy', 'Science Fiction', 'Crime']",0.2287,0.7536,2025-09-09 00:00:00
+1397,"['Adult Fiction', 'Historical']",0.5289,0.532,2025-07-20 00:00:00
+1398,"['Add a comment', 'New Adult']",0.5676,0.345,2025-08-13 00:00:00
+1399,"['Crime', 'Erotica']",0.0587,0.5403,2025-09-02 00:00:00
+1400,"['Autobiography', 'Novels', 'Adult Fiction']",0.3058,0.9382,2025-06-13 00:00:00
+1401,"['Science Fiction', 'Christian Fiction']",0.5073,0.702,2025-12-21 00:00:00
+1402,"['Christian', 'Horror', 'Christian Fiction']",0.298,0.9681,2025-12-07 00:00:00
+1403,"['Young Adult', 'Self Help', 'Art']",0.3992,0.354,2025-10-18 00:00:00
+1404,"['Mystery', 'Fiction']",0.3618,0.4337,2025-09-09 00:00:00
+1405,"['Fantasy', 'Historical', 'History']",0.2303,0.7731,2025-10-12 00:00:00
+1406,"['Food and Drink', 'Womens Fiction']",0.1793,0.533,2026-01-22 00:00:00
+1407,"['Nonfiction', 'Poetry']",0.3256,0.8557,2025-07-25 00:00:00
+1408,"['Autobiography', 'Thriller', 'Contemporary']",0.3262,0.2845,2026-01-17 00:00:00
+1409,"['Suspense', 'Parenting', 'Business']",0.4687,0.9092,2025-11-28 00:00:00
+1410,"['Add a comment', 'Christian']",0.1344,0.3908,2026-01-03 00:00:00
+1411,"['Romance', 'Sports and Games']",0.5146,0.4249,2025-10-27 00:00:00
+1412,"['Historical', 'Science Fiction']",0.4379,0.4938,2025-08-16 00:00:00
+1413,"['Autobiography', 'Parenting']",0.2664,0.2042,2025-07-01 00:00:00
+1414,"['Poetry', 'Historical Fiction']",0.1363,0.4864,2025-12-13 00:00:00
+1415,"['Science Fiction', 'Erotica']",0.2435,0.2431,2025-09-23 00:00:00
+1416,"['Romance', 'Childrens']",0.3864,0.2991,2026-02-13 00:00:00
+1417,"['Poetry', 'Politics', 'Default']",0.7067,0.2833,2025-12-23 00:00:00
+1418,"['Science', 'Add a comment']",0.0714,0.6267,2025-07-22 00:00:00
+1419,"['Health', 'Science']",0.3776,0.4414,2025-08-30 00:00:00
+1420,"['Humor', 'Academic']",0.6379,0.2984,2026-02-13 00:00:00
+1421,"['Crime', 'Fiction', 'Poetry']",0.3251,0.244,2026-03-20 00:00:00
+1422,"['Academic', 'Paranormal', 'Music']",0.1747,0.6621,2026-01-24 00:00:00
+1423,"['Adult Fiction', 'Classics', 'Young Adult']",0.0479,0.8459,2026-03-02 00:00:00
+1424,"['Parenting', 'Fantasy', 'Adult Fiction']",0.4773,0.4211,2026-02-10 00:00:00
+1425,"['Health', 'Parenting']",0.2082,0.5449,2025-12-29 00:00:00
+1426,"['Womens Fiction', 'Default']",0.0919,0.3516,2026-01-02 00:00:00
+1427,"['Politics', 'Childrens']",0.0633,0.866,2025-07-30 00:00:00
+1428,"['Poetry', 'Erotica', 'Christian Fiction']",0.1294,0.6442,2026-01-28 00:00:00
+1429,"['Humor', 'Womens Fiction']",0.1045,0.2901,2026-01-29 00:00:00
+1430,"['Historical Fiction', 'Science']",0.3282,0.5045,2025-08-11 00:00:00
+1431,"['Horror', 'Romance']",0.0657,0.9949,2025-12-09 00:00:00
+1432,"['Biography', 'Science']",0.3083,0.6182,2025-12-09 00:00:00
+1433,"['Contemporary', 'Sequential Art']",0.1125,0.4294,2025-11-25 00:00:00
+1434,"['Spirituality', 'Science Fiction']",0.083,0.3674,2025-09-12 00:00:00
+1435,"['Thriller', 'Fantasy', 'Childrens']",0.2258,0.5896,2026-01-07 00:00:00
+1436,"['Romance', 'Childrens', 'Health']",0.0894,0.687,2026-03-01 00:00:00
+1437,"['Classics', 'Nonfiction']",0.2208,0.5375,2026-01-11 00:00:00
+1438,"['Suspense', 'Classics', 'New Adult']",0.1791,0.9953,2025-08-03 00:00:00
+1439,"['Add a comment', 'Historical', 'Romance']",0.3269,0.9112,2025-09-06 00:00:00
+1440,"['Poetry', 'New Adult']",0.249,0.3726,2025-10-11 00:00:00
+1441,"['Default', 'Christian']",0.2453,0.8943,2026-02-15 00:00:00
+1442,"['Biography', 'Sequential Art', 'Fiction']",0.2343,0.797,2025-07-30 00:00:00
+1443,"['Paranormal', 'Christian Fiction']",0.2728,0.8558,2025-08-30 00:00:00
+1444,"['Travel', 'Health', 'Parenting']",0.2158,0.2639,2025-08-01 00:00:00
+1445,"['History', 'Science Fiction']",0.0134,0.8741,2026-02-11 00:00:00
+1446,"['Erotica', 'Science Fiction', 'Horror']",0.6573,0.4461,2025-11-21 00:00:00
+1447,"['Romance', 'Adult Fiction']",0.5897,0.8864,2026-02-02 00:00:00
+1448,"['Cultural', 'Womens Fiction']",0.2868,0.6635,2025-07-06 00:00:00
+1449,"['Historical', 'Sequential Art']",0.1868,0.3221,2025-11-27 00:00:00
+1450,"['Romance', 'Paranormal']",0.363,0.7368,2026-02-13 00:00:00
+1451,"['Erotica', 'Travel']",0.2692,0.2554,2026-02-27 00:00:00
+1452,"['Christian', 'Thriller']",0.4327,0.5017,2025-06-21 00:00:00
+1453,"['History', 'Humor']",0.2182,0.4764,2026-01-02 00:00:00
+1454,"['Add a comment', 'Travel']",0.3666,0.2065,2025-06-14 00:00:00
+1455,"['Parenting', 'Paranormal']",0.2393,0.7218,2026-02-10 00:00:00
+1456,"['Adult Fiction', 'Poetry']",0.3871,0.8111,2026-01-08 00:00:00
+1457,"['Health', 'Self Help', 'Psychology']",0.2016,0.3583,2026-01-23 00:00:00
+1458,"['Music', 'Short Stories', 'Travel']",0.4019,0.3898,2026-03-07 00:00:00
+1459,"['History', 'Travel', 'Adult Fiction']",0.5195,0.4286,2026-02-20 00:00:00
+1460,"['Philosophy', 'Christian Fiction']",0.256,0.553,2025-08-13 00:00:00
+1461,"['Cultural', 'Paranormal']",0.1983,0.9308,2025-08-20 00:00:00
+1462,"['Young Adult', 'Sports and Games', 'Parenting']",0.598,0.2465,2025-10-14 00:00:00
+1463,"['Fantasy', 'Crime', 'Business']",0.1937,0.6366,2025-09-23 00:00:00
+1464,"['Science', 'Mystery', 'History']",0.2671,0.4812,2026-03-26 00:00:00
+1465,"['Self Help', 'Romance', 'Christian']",0.0708,0.6086,2025-10-31 00:00:00
+1466,"['Science Fiction', 'Spirituality']",0.2124,0.6738,2025-06-12 00:00:00
+1467,"['Romance', 'Suspense', 'Erotica']",0.4884,0.5892,2025-07-09 00:00:00
+1468,"['Fantasy', 'Novels']",0.3639,0.5066,2026-01-26 00:00:00
+1469,"['Music', 'Suspense', 'Biography']",0.134,0.6943,2026-02-24 00:00:00
+1470,"['Academic', 'Add a comment', 'Health']",0.4544,0.8531,2026-02-24 00:00:00
+1471,"['Science', 'Paranormal', 'Poetry']",0.2287,0.8012,2026-02-21 00:00:00
+1472,"['Womens Fiction', 'Fiction']",0.1195,0.6768,2025-09-26 00:00:00
+1473,"['Business', 'Horror', 'Parenting']",0.408,0.564,2025-09-20 00:00:00
+1474,"['Crime', 'Historical']",0.1955,0.5506,2025-07-26 00:00:00
+1475,"['History', 'Sequential Art', 'Sports and Games']",0.2389,0.3662,2025-06-14 00:00:00
+1476,"['Christian', 'Health']",0.2339,0.4367,2026-01-13 00:00:00
+1477,"['Humor', 'Christian Fiction', 'Fantasy']",0.3643,0.3922,2025-07-24 00:00:00
+1478,"['Womens Fiction', 'Horror']",0.3603,0.3568,2025-08-15 00:00:00
+1479,"['New Adult', 'Christian']",0.093,0.9369,2025-12-22 00:00:00
+1480,"['Humor', 'Short Stories']",0.3288,0.8555,2025-09-17 00:00:00
+1481,"['Paranormal', 'Thriller']",0.1366,0.4042,2025-11-05 00:00:00
+1482,"['Suspense', 'Health']",0.1153,0.2483,2026-01-16 00:00:00
+1483,"['Adult Fiction', 'History', 'Food and Drink']",0.2304,0.5596,2025-11-28 00:00:00
+1484,"['Science', 'Add a comment']",0.1072,0.6092,2025-12-14 00:00:00
+1485,"['Christian Fiction', 'Parenting', 'Historical']",0.2174,0.6255,2025-12-29 00:00:00
+1486,"['Fiction', 'Nonfiction', 'Thriller']",0.2271,0.6836,2026-01-28 00:00:00
+1487,"['Food and Drink', 'Mystery', 'Novels']",0.1746,0.9383,2026-01-15 00:00:00
+1488,"['Christian Fiction', 'Fiction', 'Science']",0.1753,0.8354,2025-09-25 00:00:00
+1489,"['Classics', 'Erotica']",0.1984,0.7642,2026-01-02 00:00:00
+1490,"['Music', 'Food and Drink']",0.1457,0.301,2025-06-13 00:00:00
+1491,"['Suspense', 'Humor', 'Food and Drink']",0.1333,0.7028,2025-12-28 00:00:00
+1492,"['Biography', 'Art']",0.3011,0.5964,2025-12-02 00:00:00
+1493,"['Parenting', 'Health']",0.2107,0.5391,2026-02-22 00:00:00
+1494,"['Paranormal', 'Health']",0.1439,0.2139,2025-11-30 00:00:00
+1495,"['Historical Fiction', 'Christian Fiction', 'Young Adult']",0.4066,0.7754,2026-01-01 00:00:00
+1496,"['Nonfiction', 'Fiction']",0.3763,0.4398,2025-09-26 00:00:00
+1497,"['Spirituality', 'Philosophy']",0.1124,0.8406,2025-07-31 00:00:00
+1498,"['Religion', 'Christian', 'Music']",0.4002,0.8859,2026-01-12 00:00:00
+1499,"['Travel', 'Childrens']",0.4226,0.6335,2025-11-12 00:00:00
+1500,"['Sports and Games', 'Historical Fiction']",0.1044,0.7722,2026-02-02 00:00:00
+1501,"['Business', 'Young Adult', 'Biography']",0.4697,0.2649,2025-07-05 00:00:00
+1502,"['Science Fiction', 'Young Adult']",0.0685,0.644,2025-08-22 00:00:00
+1503,"['Suspense', 'Thriller']",0.1781,0.4433,2025-07-03 00:00:00
+1504,"['Parenting', 'Academic', 'Suspense']",0.2598,0.2927,2025-12-05 00:00:00
+1505,"['Default', 'Philosophy']",0.1876,0.3169,2025-12-22 00:00:00
+1506,"['New Adult', 'Mystery']",0.1499,0.6158,2026-01-14 00:00:00
+1507,"['Add a comment', 'Parenting']",0.6358,0.2443,2025-06-19 00:00:00
+1508,"['Historical', 'Sports and Games', 'Short Stories']",0.3697,0.7771,2025-06-22 00:00:00
+1509,"['Music', 'Childrens']",0.2205,0.6078,2025-09-17 00:00:00
+1510,"['Paranormal', 'Childrens', 'Novels']",0.3009,0.7464,2026-03-05 00:00:00
+1511,"['Womens Fiction', 'Thriller', 'Contemporary']",0.185,0.8882,2025-09-15 00:00:00
+1512,"['Music', 'Erotica', 'Mystery']",0.3604,0.2197,2025-11-06 00:00:00
+1513,"['Adult Fiction', 'Historical']",0.5303,0.5341,2025-12-01 00:00:00
+1514,"['History', 'Paranormal']",0.4794,0.2372,2025-07-31 00:00:00
+1515,"['Childrens', 'Religion']",0.1222,0.5564,2025-09-11 00:00:00
+1516,"['Philosophy', 'Historical Fiction', 'Womens Fiction']",0.5711,0.7026,2025-12-14 00:00:00
+1517,"['Christian Fiction', 'Default']",0.4675,0.7731,2025-11-13 00:00:00
+1518,"['Parenting', 'Spirituality']",0.204,0.3161,2025-12-14 00:00:00
+1519,"['Childrens', 'Paranormal', 'History']",0.1143,0.8674,2026-03-07 00:00:00
+1520,"['Paranormal', 'Fiction', 'Young Adult']",0.4053,0.875,2025-10-28 00:00:00
+1521,"['Music', 'Horror', 'Add a comment']",0.3715,0.5176,2026-03-27 00:00:00
+1522,"['Christian Fiction', 'Novels']",0.3247,0.7524,2025-07-14 00:00:00
+1523,"['Biography', 'Default']",0.047,0.6963,2026-02-14 00:00:00
+1524,"['Short Stories', 'Travel']",0.29,0.3247,2025-07-01 00:00:00
+1525,"['Sports and Games', 'Womens Fiction', 'Contemporary']",0.1746,0.5427,2025-10-20 00:00:00
+1526,"['Contemporary', 'Academic', 'Suspense']",0.1346,0.9916,2026-03-26 00:00:00
+1527,"['Spirituality', 'Fiction']",0.5847,0.3529,2026-01-04 00:00:00
+1528,"['Historical Fiction', 'Academic']",0.3791,0.4036,2025-07-25 00:00:00
+1529,"['Add a comment', 'Science']",0.4114,0.3501,2025-08-15 00:00:00
+1530,"['Psychology', 'Religion', 'Music']",0.2408,0.501,2025-09-15 00:00:00
+1531,"['New Adult', 'Classics']",0.4607,0.7204,2025-08-28 00:00:00
+1532,"['Politics', 'Thriller']",0.1916,0.7467,2026-01-04 00:00:00
+1533,"['Science', 'Religion']",0.1229,0.2021,2026-02-21 00:00:00
+1534,"['Christian', 'Suspense', 'New Adult']",0.2575,0.7204,2025-08-29 00:00:00
+1535,"['Spirituality', 'Default']",0.4738,0.9794,2026-03-19 00:00:00
+1536,"['Travel', 'Humor', 'Art']",0.269,0.5455,2025-06-06 00:00:00
+1537,"['Biography', 'Classics', 'Humor']",0.1197,0.4229,2025-10-12 00:00:00
+1538,"['Humor', 'Poetry', 'Historical']",0.221,0.3064,2025-11-06 00:00:00
+1539,"['Science', 'Science Fiction']",0.3769,0.4304,2025-08-19 00:00:00
+1540,"['Cultural', 'Crime']",0.0334,0.6775,2025-08-03 00:00:00
+1541,"['Poetry', 'Food and Drink']",0.2157,0.7168,2026-02-02 00:00:00
+1542,"['Romance', 'Self Help']",0.2697,0.3723,2025-11-23 00:00:00
+1543,"['Womens Fiction', 'Academic']",0.5616,0.5645,2025-09-22 00:00:00
+1544,"['Travel', 'Contemporary']",0.0798,0.6615,2025-08-05 00:00:00
+1545,"['Adult Fiction', 'Paranormal']",0.3704,0.3646,2025-10-23 00:00:00
+1546,"['Psychology', 'Childrens']",0.0431,0.3621,2025-10-31 00:00:00
+1547,"['Health', 'New Adult', 'Spirituality']",0.166,0.2091,2026-01-09 00:00:00
+1548,"['Spirituality', 'Childrens', 'Politics']",0.2844,0.4325,2025-11-15 00:00:00
+1549,"['Mystery', 'Classics']",0.2217,0.6365,2025-09-07 00:00:00
+1550,"['Romance', 'Historical']",0.3557,0.5014,2026-02-10 00:00:00
+1551,"['Paranormal', 'Music', 'Nonfiction']",0.4184,0.4048,2025-10-31 00:00:00
+1552,"['Humor', 'Fantasy']",0.432,0.4815,2026-01-10 00:00:00
+1553,"['Young Adult', 'Womens Fiction']",0.2258,0.6859,2025-10-09 00:00:00
+1554,"['Historical Fiction', 'Politics']",0.2684,0.6828,2026-03-21 00:00:00
+1555,"['Religion', 'Historical']",0.04,0.8165,2025-06-05 00:00:00
+1556,"['Spirituality', 'Short Stories', 'Fantasy']",0.4257,0.7186,2025-09-18 00:00:00
+1557,"['Food and Drink', 'Erotica', 'Religion']",0.5497,0.7048,2025-10-02 00:00:00
+1558,"['Childrens', 'Erotica', 'Classics']",0.4073,0.8355,2025-12-23 00:00:00
+1559,"['Self Help', 'New Adult']",0.2413,0.815,2025-09-07 00:00:00
+1560,"['Religion', 'Default', 'Thriller']",0.1515,0.783,2025-11-04 00:00:00
+1561,"['Sequential Art', 'Historical Fiction', 'Suspense']",0.3523,0.5918,2025-12-11 00:00:00
+1562,"['Young Adult', 'Music', 'New Adult']",0.1851,0.3538,2025-08-24 00:00:00
+1563,"['Historical', 'Business', 'Christian Fiction']",0.017,0.36,2025-07-04 00:00:00
+1564,"['Thriller', 'Health', 'Horror']",0.1757,0.5558,2026-03-13 00:00:00
+1565,"['Art', 'Novels']",0.4161,0.3128,2025-08-29 00:00:00
+1566,"['Erotica', 'Adult Fiction', 'Travel']",0.4037,0.4528,2025-06-29 00:00:00
+1567,"['Travel', 'Childrens', 'Add a comment']",0.166,0.7126,2025-08-02 00:00:00
+1568,"['Nonfiction', 'Suspense']",0.3667,0.8181,2026-03-08 00:00:00
+1569,"['Music', 'Mystery', 'Art']",0.1676,0.389,2025-10-07 00:00:00
+1570,"['Fiction', 'Sports and Games']",0.2515,0.322,2025-08-16 00:00:00
+1571,"['Crime', 'Add a comment', 'Mystery']",0.3373,0.2201,2026-01-28 00:00:00
+1572,"['Autobiography', 'Thriller', 'Biography']",0.327,0.2795,2026-02-17 00:00:00
+1573,"['Contemporary', 'Philosophy']",0.2735,0.475,2026-01-07 00:00:00
+1574,"['Spirituality', 'Young Adult', 'Science']",0.1531,0.4745,2025-08-01 00:00:00
+1575,"['Fantasy', 'Childrens', 'Health']",0.2913,0.8383,2025-07-08 00:00:00
+1576,"['Sports and Games', 'Default']",0.1283,0.7756,2025-09-23 00:00:00
+1577,"['New Adult', 'Business', 'Historical Fiction']",0.3241,0.4157,2025-08-11 00:00:00
+1578,"['Contemporary', 'Cultural', 'Add a comment']",0.534,0.2802,2025-06-16 00:00:00
+1579,"['Religion', 'Parenting']",0.3197,0.8237,2025-12-16 00:00:00
+1580,"['Add a comment', 'Crime', 'Cultural']",0.0431,0.8995,2025-07-15 00:00:00
+1581,"['Adult Fiction', 'Horror']",0.3011,0.3174,2025-11-09 00:00:00
+1582,"['Classics', 'Art', 'Default']",0.0585,0.2285,2026-03-04 00:00:00
+1583,"['Classics', 'Crime', 'Short Stories']",0.4166,0.3538,2025-12-30 00:00:00
+1584,"['Parenting', 'Art']",0.2168,0.7944,2025-12-10 00:00:00
+1585,"['Business', 'Horror', 'Food and Drink']",0.1528,0.9473,2025-12-11 00:00:00
+1586,"['Music', 'Religion']",0.6125,0.3436,2026-03-26 00:00:00
+1587,"['Music', 'Mystery']",0.081,0.9775,2026-03-25 00:00:00
+1588,"['Classics', 'Crime']",0.348,0.654,2026-03-07 00:00:00
+1589,"['New Adult', 'Sports and Games']",0.2007,0.4122,2026-01-05 00:00:00
+1590,"['Humor', 'Childrens', 'Historical']",0.0888,0.5173,2026-02-26 00:00:00
+1591,"['Science', 'Christian', 'Classics']",0.3037,0.8933,2025-11-29 00:00:00
+1592,"['Sequential Art', 'Young Adult', 'Adult Fiction']",0.1318,0.4221,2025-08-10 00:00:00
+1593,"['Biography', 'Christian Fiction']",0.5138,0.48,2025-06-08 00:00:00
+1594,"['Religion', 'Academic']",0.3662,0.7615,2026-01-22 00:00:00
+1595,"['New Adult', 'Erotica']",0.3632,0.3224,2025-08-01 00:00:00
+1596,"['Academic', 'Humor', 'Novels']",0.2416,0.3637,2025-08-25 00:00:00
+1597,"['Suspense', 'Historical Fiction', 'Autobiography']",0.2685,0.6584,2025-09-18 00:00:00
+1598,"['Romance', 'Poetry']",0.4256,0.4784,2026-03-25 00:00:00
+1599,"['Adult Fiction', 'Poetry']",0.13,0.4136,2026-01-18 00:00:00
+1600,"['Classics', 'Crime', 'Historical Fiction']",0.2824,0.4404,2025-09-25 00:00:00
+1601,"['Food and Drink', 'Crime']",0.1435,0.8335,2025-07-23 00:00:00
+1602,"['Short Stories', 'Horror', 'Philosophy']",0.6998,0.516,2025-11-23 00:00:00
+1603,"['Self Help', 'Novels']",0.3611,0.3195,2025-07-06 00:00:00
+1604,"['Classics', 'Business', 'Music']",0.0572,0.2273,2026-01-11 00:00:00
+1605,"['Religion', 'Paranormal']",0.0748,0.8421,2025-10-05 00:00:00
+1606,"['Sports and Games', 'Sequential Art']",0.0917,0.8293,2025-09-15 00:00:00
+1607,"['Travel', 'Horror']",0.4291,0.5624,2026-03-13 00:00:00
+1608,"['Fantasy', 'Womens Fiction', 'Short Stories']",0.2208,0.3633,2025-08-09 00:00:00
+1609,"['Romance', 'Spirituality']",0.0953,0.4939,2025-07-10 00:00:00
+1610,"['Christian Fiction', 'Crime']",0.1454,0.2036,2025-09-13 00:00:00
+1611,"['Poetry', 'Sequential Art', 'Thriller']",0.2538,0.9692,2025-07-26 00:00:00
+1612,"['Historical Fiction', 'Add a comment', 'Paranormal']",0.2014,0.5066,2026-03-21 00:00:00
+1613,"['Humor', 'Cultural', 'Crime']",0.4077,0.9532,2025-08-17 00:00:00
+1614,"['Young Adult', 'Music', 'Travel']",0.3366,0.7288,2025-06-01 00:00:00
+1615,"['Religion', 'Business', 'New Adult']",0.2114,0.7783,2026-03-04 00:00:00
+1616,"['Sports and Games', 'Historical', 'Historical Fiction']",0.182,0.3047,2025-08-24 00:00:00
+1617,"['Young Adult', 'Sequential Art', 'Default']",0.0865,0.6285,2025-07-13 00:00:00
+1618,"['Philosophy', 'Christian']",0.2211,0.7743,2026-01-21 00:00:00
+1619,"['Fiction', 'Music']",0.5671,0.5322,2025-09-13 00:00:00
+1620,"['Womens Fiction', 'Adult Fiction']",0.4278,0.6304,2025-06-20 00:00:00
+1621,"['Paranormal', 'Christian Fiction', 'Religion']",0.3607,0.6961,2026-02-13 00:00:00
+1622,"['Science', 'New Adult', 'Biography']",0.4138,0.9446,2025-12-14 00:00:00
+1623,"['Food and Drink', 'Biography']",0.2083,0.3468,2025-12-23 00:00:00
+1624,"['Health', 'Philosophy', 'Self Help']",0.5471,0.8214,2026-03-17 00:00:00
+1625,"['Health', 'Contemporary']",0.3437,0.9095,2025-12-28 00:00:00
+1626,"['Adult Fiction', 'Add a comment']",0.449,0.3474,2025-08-01 00:00:00
+1627,"['Art', 'Default', 'Horror']",0.3634,0.3033,2025-06-13 00:00:00
+1628,"['Adult Fiction', 'Music']",0.6387,0.3312,2025-09-15 00:00:00
+1629,"['Biography', 'Novels', 'Christian']",0.3137,0.4257,2025-08-10 00:00:00
+1630,"['Psychology', 'Add a comment', 'Christian']",0.1413,0.5274,2025-09-21 00:00:00
+1631,"['Science Fiction', 'Academic', 'Childrens']",0.2866,0.9136,2025-06-06 00:00:00
+1632,"['Politics', 'Sports and Games', 'Art']",0.4314,0.9491,2025-09-14 00:00:00
+1633,"['New Adult', 'Paranormal', 'Fiction']",0.3099,0.666,2025-06-17 00:00:00
+1634,"['Womens Fiction', 'Parenting']",0.2539,0.7381,2025-11-12 00:00:00
+1635,"['Parenting', 'Erotica']",0.0501,0.2917,2025-12-05 00:00:00
+1636,"['Fantasy', 'Erotica']",0.195,0.3831,2026-03-25 00:00:00
+1637,"['Business', 'New Adult', 'Short Stories']",0.6641,0.2128,2025-09-12 00:00:00
+1638,"['Politics', 'History']",0.1663,0.4711,2025-06-15 00:00:00
+1639,"['Christian Fiction', 'Autobiography', 'Music']",0.4228,0.6982,2025-12-14 00:00:00
+1640,"['Philosophy', 'Contemporary', 'Classics']",0.3371,0.203,2026-03-12 00:00:00
+1641,"['Default', 'Womens Fiction']",0.4855,0.6543,2026-02-16 00:00:00
+1642,"['Novels', 'New Adult', 'Romance']",0.4878,0.3824,2025-12-14 00:00:00
+1643,"['Humor', 'History', 'Philosophy']",0.2988,0.3646,2025-06-03 00:00:00
+1644,"['Paranormal', 'Christian', 'Short Stories']",0.3338,0.34,2025-09-04 00:00:00
+1645,"['Science', 'Default']",0.2975,0.2179,2025-06-22 00:00:00
+1646,"['Classics', 'Novels', 'Womens Fiction']",0.2646,0.4083,2025-11-25 00:00:00
+1647,"['Historical', 'History', 'Historical Fiction']",0.7233,0.2926,2025-08-29 00:00:00
+1648,"['Business', 'Art']",0.145,0.6918,2025-06-18 00:00:00
+1649,"['Politics', 'Cultural', 'Religion']",0.4516,0.3704,2025-08-24 00:00:00
+1650,"['Historical', 'Historical Fiction']",0.1732,0.5031,2025-06-28 00:00:00
+1651,"['Spirituality', 'Historical', 'Contemporary']",0.1584,0.229,2026-01-15 00:00:00
+1652,"['Fiction', 'Suspense', 'Philosophy']",0.0773,0.5607,2025-08-01 00:00:00
+1653,"['Add a comment', 'Politics', 'Classics']",0.2222,0.9957,2026-01-05 00:00:00
+1654,"['Christian', 'Short Stories', 'Mystery']",0.1172,0.3802,2025-07-02 00:00:00
+1655,"['Biography', 'History']",0.2968,0.6854,2025-10-20 00:00:00
+1656,"['Health', 'Christian Fiction']",0.5234,0.4393,2026-01-28 00:00:00
+1657,"['Travel', 'Spirituality']",0.0309,0.9924,2025-07-18 00:00:00
+1658,"['Business', 'Historical', 'History']",0.0849,0.5486,2026-03-20 00:00:00
+1659,"['Fantasy', 'Politics', 'Humor']",0.1182,0.2944,2025-07-13 00:00:00
+1660,"['Cultural', 'Christian Fiction', 'Biography']",0.4485,0.9079,2026-02-06 00:00:00
+1661,"['Business', 'Art']",0.3132,0.6552,2025-10-21 00:00:00
+1662,"['Art', 'Science Fiction']",0.5614,0.2614,2025-11-23 00:00:00
+1663,"['Religion', 'Classics', 'Biography']",0.3585,0.3013,2025-08-16 00:00:00
+1664,"['Novels', 'Default']",0.1233,0.3305,2025-10-15 00:00:00
+1665,"['Suspense', 'Crime', 'Childrens']",0.1445,0.9936,2026-02-27 00:00:00
+1666,"['Christian', 'Science']",0.2246,0.5409,2026-02-03 00:00:00
+1667,"['Autobiography', 'Sports and Games']",0.204,0.302,2025-07-23 00:00:00
+1668,"['Business', 'Childrens', 'Health']",0.2891,0.6082,2025-08-21 00:00:00
+1669,"['Business', 'Short Stories', 'Christian Fiction']",0.2304,0.8685,2025-06-08 00:00:00
+1670,"['Womens Fiction', 'Classics', 'Mystery']",0.6626,0.8284,2025-07-01 00:00:00
+1671,"['Food and Drink', 'Art']",0.2107,0.922,2025-08-09 00:00:00
+1672,"['Suspense', 'Spirituality']",0.5252,0.8429,2025-07-03 00:00:00
+1673,"['Young Adult', 'Womens Fiction']",0.089,0.2486,2025-08-30 00:00:00
+1674,"['Suspense', 'Spirituality', 'Self Help']",0.145,0.2547,2025-11-06 00:00:00
+1675,"['Humor', 'Science']",0.1718,0.5094,2026-03-25 00:00:00
+1676,"['Fantasy', 'Adult Fiction', 'Biography']",0.462,0.9881,2026-03-15 00:00:00
+1677,"['Horror', 'Default', 'Sequential Art']",0.176,0.9727,2025-10-08 00:00:00
+1678,"['Classics', 'Science Fiction']",0.3435,0.2999,2025-12-15 00:00:00
+1679,"['Self Help', 'Science', 'Horror']",0.6189,0.2422,2026-03-18 00:00:00
+1680,"['Contemporary', 'Christian Fiction']",0.2674,0.439,2025-07-30 00:00:00
+1681,"['Humor', 'Classics', 'Sports and Games']",0.1019,0.995,2025-10-13 00:00:00
+1682,"['Psychology', 'Travel']",0.1745,0.6916,2025-12-01 00:00:00
+1683,"['Erotica', 'Nonfiction', 'Politics']",0.2995,0.2796,2025-10-16 00:00:00
+1684,"['Classics', 'Adult Fiction', 'Horror']",0.0487,0.5251,2025-08-18 00:00:00
+1685,"['Adult Fiction', 'Childrens']",0.3082,0.5665,2025-11-10 00:00:00
+1686,"['Cultural', 'Academic', 'Horror']",0.2774,0.6865,2025-09-23 00:00:00
+1687,"['Biography', 'Thriller']",0.4156,0.4433,2026-01-15 00:00:00
+1688,"['Food and Drink', 'Music', 'Suspense']",0.5396,0.6404,2025-12-31 00:00:00
+1689,"['Humor', 'Travel', 'Poetry']",0.2199,0.2223,2025-09-13 00:00:00
+1690,"['Womens Fiction', 'Erotica', 'Childrens']",0.0916,0.7507,2025-11-01 00:00:00
+1691,"['New Adult', 'Biography']",0.4251,0.3946,2025-06-29 00:00:00
+1692,"['Spirituality', 'Adult Fiction']",0.8537,0.2493,2025-08-31 00:00:00
+1693,"['Travel', 'History', 'Thriller']",0.59,0.7189,2025-08-20 00:00:00
+1694,"['Biography', 'Philosophy']",0.1087,0.7454,2025-08-15 00:00:00
+1695,"['Short Stories', 'Autobiography', 'Psychology']",0.0699,0.6926,2025-09-02 00:00:00
+1696,"['Health', 'Historical Fiction']",0.4176,0.9564,2026-01-14 00:00:00
+1697,"['Parenting', 'Young Adult']",0.0503,0.9003,2025-08-03 00:00:00
+1698,"['Science', 'Historical Fiction', 'Philosophy']",0.5041,0.4299,2025-11-20 00:00:00
+1699,"['Short Stories', 'Young Adult']",0.1543,0.6157,2026-03-10 00:00:00
+1700,"['Erotica', 'Health']",0.4849,0.4812,2025-12-14 00:00:00
+1701,"['Health', 'Sports and Games', 'Suspense']",0.1542,0.8742,2025-08-30 00:00:00
+1702,"['Novels', 'Erotica']",0.1783,0.7625,2025-09-28 00:00:00
+1703,"['Nonfiction', 'Contemporary', 'Mystery']",0.3149,0.71,2025-08-26 00:00:00
+1704,"['Parenting', 'Novels']",0.1466,0.8172,2025-06-15 00:00:00
+1705,"['Biography', 'Add a comment']",0.1432,0.6873,2025-09-20 00:00:00
+1706,"['Historical', 'Autobiography', 'Psychology']",0.2793,0.8706,2025-12-25 00:00:00
+1707,"['Self Help', 'Academic', 'Crime']",0.2715,0.7422,2025-07-09 00:00:00
+1708,"['Young Adult', 'Philosophy']",0.3124,0.8721,2025-10-02 00:00:00
+1709,"['Religion', 'Fantasy']",0.1919,0.2906,2026-02-26 00:00:00
+1710,"['Adult Fiction', 'Academic', 'Psychology']",0.3628,0.3959,2026-01-10 00:00:00
+1711,"['Humor', 'Horror', 'Nonfiction']",0.5781,0.4533,2025-08-26 00:00:00
+1712,"['Biography', 'Christian Fiction', 'Short Stories']",0.4286,0.6892,2026-02-05 00:00:00
+1713,"['Politics', 'Self Help']",0.2558,0.917,2025-09-14 00:00:00
+1714,"['Novels', 'Cultural', 'Biography']",0.1409,0.5828,2025-08-21 00:00:00
+1715,"['Young Adult', 'Music', 'Fantasy']",0.1575,0.9094,2025-12-06 00:00:00
+1716,"['Christian', 'Classics']",0.2697,0.4668,2026-01-13 00:00:00
+1717,"['Poetry', 'Nonfiction']",0.2187,0.5596,2026-03-27 00:00:00
+1718,"['Food and Drink', 'Romance']",0.2954,0.6499,2025-12-20 00:00:00
+1719,"['Erotica', 'Travel', 'Academic']",0.1415,0.6111,2026-03-14 00:00:00
+1720,"['Fantasy', 'Mystery']",0.3946,0.5819,2025-12-29 00:00:00
+1721,"['Religion', 'Historical', 'Historical Fiction']",0.3872,0.4741,2025-11-16 00:00:00
+1722,"['Classics', 'Academic', 'Humor']",0.1144,0.9242,2026-01-24 00:00:00
+1723,"['Science', 'Womens Fiction']",0.4049,0.5117,2025-09-17 00:00:00
+1724,"['Sports and Games', 'Childrens', 'Fantasy']",0.3102,0.5377,2025-08-01 00:00:00
+1725,"['Art', 'Politics']",0.1543,0.545,2026-02-21 00:00:00
+1726,"['Self Help', 'Short Stories']",0.3946,0.4139,2025-08-18 00:00:00
+1727,"['Science Fiction', 'Erotica']",0.1373,0.2006,2025-06-07 00:00:00
+1728,"['Self Help', 'Young Adult', 'Fiction']",0.5797,0.6619,2025-08-13 00:00:00
+1729,"['Erotica', 'Politics', 'Poetry']",0.1923,0.9678,2025-09-26 00:00:00
+1730,"['Christian', 'Erotica', 'Spirituality']",0.0649,0.4332,2026-01-23 00:00:00
+1731,"['Fiction', 'Crime']",0.1351,0.6462,2026-03-24 00:00:00
+1732,"['Cultural', 'Mystery']",0.0599,0.391,2026-01-05 00:00:00
+1733,"['History', 'Novels', 'Religion']",0.06,0.6415,2025-11-01 00:00:00
+1734,"['Psychology', 'Womens Fiction', 'Mystery']",0.3943,0.2378,2026-01-31 00:00:00
+1735,"['Default', 'Sequential Art', 'Food and Drink']",0.1185,0.5011,2025-08-12 00:00:00
+1736,"['Biography', 'Sports and Games']",0.4177,0.6787,2025-07-16 00:00:00
+1737,"['Travel', 'Horror']",0.3956,0.5971,2025-06-11 00:00:00
+1738,"['Romance', 'Autobiography', 'History']",0.4055,0.2864,2025-08-21 00:00:00
+1739,"['Fantasy', 'Paranormal', 'Food and Drink']",0.1991,0.3508,2025-09-02 00:00:00
+1740,"['Nonfiction', 'Default']",0.3339,0.4084,2026-03-08 00:00:00
+1741,"['Music', 'Sports and Games', 'Mystery']",0.3318,0.4565,2025-08-22 00:00:00
+1742,"['Christian', 'Humor', 'Classics']",0.231,0.5226,2025-12-27 00:00:00
+1743,"['Art', 'Mystery']",0.3287,0.4252,2025-08-19 00:00:00
+1744,"['New Adult', 'Fantasy']",0.5364,0.4322,2025-12-10 00:00:00
+1745,"['Short Stories', 'Biography']",0.2601,0.6778,2025-10-20 00:00:00
+1746,"['Crime', 'Add a comment', 'Short Stories']",0.4529,0.8699,2025-10-30 00:00:00
+1747,"['Fiction', 'Cultural']",0.2371,0.9277,2026-03-03 00:00:00
+1748,"['Suspense', 'Historical']",0.0712,0.5986,2026-01-21 00:00:00
+1749,"['Novels', 'Short Stories', 'Parenting']",0.2143,0.6349,2026-01-18 00:00:00
+1750,"['Christian', 'Sequential Art', 'Classics']",0.3827,0.8539,2025-12-02 00:00:00
+1751,"['Womens Fiction', 'Autobiography', 'History']",0.0646,0.3245,2025-08-15 00:00:00
+1752,"['Christian Fiction', 'Historical Fiction']",0.1273,0.9157,2026-01-08 00:00:00
+1753,"['Science', 'Spirituality', 'Crime']",0.0608,0.9326,2026-03-18 00:00:00
+1754,"['Psychology', 'History', 'Christian Fiction']",0.208,0.8352,2025-07-05 00:00:00
+1755,"['Womens Fiction', 'Humor', 'Autobiography']",0.1594,0.7879,2026-03-22 00:00:00
+1756,"['Fiction', 'Historical Fiction']",0.5099,0.2115,2025-09-04 00:00:00
+1757,"['Short Stories', 'Science', 'Erotica']",0.4307,0.3577,2025-10-19 00:00:00
+1758,"['Mystery', 'Travel']",0.3395,0.8557,2025-11-23 00:00:00
+1759,"['Fantasy', 'Politics', 'Contemporary']",0.0926,0.7911,2025-06-17 00:00:00
+1760,"['Womens Fiction', 'Psychology']",0.3403,0.5311,2025-06-05 00:00:00
+1761,"['New Adult', 'Travel', 'Self Help']",0.4911,0.8659,2025-08-10 00:00:00
+1762,"['Fantasy', 'Classics', 'Paranormal']",0.2786,0.7735,2026-03-02 00:00:00
+1763,"['Poetry', 'Novels', 'Christian']",0.3541,0.7584,2026-03-27 00:00:00
+1764,"['Historical', 'Thriller', 'Childrens']",0.1181,0.6788,2025-07-01 00:00:00
+1765,"['Historical', 'Short Stories']",0.1948,0.6487,2025-10-28 00:00:00
+1766,"['Religion', 'Fantasy', 'Philosophy']",0.1543,0.5385,2025-08-23 00:00:00
+1767,"['Poetry', 'Fiction', 'Add a comment']",0.2688,0.6928,2025-09-10 00:00:00
+1768,"['Parenting', 'Travel', 'Paranormal']",0.2966,0.7087,2025-11-21 00:00:00
+1769,"['Fantasy', 'Erotica']",0.6382,0.2619,2025-12-10 00:00:00
+1770,"['Art', 'Sequential Art']",0.1249,0.6802,2025-07-07 00:00:00
+1771,"['Nonfiction', 'Historical Fiction', 'Default']",0.2956,0.9819,2025-06-18 00:00:00
+1772,"['Crime', 'Academic', 'Autobiography']",0.1436,0.9712,2025-11-19 00:00:00
+1773,"['Fiction', 'Business']",0.2344,0.4073,2025-10-31 00:00:00
+1774,"['Academic', 'Short Stories', 'Christian Fiction']",0.2255,0.298,2026-03-07 00:00:00
+1775,"['Mystery', 'Christian']",0.3267,0.6431,2026-01-29 00:00:00
+1776,"['Religion', 'Psychology']",0.4257,0.4672,2025-07-01 00:00:00
+1777,"['Philosophy', 'Adult Fiction', 'Politics']",0.3948,0.7257,2025-12-26 00:00:00
+1778,"['Christian Fiction', 'Romance']",0.2564,0.9436,2026-01-01 00:00:00
+1779,"['Science Fiction', 'Spirituality']",0.1767,0.2011,2025-06-03 00:00:00
+1780,"['Thriller', 'Science']",0.0265,0.3669,2025-06-26 00:00:00
+1781,"['Suspense', 'Religion']",0.3636,0.2869,2025-10-22 00:00:00
+1782,"['Health', 'Science Fiction']",0.0891,0.2358,2025-12-27 00:00:00
+1783,"['Romance', 'Science Fiction', 'Childrens']",0.7967,0.3004,2026-02-04 00:00:00
+1784,"['Classics', 'Paranormal']",0.6513,0.8351,2025-09-10 00:00:00
+1785,"['Historical Fiction', 'Sports and Games']",0.0759,0.4136,2026-02-27 00:00:00
+1786,"['Erotica', 'Short Stories', 'Fiction']",0.1544,0.3045,2025-12-01 00:00:00
+1787,"['Christian Fiction', 'Paranormal', 'Erotica']",0.3727,0.5223,2025-06-19 00:00:00
+1788,"['New Adult', 'History', 'Horror']",0.2208,0.4191,2025-06-15 00:00:00
+1789,"['Humor', 'Fiction']",0.4533,0.8126,2025-06-13 00:00:00
+1790,"['Horror', 'Spirituality', 'Contemporary']",0.6931,0.9281,2025-08-23 00:00:00
+1791,"['Biography', 'Music']",0.5617,0.7022,2026-02-11 00:00:00
+1792,"['Thriller', 'Fantasy', 'Academic']",0.1771,0.2339,2025-12-11 00:00:00
+1793,"['Fantasy', 'Autobiography', 'Paranormal']",0.2867,0.7022,2025-12-03 00:00:00
+1794,"['Default', 'Spirituality', 'Parenting']",0.1014,0.9303,2025-07-17 00:00:00
+1795,"['Fantasy', 'Paranormal']",0.1899,0.9818,2026-03-03 00:00:00
+1796,"['Childrens', 'Spirituality', 'Politics']",0.223,0.4352,2025-11-14 00:00:00
+1797,"['Adult Fiction', 'Add a comment', 'Historical Fiction']",0.0678,0.317,2025-12-17 00:00:00
+1798,"['Music', 'Young Adult']",0.181,0.7325,2026-03-06 00:00:00
+1799,"['Art', 'Childrens']",0.2686,0.379,2025-09-20 00:00:00
+1800,"['Parenting', 'Art', 'Sequential Art']",0.1589,0.8308,2025-08-23 00:00:00
+1801,"['Erotica', 'Fantasy']",0.2723,0.9857,2025-11-30 00:00:00
+1802,"['Sports and Games', 'Crime', 'Contemporary']",0.1113,0.7772,2025-12-14 00:00:00
+1803,"['New Adult', 'Fiction', 'Sequential Art']",0.1929,0.789,2026-01-07 00:00:00
+1804,"['Fiction', 'Academic', 'Romance']",0.3643,0.7693,2025-09-11 00:00:00
+1805,"['Childrens', 'Humor', 'Health']",0.1848,0.6413,2025-07-18 00:00:00
+1806,"['Parenting', 'History', 'Philosophy']",0.1916,0.7902,2025-06-14 00:00:00
+1807,"['Mystery', 'Erotica', 'Childrens']",0.2666,0.3161,2025-08-05 00:00:00
+1808,"['Default', 'Art', 'Fiction']",0.1703,0.6893,2026-02-24 00:00:00
+1809,"['Art', 'Adult Fiction', 'Biography']",0.3981,0.5785,2025-12-17 00:00:00
+1810,"['Childrens', 'Music', 'Christian Fiction']",0.429,0.568,2025-10-23 00:00:00
+1811,"['Health', 'Mystery', 'Christian Fiction']",0.4739,0.3021,2026-02-14 00:00:00
+1812,"['Nonfiction', 'Short Stories', 'Erotica']",0.3105,0.667,2026-03-08 00:00:00
+1813,"['Romance', 'Christian']",0.2217,0.8233,2025-08-29 00:00:00
+1814,"['Contemporary', 'Christian', 'Poetry']",0.344,0.2134,2025-10-17 00:00:00
+1815,"['Paranormal', 'Christian Fiction', 'Add a comment']",0.3356,0.6813,2025-09-01 00:00:00
+1816,"['Poetry', 'Christian', 'Christian Fiction']",0.2195,0.9024,2025-06-14 00:00:00
+1817,"['Classics', 'Contemporary', 'Religion']",0.2701,0.9595,2025-06-14 00:00:00
+1818,"['Fiction', 'Romance']",0.3037,0.797,2025-08-05 00:00:00
+1819,"['Humor', 'Fiction', 'Science']",0.0995,0.9508,2026-02-04 00:00:00
+1820,"['Food and Drink', 'Religion', 'Fiction']",0.2675,0.9039,2026-03-15 00:00:00
+1821,"['Suspense', 'Music']",0.2006,0.5021,2026-02-21 00:00:00
+1822,"['Food and Drink', 'New Adult', 'Business']",0.3427,0.4557,2025-08-01 00:00:00
+1823,"['Psychology', 'Cultural', 'Suspense']",0.1005,0.3987,2025-08-24 00:00:00
+1824,"['Sequential Art', 'Short Stories', 'Academic']",0.1249,0.891,2025-12-04 00:00:00
+1825,"['Adult Fiction', 'Spirituality']",0.1566,0.5315,2025-12-16 00:00:00
+1826,"['Horror', 'Young Adult', 'Romance']",0.0278,0.2554,2026-02-02 00:00:00
+1827,"['Novels', 'Fantasy', 'Religion']",0.2711,0.4138,2025-12-03 00:00:00
+1828,"['Academic', 'Christian Fiction', 'Nonfiction']",0.2602,0.2356,2025-10-14 00:00:00
+1829,"['Young Adult', 'Nonfiction']",0.2007,0.2786,2025-09-21 00:00:00
+1830,"['Art', 'Sports and Games']",0.3905,0.5176,2025-10-06 00:00:00
+1831,"['Cultural', 'Novels']",0.254,0.468,2025-08-22 00:00:00
+1832,"['Autobiography', 'Add a comment', 'Paranormal']",0.0694,0.7951,2025-08-02 00:00:00
+1833,"['Philosophy', 'Cultural', 'Science Fiction']",0.1065,0.5798,2025-12-04 00:00:00
+1834,"['Politics', 'Erotica']",0.3322,0.2024,2025-09-01 00:00:00
+1835,"['Mystery', 'Contemporary', 'Default']",0.1204,0.7587,2025-08-22 00:00:00
+1836,"['Christian Fiction', 'Horror', 'Parenting']",0.3226,0.8254,2026-01-16 00:00:00
+1837,"['Poetry', 'Add a comment']",0.2843,0.8768,2026-02-25 00:00:00
+1838,"['Spirituality', 'Health']",0.1739,0.5221,2025-06-19 00:00:00
+1839,"['Sports and Games', 'Autobiography']",0.3681,0.5361,2026-02-23 00:00:00
+1840,"['Humor', 'Philosophy', 'Crime']",0.1491,0.3988,2025-12-02 00:00:00
+1841,"['Parenting', 'Self Help']",0.0536,0.284,2025-06-02 00:00:00
+1842,"['Health', 'Horror', 'Science']",0.4782,0.2762,2025-10-16 00:00:00
+1843,"['Add a comment', 'Music', 'Spirituality']",0.1597,0.9332,2025-06-28 00:00:00
+1844,"['Christian', 'Romance', 'Crime']",0.1225,0.8067,2025-10-11 00:00:00
+1845,"['Biography', 'History', 'Poetry']",0.463,0.9015,2025-12-19 00:00:00
+1846,"['Contemporary', 'Academic']",0.3537,0.8184,2025-07-11 00:00:00
+1847,"['Fiction', 'Religion']",0.5353,0.8731,2026-02-01 00:00:00
+1848,"['Historical', 'Romance']",0.1506,0.7781,2025-09-17 00:00:00
+1849,"['Suspense', 'Romance']",0.2307,0.5793,2025-06-05 00:00:00
+1850,"['Academic', 'Sports and Games', 'Parenting']",0.4669,0.8856,2025-07-25 00:00:00
+1851,"['Spirituality', 'Fiction']",0.181,0.4501,2025-08-22 00:00:00
+1852,"['Parenting', 'Fantasy', 'Historical Fiction']",0.3602,0.9149,2025-07-16 00:00:00
+1853,"['Spirituality', 'Food and Drink', 'Default']",0.3797,0.766,2025-09-24 00:00:00
+1854,"['Horror', 'Philosophy']",0.558,0.3717,2025-12-16 00:00:00
+1855,"['Self Help', 'Christian', 'Academic']",0.3704,0.8579,2025-07-05 00:00:00
+1856,"['Music', 'Art']",0.3496,0.9839,2025-11-22 00:00:00
+1857,"['Sequential Art', 'Classics']",0.1234,0.8418,2025-09-17 00:00:00
+1858,"['Spirituality', 'Suspense', 'Travel']",0.0661,0.7166,2025-08-27 00:00:00
+1859,"['Self Help', 'Science Fiction', 'Sequential Art']",0.1283,0.6999,2025-07-14 00:00:00
+1860,"['History', 'Autobiography', 'Paranormal']",0.6022,0.4602,2026-01-01 00:00:00
+1861,"['Parenting', 'Romance']",0.4237,0.6224,2025-10-14 00:00:00
+1862,"['Business', 'Parenting']",0.1544,0.6859,2025-08-03 00:00:00
+1863,"['Classics', 'Add a comment', 'Science Fiction']",0.2045,0.7214,2025-08-21 00:00:00
+1864,"['Travel', 'Contemporary']",0.4295,0.9303,2025-10-18 00:00:00
+1865,"['Short Stories', 'Mystery', 'Add a comment']",0.1644,0.6551,2025-08-05 00:00:00
+1866,"['Cultural', 'Science Fiction']",0.1765,0.5366,2025-10-26 00:00:00
+1867,"['Politics', 'Science']",0.3961,0.2449,2025-12-26 00:00:00
+1868,"['Romance', 'Academic']",0.3333,0.489,2025-10-02 00:00:00
+1869,"['Biography', 'Childrens']",0.1168,0.9847,2025-07-17 00:00:00
+1870,"['Sports and Games', 'New Adult', 'Classics']",0.3416,0.2946,2026-01-26 00:00:00
+1871,"['Biography', 'Romance', 'Contemporary']",0.3938,0.2867,2025-09-08 00:00:00
+1872,"['Cultural', 'Health', 'Romance']",0.0983,0.234,2025-09-23 00:00:00
+1873,"['Classics', 'New Adult']",0.4729,0.9823,2025-11-17 00:00:00
+1874,"['Historical', 'Add a comment']",0.0528,0.4609,2026-02-01 00:00:00
+1875,"['Default', 'Music', 'Novels']",0.1029,0.2785,2026-03-17 00:00:00
+1876,"['Sequential Art', 'Parenting']",0.52,0.451,2026-01-21 00:00:00
+1877,"['Food and Drink', 'Romance', 'Religion']",0.5831,0.5486,2025-08-29 00:00:00
+1878,"['Mystery', 'Parenting', 'Academic']",0.2986,0.452,2025-07-26 00:00:00
+1879,"['Religion', 'Erotica', 'Romance']",0.2491,0.6049,2026-02-27 00:00:00
+1880,"['Crime', 'Suspense']",0.4534,0.8407,2025-12-20 00:00:00
+1881,"['Autobiography', 'Fiction']",0.3991,0.6652,2026-01-03 00:00:00
+1882,"['Contemporary', 'Romance']",0.633,0.3581,2025-07-17 00:00:00
+1883,"['Erotica', 'Cultural', 'Christian']",0.6703,0.492,2025-09-14 00:00:00
+1884,"['Add a comment', 'Womens Fiction']",0.0874,0.6964,2025-07-01 00:00:00
+1885,"['Christian Fiction', 'Cultural', 'Short Stories']",0.1472,0.3699,2026-01-06 00:00:00
+1886,"['Thriller', 'Horror']",0.3254,0.78,2025-07-17 00:00:00
+1887,"['Music', 'Adult Fiction']",0.2944,0.9841,2025-09-24 00:00:00
+1888,"['Politics', 'Classics']",0.6248,0.8684,2026-01-29 00:00:00
+1889,"['Default', 'Biography', 'Paranormal']",0.2773,0.6345,2025-10-19 00:00:00
+1890,"['Science Fiction', 'Cultural', 'Adult Fiction']",0.1702,0.9406,2025-06-29 00:00:00
+1891,"['Womens Fiction', 'Erotica', 'Cultural']",0.2867,0.2031,2025-08-24 00:00:00
+1892,"['Contemporary', 'Travel', 'Academic']",0.2503,0.9833,2025-12-03 00:00:00
+1893,"['Mystery', 'Poetry', 'Christian']",0.0513,0.4241,2025-06-16 00:00:00
+1894,"['Psychology', 'Nonfiction']",0.0635,0.4464,2026-02-24 00:00:00
+1895,"['Philosophy', 'Romance', 'Default']",0.5474,0.9179,2026-01-05 00:00:00
+1896,"['Spirituality', 'New Adult', 'Poetry']",0.3688,0.7911,2025-08-29 00:00:00
+1897,"['Fantasy', 'Young Adult']",0.1883,0.4205,2025-08-10 00:00:00
+1898,"['Philosophy', 'Self Help', 'Academic']",0.0667,0.5758,2025-11-22 00:00:00
+1899,"['Crime', 'Add a comment']",0.3194,0.4122,2026-01-29 00:00:00
+1900,"['Cultural', 'Novels', 'Travel']",0.207,0.3927,2025-09-24 00:00:00
+1901,"['Business', 'Fiction', 'Christian']",0.3704,0.3943,2025-08-18 00:00:00
+1902,"['Self Help', 'Historical Fiction']",0.0588,0.6343,2026-02-04 00:00:00
+1903,"['Academic', 'Horror']",0.3298,0.8316,2025-08-12 00:00:00
+1904,"['Suspense', 'Philosophy', 'Young Adult']",0.1801,0.963,2026-01-27 00:00:00
+1905,"['Novels', 'Sequential Art', 'Erotica']",0.4737,0.613,2026-01-07 00:00:00
+1906,"['Thriller', 'Health']",0.4913,0.9584,2025-08-19 00:00:00
+1907,"['Fiction', 'Romance', 'Humor']",0.3075,0.2433,2025-07-29 00:00:00
+1908,"['Adult Fiction', 'Crime', 'Novels']",0.3881,0.7244,2025-06-13 00:00:00
+1909,"['Short Stories', 'Mystery', 'Christian Fiction']",0.1673,0.2776,2025-08-26 00:00:00
+1910,"['Add a comment', 'Novels']",0.2802,0.4816,2025-07-08 00:00:00
+1911,"['Spirituality', 'Food and Drink']",0.3346,0.7382,2025-06-23 00:00:00
+1912,"['Childrens', 'Humor', 'Default']",0.5555,0.3411,2025-07-17 00:00:00
+1913,"['Science', 'Thriller', 'Historical']",0.5665,0.9985,2026-02-17 00:00:00
+1914,"['Christian', 'Politics']",0.2464,0.2704,2025-08-20 00:00:00
+1915,"['Poetry', 'Historical Fiction', 'Novels']",0.1925,0.6075,2025-10-13 00:00:00
+1916,"['Travel', 'Christian']",0.1327,0.6155,2026-03-11 00:00:00
+1917,"['Add a comment', 'Art', 'Novels']",0.5242,0.8421,2026-01-13 00:00:00
+1918,"['Health', 'New Adult']",0.0483,0.6794,2025-09-15 00:00:00
+1919,"['Parenting', 'Politics', 'Womens Fiction']",0.0133,0.2486,2025-09-18 00:00:00
+1920,"['Adult Fiction', 'Paranormal', 'History']",0.5329,0.2023,2025-11-17 00:00:00
+1921,"['Science Fiction', 'Crime', 'Travel']",0.2321,0.2376,2025-06-17 00:00:00
+1922,"['History', 'Travel', 'Crime']",0.0296,0.2807,2025-08-04 00:00:00
+1923,"['Cultural', 'Music', 'Business']",0.2185,0.7145,2026-01-19 00:00:00
+1924,"['Science', 'Add a comment']",0.0713,0.7465,2025-09-13 00:00:00
+1925,"['Nonfiction', 'Add a comment', 'New Adult']",0.6984,0.3192,2025-12-13 00:00:00
+1926,"['Childrens', 'Music']",0.6606,0.367,2025-06-10 00:00:00
+1927,"['Fantasy', 'Sports and Games', 'Default']",0.1903,0.5602,2026-01-20 00:00:00
+1928,"['Humor', 'Psychology', 'Religion']",0.2898,0.9373,2025-12-08 00:00:00
+1929,"['Art', 'Psychology']",0.1856,0.4765,2025-10-01 00:00:00
+1930,"['Short Stories', 'Horror']",0.1642,0.6946,2025-07-14 00:00:00
+1931,"['Romance', 'Parenting']",0.0697,0.8247,2026-02-18 00:00:00
+1932,"['Romance', 'Music', 'Crime']",0.2574,0.755,2025-11-23 00:00:00
+1933,"['Default', 'Thriller', 'Crime']",0.2441,0.3351,2025-07-10 00:00:00
+1934,"['Self Help', 'Nonfiction']",0.0295,0.2227,2025-06-05 00:00:00
+1935,"['Contemporary', 'Science Fiction']",0.4638,0.9787,2025-12-20 00:00:00
+1936,"['Spirituality', 'Christian']",0.2286,0.2135,2025-10-10 00:00:00
+1937,"['Biography', 'Paranormal']",0.2384,0.7042,2026-03-21 00:00:00
+1938,"['Paranormal', 'Food and Drink']",0.0651,0.5447,2026-03-20 00:00:00
+1939,"['Travel', 'Politics', 'Paranormal']",0.1446,0.8884,2025-10-10 00:00:00
+1940,"['Business', 'Short Stories']",0.2014,0.9406,2026-01-12 00:00:00
+1941,"['Cultural', 'Womens Fiction']",0.2939,0.8389,2026-01-19 00:00:00
+1942,"['Sports and Games', 'Womens Fiction']",0.1208,0.6877,2025-07-07 00:00:00
+1943,"['Art', 'Christian', 'Parenting']",0.3776,0.5978,2025-07-13 00:00:00
+1944,"['Science', 'History', 'Paranormal']",0.5484,0.9948,2025-08-22 00:00:00
+1945,"['Music', 'Food and Drink', 'History']",0.2159,0.7759,2025-12-10 00:00:00
+1946,"['Humor', 'Academic', 'Suspense']",0.3526,0.6647,2025-07-06 00:00:00
+1947,"['New Adult', 'Health']",0.1294,0.2102,2025-09-10 00:00:00
+1948,"['Religion', 'Fantasy', 'Womens Fiction']",0.1509,0.5123,2026-01-22 00:00:00
+1949,"['Adult Fiction', 'Humor', 'Philosophy']",0.1649,0.5431,2025-11-11 00:00:00
+1950,"['Spirituality', 'Religion', 'Self Help']",0.4075,0.6992,2026-02-03 00:00:00
+1951,"['Spirituality', 'Erotica', 'Womens Fiction']",0.285,0.7822,2025-07-12 00:00:00
+1952,"['History', 'Music', 'Erotica']",0.1634,0.7748,2025-11-29 00:00:00
+1953,"['Nonfiction', 'Science Fiction', 'Biography']",0.1162,0.3046,2025-07-14 00:00:00
+1954,"['Religion', 'Thriller', 'Biography']",0.3076,0.4633,2025-11-07 00:00:00
+1955,"['Christian Fiction', 'Biography', 'Erotica']",0.112,0.5381,2025-11-24 00:00:00
+1956,"['Sports and Games', 'Cultural', 'Suspense']",0.0518,0.7229,2025-06-27 00:00:00
+1957,"['Historical', 'Autobiography']",0.3081,0.9605,2026-02-03 00:00:00
+1958,"['Poetry', 'Young Adult']",0.32,0.8258,2026-03-17 00:00:00
+1959,"['Young Adult', 'Add a comment']",0.1487,0.9452,2025-10-26 00:00:00
+1960,"['Religion', 'Travel']",0.5611,0.8203,2025-07-01 00:00:00
+1961,"['Business', 'Self Help']",0.6561,0.4549,2026-01-14 00:00:00
+1962,"['Thriller', 'Add a comment', 'Politics']",0.1749,0.9544,2025-06-01 00:00:00
+1963,"['Paranormal', 'Cultural', 'Short Stories']",0.225,0.3225,2025-07-18 00:00:00
+1964,"['Erotica', 'Academic', 'Historical Fiction']",0.619,0.7481,2025-06-27 00:00:00
+1965,"['Historical Fiction', 'Food and Drink']",0.4356,0.4515,2025-12-07 00:00:00
+1966,"['Suspense', 'Biography']",0.3693,0.4008,2025-11-21 00:00:00
+1967,"['Religion', 'Contemporary', 'Poetry']",0.4043,0.6558,2025-06-18 00:00:00
+1968,"['Poetry', 'Nonfiction']",0.2792,0.4252,2025-08-07 00:00:00
+1969,"['Business', 'Young Adult']",0.4041,0.8406,2025-10-05 00:00:00
+1970,"['Contemporary', 'Young Adult', 'Science Fiction']",0.2947,0.6291,2025-12-02 00:00:00
+1971,"['Food and Drink', 'Paranormal']",0.4007,0.3665,2025-08-12 00:00:00
+1972,"['Politics', 'Autobiography', 'Erotica']",0.3025,0.3668,2025-07-17 00:00:00
+1973,"['Thriller', 'Biography', 'Fantasy']",0.2912,0.799,2025-11-05 00:00:00
+1974,"['Politics', 'Poetry']",0.0803,0.8308,2025-09-18 00:00:00
+1975,"['Crime', 'Young Adult']",0.3517,0.382,2025-06-15 00:00:00
+1976,"['Psychology', 'Classics', 'Philosophy']",0.5472,0.9584,2025-12-25 00:00:00
+1977,"['Parenting', 'Poetry']",0.0404,0.5976,2025-07-14 00:00:00
+1978,"['Suspense', 'Self Help', 'Food and Drink']",0.2011,0.615,2025-08-30 00:00:00
+1979,"['Art', 'Young Adult']",0.1039,0.7072,2026-02-28 00:00:00
+1980,"['Fantasy', 'Contemporary']",0.2988,0.7681,2026-02-26 00:00:00
+1981,"['Womens Fiction', 'Suspense', 'Historical']",0.4649,0.3532,2026-01-05 00:00:00
+1982,"['Psychology', 'Historical Fiction', 'Food and Drink']",0.3834,0.2324,2026-03-12 00:00:00
+1983,"['Classics', 'History', 'Historical']",0.1678,0.2816,2025-12-17 00:00:00
+1984,"['Classics', 'Sports and Games']",0.1595,0.4501,2025-12-28 00:00:00
+1985,"['Childrens', 'Philosophy', 'Academic']",0.2955,0.9595,2025-11-24 00:00:00
+1986,"['Academic', 'Health']",0.4338,0.446,2025-06-25 00:00:00
+1987,"['Fiction', 'Horror']",0.2063,0.9212,2025-12-17 00:00:00
+1988,"['Music', 'Christian', 'Travel']",0.251,0.4367,2026-03-05 00:00:00
+1989,"['History', 'Suspense', 'Add a comment']",0.143,0.5126,2026-01-01 00:00:00
+1990,"['History', 'Add a comment']",0.191,0.8967,2026-02-15 00:00:00
+1991,"['Christian', 'Cultural', 'Classics']",0.2473,0.7753,2026-02-25 00:00:00
+1992,"['Autobiography', 'Womens Fiction']",0.3778,0.5022,2025-07-30 00:00:00
+1993,"['History', 'Novels', 'Horror']",0.2978,0.3448,2025-06-11 00:00:00
+1994,"['Historical Fiction', 'Parenting']",0.168,0.8335,2025-07-13 00:00:00
+1995,"['Nonfiction', 'Historical', 'Art']",0.3844,0.4281,2025-07-07 00:00:00
+1996,"['Suspense', 'New Adult', 'Add a comment']",0.155,0.8385,2025-10-19 00:00:00
+1997,"['History', 'Christian', 'Suspense']",0.1585,0.6605,2025-09-06 00:00:00
+1998,"['Womens Fiction', 'Crime', 'Business']",0.1122,0.6544,2025-08-29 00:00:00
+1999,"['Mystery', 'Young Adult']",0.098,0.602,2025-11-02 00:00:00
+2000,"['History', 'Academic']",0.3928,0.6571,2025-12-30 00:00:00

@@ -1,0 +1,32 @@
+{
+  "total_books": 1000,
+  "categories": 50,
+  "price_gbp": {
+    "min": 10.0,
+    "max": 59.99,
+    "mean": 35.07
+  },
+  "rating_counts": {
+    "1": 226,
+    "2": 196,
+    "3": 203,
+    "4": 179,
+    "5": 196
+  },
+  "reviews_total": 0,
+  "missing_values": {
+    "book_id": 0,
+    "rank": 0,
+    "title": 0,
+    "category": 0,
+    "price_gbp": 0,
+    "rating": 0,
+    "reviews": 0,
+    "stock": 0,
+    "availability": 0,
+    "upc": 0,
+    "url": 0,
+    "scraped_at": 0
+  },
+  "scraped_at": "2026-12-21T17:32:57+08:00"
+}

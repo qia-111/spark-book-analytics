@@ -1,0 +1,22 @@
+{
+  "n_users": 2000,
+  "n_books": 1000,
+  "n_events": 100000,
+  "date_range": [
+    "2026-01-01 00:05:09",
+    "2026-12-15 23:58:11"
+  ],
+  "event_type_counts": {
+    "view": 55218,
+    "purchase": 21963,
+    "cart": 16837,
+    "borrow": 5982
+  },
+  "channel_counts": {
+    "web": 47936,
+    "app": 44061,
+    "store": 8003
+  },
+  "purchase_amount_sum": 1376552.4,
+  "note": "events are synthetic; book metadata is crawled"
+}
