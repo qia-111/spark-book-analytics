@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import os
+import time
 from pathlib import Path
 import sys
 
@@ -128,6 +130,10 @@ def main():
     write_json("event_types.json", [r.asDict() for r in event_types.collect()])
 
     print("overview:", overview)
+    hold = int(os.getenv("SPARK_HOLD_SECONDS", "0"))
+    if hold > 0:
+        print(f"holding Spark application UI for {hold}s ...", flush=True)
+        time.sleep(hold)
     spark.stop()
 
 

@@ -80,7 +80,25 @@ python spark/jobs/04_rfm_clusters.py
 python spark/jobs/05_export_dashboard_data.py
 ```
 
-### 3. 本地预览大屏
+### 3. Spark Standalone 运行证据
+
+除 local[2] 外，项目还在一台机器上启动 Spark standalone Master + 1 个 Worker（2 core、1 GB），验证独立 Executor 调度：
+
+```powershell
+# 具体命令见 spark/README-cluster.md
+$env:SPARK_MASTER = "spark://127.0.0.1:7077"
+$env:SPARK_UI = "1"
+python spark/jobs/03_sales_analysis.py
+```
+
+- Master UI：http://127.0.0.1:8080
+- Worker UI：http://127.0.0.1:8082
+- Application UI：http://127.0.0.1:4050
+- 结果：2 个 Executor、90 个 Task，应用 `app-20261221225931-0000` FINISHED，约 2.2 分钟。
+
+截图位于 `web/screenshots/spark_master.png`、`spark_app.png`、`spark_executors.png`。
+
+### 4. 本地预览大屏
 
 ```bash
 cd web
@@ -88,7 +106,7 @@ python -m http.server 5500
 # 打开 http://127.0.0.1:5500
 ```
 
-### 4. 部署
+### 5. 部署
 
 `docs/` 是 GitHub Pages 的部署目录。把 `web/` 的更新同步到 `docs/`，提交并推送即可：
 

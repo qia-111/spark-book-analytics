@@ -67,7 +67,7 @@ def build():
     set_run(r, "黑体", 16, True)
 
     add_body(doc, "本课程设计面向图书零售场景，完成了一个从数据采集、数据仓库分层、Spark SQL 分析、MLlib 用户分群到 Web 可视化与公网部署的完整大数据分析平台。项目抓取 books.toscrape.com 的 1,000 本图书、50 个品类的真实元数据，并生成 2,000 个用户、100,000 条浏览、加购、购买、借阅行为事件，用于验证 Spark 离线分析链路。")
-    add_body(doc, "系统以 PySpark 3.5.3 为计算引擎，构建 ODS、DWD、DWS、ADS 四层数据仓库，使用 Spark SQL 计算品类、价格带、评分、月度趋势、渠道和畅销书等指标，使用 Spark MLlib KMeans 对用户 R/F/M 特征做四类分群。分析结果导出为轻量 JSON，由 Vue 3 和 ECharts 构建静态大屏，并部署到 GitHub Pages，实现无需后端即可公网访问。")
+    add_body(doc, "系统以 PySpark 3.5.3 为计算引擎，构建 ODS、DWD、DWS、ADS 四层数据仓库，使用 Spark SQL 计算品类、价格带、评分、月度趋势、渠道和畅销书等指标，使用 Spark MLlib KMeans 对用户 R/F/M 特征做四类分群。除 local[2] 模式外，项目还启动 Spark standalone master 和 worker（1 个 worker、2 个 core），在 Spark UI 中验证作业由独立 executor 调度执行。分析结果导出为轻量 JSON，由 Vue 3 和 ECharts 构建静态大屏，并部署到 GitHub Pages，实现无需后端即可公网访问。")
     add_body(doc, "实验结果表明：在 100,000 条行为事件中，购买事件 21,963 次，销量 43,827 本，成交额 £1,376,552.40；£40 以上价格带的收入最高；RFM 四类用户中，高价值用户 277 人、活跃用户 700 人、低价值用户 797 人、流失风险用户 195 人，KMeans 轮廓系数约为 0.5947。公网大屏可正常访问，验证了从数据到展示的完整闭环。")
 
     p = doc.add_paragraph()
@@ -174,7 +174,7 @@ def build():
     )
 
     add_sub(doc, "3.2 运行环境")
-    add_body(doc, "项目在 Windows 11 上完成，Python 使用 3.12，Spark 使用 3.5.3，Java 使用 17.0.13（PySpark 3.5 不兼容 Java 25，因此单独配置了 JDK 17）；Windows 下通过 winutils 提供 Hadoop 本地文件系统支持。Spark 以 local[2] 运行，适合 100,000 条事件规模的课程项目。")
+    add_body(doc, "项目在 Windows 11 上完成，Python 使用 3.12，Spark 使用 3.5.3，Java 使用 17.0.13（PySpark 3.5 不兼容 Java 25，因此单独配置了 JDK 17）；Windows 下通过 winutils 提供 Hadoop 本地文件系统支持。日常调试使用 local[2]；另外启动了一个 Spark standalone master 和一个 worker（2 个 core、1 GB 内存），用于验证作业的独立 executor 调度。")
 
     # ---------------------------------------------------------------
     add_h1(doc, "四、数据仓库与 ETL")
@@ -270,6 +270,24 @@ def build():
     add_figure(doc, SHOTS / "ranking_light.png", "图 4　畅销书 TOP 20", 15.0)
 
     # ---------------------------------------------------------------
+    add_sub(doc, "5.4 Spark Standalone 集群运行验证")
+    add_body(doc, "为了提供更直接的分布式运行证据，除了 local[2] 之外，还在本机启动了 Spark standalone 集群：1 个 Master、1 个 Worker，Worker 提供 2 个 core 和 1 GB 内存。Master UI 监听 8080，Worker UI 监听 8082；作业通过 SPARK_MASTER=spark://127.0.0.1:7077 提交，并启用 Spark Application UI。")
+    add_code(doc, [
+        "# 启动 Master 与 Worker（PySpark 发行包的 jars 目录）",
+        "java -cp pyspark\\jars\\* org.apache.spark.deploy.master.Master \\",
+        "  --host 127.0.0.1 --port 7077 --webui-port 8080",
+        "java -cp pyspark\\jars\\* org.apache.spark.deploy.worker.Worker \\",
+        "  spark://127.0.0.1:7077 --cores 2 --memory 1g",
+        "",
+        "$env:SPARK_MASTER='spark://127.0.0.1:7077'",
+        "$env:SPARK_UI='1'",
+        "python spark/jobs/03_sales_analysis.py",
+    ])
+    add_body(doc, "作业运行期间，Master UI 显示 Alive Workers=1、Cores in use=2/2、Applications=1 Running；Application UI 的 Executors 页显示 2 个 Active Executor、90 个已完成 Task，累计 Input 约 38 MB、Shuffle Read/Write 约 1.5 MB。作业结束后，Master UI 显示应用 app-20261221225931-0000 状态 FINISHED、耗时约 2.2 分钟。")
+    add_figure(doc, SHOTS / "spark_master.png", "图 5　Spark Standalone Master UI：1 个 Worker、2 个 core，应用 FINISHED", 14.5)
+    add_figure(doc, SHOTS / "spark_executors.png", "图 6　Spark Application UI：2 个 Executor、90 个 Task 完成", 14.5)
+    add_body(doc, "需要说明的是，这是在一台机器上启动的 standalone Master + Worker，不是多机物理集群；它能够证明作业经过 standalone 调度、使用独立 Executor 和 Spark UI 可观测，但生产级分布式部署仍需要多台机器或资源管理器。")
+
     add_h1(doc, "六、Spark MLlib 用户分群")
     add_body(doc, "用户分群采用经典的 RFM 模型：R 表示最近一次购买距参考日期的天数，F 表示购买次数，M 表示累计成交金额。参考日期取数据中的最大购买时间（2026-12-15）。")
     add_code(doc, [
@@ -299,7 +317,7 @@ def build():
         caption="表 9　RFM 四类用户结果",
         font_size=9.0,
     )
-    add_figure(doc, SHOTS / "users_light2.png", "图 5　用户分群与消费贡献", 15.0)
+    add_figure(doc, SHOTS / "users_light2.png", "图 7　用户分群与消费贡献", 15.0)
     add_body(doc, "从运营角度，高价值用户应做会员维护和专属推荐；活跃用户可通过提升购买频次向高价值迁移；低价值用户可通过低价品类和优惠券提升；流失风险用户适合做召回。上述建议基于模拟数据，真实业务中还需要结合利润、退货率和生命周期价值进一步验证。")
 
     # ---------------------------------------------------------------
@@ -325,7 +343,8 @@ def build():
 
     # ---------------------------------------------------------------
     add_h1(doc, "八、系统测试与运行结果")
-    add_body(doc, "本次测试覆盖数据采集、Spark ETL、指标计算、MLlib 分群和前端加载五个环节。测试环境为 Windows 11 + JDK 17 + PySpark 3.5.3，Spark 以 local[2] 运行。")
+    add_body(doc, "本次测试覆盖数据采集、Spark ETL、指标计算、MLlib 分群、Spark standalone 调度和前端加载等环节。日常环境为 Windows 11 + JDK 17 + PySpark 3.5.3；除 local[2] 外，还在 standalone Master + 1 个 Worker（2 core）上验证了 03 销售分析作业。")
+
     add_table(
         doc,
         ["测试项", "输入/操作", "预期", "实际结果"],
@@ -334,6 +353,7 @@ def build():
             ["事件生成", "2,000 用户/100,000 事件", "四类事件", "view 55,218 / purchase 21,963 / cart 16,837 / borrow 5,982"],
             ["DWD 清洗", "01、02 作业", "Parquet 可查询", "dwd_books 1,000；dwd_events 100,000"],
             ["Spark SQL", "03 作业", "指标完整", "overview 等指标与 JSON 输出正常"],
+            ["Standalone 集群", "1 Master + 1 Worker", "独立 Executor 调度", "2 Executor、90 Task；应用 FINISHED 约 2.2 分钟"],
             ["MLlib", "04 作业", "4 类分群", "silhouette 0.5947；四类用户 797/700/277/195"],
             ["前端加载", "打开本地页面", "图表有数据", "dashboard.json 加载成功，6 个图表正常渲染"],
         ],
@@ -366,7 +386,7 @@ def build():
     add_h1(doc, "十、总结与展望")
     add_body(doc, "本项目完成了从数据采集到公网展示的完整链路：抓取 1,000 本真实图书，生成 100,000 条模拟行为事件；使用 PySpark 构建四层数据仓库，完成经营指标分析与 MLlib 用户分群；使用 Vue 3 + ECharts 搭建可视化大屏，并部署到 GitHub Pages。")
     add_body(doc, "项目中遇到并解决了几个实际问题：PySpark 3.5.3 与 Java 25 不兼容，改用 JDK 17；Python 3.12 缺少 distutils，导致 MLlib 导入失败，通过 setuptools 兼容层解决；Windows 下缺少 Hadoop winutils，配置 HADOOP_HOME 后本地 Parquet 读写正常；前端最初依赖外部 CDN，后来改为本地 vendor 文件，保证公网页面稳定。")
-    add_body(doc, "项目仍有明显局限：行为事件是模拟数据，不能直接指导真实经营；Spark 运行在单机 local[2]，数据量只有 10 万条；可视化是静态 JSON，没有实时刷新；评分与评论字段来自站点，评论数基本为 0，因此没有做文本情感分析；用户分群只使用了 KMeans，尚未尝试更复杂的模型。")
+    add_body(doc, "项目仍有明显局限：行为事件是模拟数据，不能直接指导真实经营；Spark 主要在单机 local[2] 和单机 standalone（1 个 Worker、2 个 core）上运行，没有多机物理集群，数据量只有 10 万条；可视化是静态 JSON，没有实时刷新；评分与评论字段来自站点，评论数基本为 0，因此没有做文本情感分析；用户分群只使用了 KMeans，尚未尝试更复杂的模型。")
     add_body(doc, "后续可以扩展到：用 Kafka/Flink 替代离线模拟流，做实时销售监控；把 Parquet 存储迁移到 HDFS/Hive 或数据湖；接入真实订单和用户日志；增加 ALS 协同过滤、文本评论情感分析和预测模型；把 GitHub Pages 静态大屏升级为带 API 的可交互分析平台。")
 
     # ---------------------------------------------------------------
