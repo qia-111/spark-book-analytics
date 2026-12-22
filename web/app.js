@@ -117,6 +117,15 @@ const app = createApp({
       this.aiLoading = true;
       this.aiError = '';
       this.aiAnswer = '';
+      if (!this.apiMode) {
+        const o = this.overview;
+        const high = (this.rfm.clusters || []).find(c => c.name === '高价值用户') || { users: 0 };
+        const risk = (this.rfm.clusters || []).find(c => c.name === '流失风险用户') || { users: 0 };
+        this.aiAnswer = `【静态规则版】当前有 1,000 本图书、100,000 条行为事件，成交额 £${Number(o.total_revenue || 0).toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}；高价值用户 ${high.users} 人，流失风险用户 ${risk.users} 人。建议优先维护高价值用户，并对流失风险用户做召回。\n\n说明：当前页面运行在静态 GitHub Pages 上，未连接 FastAPI 后端；启动 FastAPI 后可调用 /api/ai/insight 使用 LLM 或后端规则版。`;
+        this.aiModeLabel = '静态规则版（未连接 FastAPI）';
+        this.aiLoading = false;
+        return;
+      }
       try {
         const res = await fetch('/api/ai/insight', {
           method: 'POST',

@@ -378,10 +378,10 @@ def build():
     add_sub(doc, "7.2 AI 数据解读与降级")
     add_body(doc, "AI 接口把图书数、成交额、客单价、RFM 分群等摘要作为上下文，发送给 OpenAI 兼容的 DeepSeek Chat Completions 接口；若未配置 DEEPSEEK_API_KEY，则返回基于同一份 Spark 聚合结果的规则版回答，并明确标注为 Mock，不伪造真实模型输出。")
     add_figure(doc, SHOTS / "ai_section.png", "图 8　Web 全栈页面中的 AI 数据解读模块", 15.0)
-    add_body(doc, "在课程演示环境中，AI 接口的调用需要 FastAPI 后端运行；静态 GitHub Pages 页面会自动隐藏 AI 模块，避免出现不可用按钮。")
+    add_body(doc, "在课程演示环境中，AI 接口的调用需要 FastAPI 后端运行；若处于 GitHub Pages 静态托管环境，页面会显示 AI 模块并使用客户端规则版解读，同时提示启动 FastAPI 后可切换后端 LLM。")
 
     add_sub(doc, "7.3 前端 API 优先与静态回退")
-    add_body(doc, "前端先请求 /api/dashboard；若返回成功，则进入 API 模式并显示 AI 解读区域；若处于 GitHub Pages 等静态托管环境，接口不存在，则自动回退读取 web/data/dashboard.json。这样同一份前端同时支持“FastAPI 全栈运行”和“静态大屏展示”两种部署方式。")
+    add_body(doc, "前端先请求 /api/dashboard；若返回成功，则进入 API 模式，AI 解读调用 FastAPI；若处于 GitHub Pages 等静态托管环境，接口不存在，则自动回退读取 web/data/dashboard.json，AI 模块使用客户端规则版。这样同一份前端同时支持“FastAPI 全栈运行”和“静态大屏展示”两种部署方式。")
     add_body(doc, "页面最终读取 web/data/dashboard.json 或 /api/dashboard，不直接连接 Spark。Spark 作业可以在本地重新运行，生成新的 JSON 后再同步到 docs/，即可更新公网页面。")
 
     # ---------------------------------------------------------------
