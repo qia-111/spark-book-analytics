@@ -24,6 +24,7 @@
         <a href="#ranking"><span>05</span>畅销榜</a>
         <a href="#search"><span>06</span>图书检索</a>
         <a href="#insights"><span>07</span>分析结论</a>
+        <a href="#ai" v-if="apiMode"><span>08</span>AI 解读</a>
       </nav>
       <div class="side-note">
         <div class="dot"></div>
@@ -40,7 +41,7 @@
     <main>
       <header class="topbar">
         <div>
-          <div class="eyebrow">BIG DATA COURSE PROJECT · 2026</div>
+          <div class="eyebrow">WEB FULL-STACK COURSE PROJECT · 2026</div>
           <h1>图书销售与阅读行为分析</h1>
           <p>从 1,000 本真实图书、100,000 条行为事件，到可读的经营洞察。</p>
         </div>
@@ -246,8 +247,34 @@
           </div>
         </section>
 
+        <section id="ai" class="section section--ai" v-if="apiMode">
+          <div class="section-head">
+            <div>
+              <div class="section-index">08 / AI COPILOT</div>
+              <h2>让 AI 帮你读懂这盘生意</h2>
+            </div>
+            <div class="section-note">FastAPI 后端 · LLM 解读 · 无 Key 时使用规则版</div>
+          </div>
+          <div class="ai-panel">
+            <div class="ai-copy">
+              <div class="ai-badge">POST /api/ai/insight</div>
+              <h3>基于 Spark 聚合结果，生成经营分析建议</h3>
+              <p>问题由 FastAPI 后端接收，后端把销售额、价格带、RFM 分群等摘要交给大模型；未配置 API Key 时自动回退到可复现的规则化解读。</p>
+            </div>
+            <div class="ai-controls">
+              <textarea v-model="aiQuestion" rows="3" placeholder="例如：高价值用户有什么特征？下一步应该优先运营哪个品类？"></textarea>
+              <div class="ai-actions">
+                <button @click="askAI" :disabled="aiLoading">{{ aiLoading ? '生成中…' : '生成 AI 解读' }}</button>
+                <span v-if="aiModeLabel" class="ai-mode">{{ aiModeLabel }}</span>
+              </div>
+              <div v-if="aiError" class="ai-error">{{ aiError }}</div>
+              <div v-if="aiAnswer" class="ai-answer">{{ aiAnswer }}</div>
+            </div>
+          </div>
+        </section>
+
         <footer class="footer">
-          <span>Book Pulse · 大数据课程设计</span>
+          <span>Book Pulse · Web 全栈课程设计</span>
           <span>数据源：books.toscrape.com + 模拟行为事件 · Spark 3.5.3 / PySpark</span>
           <a href="./report.pdf" target="_blank" class="report-link">设计报告 PDF ↗</a>
         </footer>

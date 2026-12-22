@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Build the big-data course design report for Book Pulse."""
+"""Build the Web full-stack course design report for Book Pulse."""
 from pathlib import Path
 
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml.ns import qn
 from docx.shared import Cm, Pt
 
 from build_report_template import (
@@ -37,9 +38,11 @@ def prepare_cover(doc):
     course = doc.paragraphs[10]
     for r in course.runs:
         if "大数据平台" in r.text:
-            r.text = " 大数据平台与编程实践"
-        elif r.text.strip() == "A":
-            r.text = "B"
+            r.text = " Web全栈开发课程设计"
+        elif r.text.strip() in ("A", "B"):
+            r.text = ""
+        r.font.name = "宋体"
+        r._element.get_or_add_rPr().rFonts.set(qn("w:eastAsia"), "宋体")
 
     title = doc.paragraphs[5]
     title.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -47,8 +50,8 @@ def prepare_cover(doc):
     title.paragraph_format.line_spacing = 1.1
     title.paragraph_format.space_before = Pt(6)
     title.paragraph_format.space_after = Pt(0)
-    run = title.add_run("基于 Spark 的图书销售与阅读行为\n数据分析平台")
-    set_run(run, "黑体", 19, True)
+    run = title.add_run("基于 Spark 与 FastAPI 的图书销售数据\n全栈分析平台")
+    set_run(run, "黑体", 18, True)
 
 
 def build():
@@ -66,21 +69,21 @@ def build():
     r = p.add_run("摘  要")
     set_run(r, "黑体", 16, True)
 
-    add_body(doc, "本课程设计面向图书零售场景，完成了一个从数据采集、数据仓库分层、Spark SQL 分析、MLlib 用户分群到 Web 可视化与公网部署的完整大数据分析平台。项目抓取 books.toscrape.com 的 1,000 本图书、50 个品类的真实元数据，并生成 2,000 个用户、100,000 条浏览、加购、购买、借阅行为事件，用于验证 Spark 离线分析链路。")
-    add_body(doc, "系统以 PySpark 3.5.3 为计算引擎，构建 ODS、DWD、DWS、ADS 四层数据仓库，使用 Spark SQL 计算品类、价格带、评分、月度趋势、渠道和畅销书等指标，使用 Spark MLlib KMeans 对用户 R/F/M 特征做四类分群。除 local[2] 模式外，项目还启动 Spark standalone master 和 worker（1 个 worker、2 个 core），在 Spark UI 中验证作业由独立 executor 调度执行。分析结果导出为轻量 JSON，由 Vue 3 和 ECharts 构建静态大屏，并部署到 GitHub Pages，实现无需后端即可公网访问。")
+    add_body(doc, "本课程设计面向 Web 全栈应用场景，完成了一个从数据采集、Spark 离线分析、FastAPI 后端接口、LLM 数据解读到 Vue 前端与公网部署的完整项目。项目抓取 books.toscrape.com 的 1,000 本图书、50 个品类真实元数据，并生成 2,000 个用户、100,000 条浏览、加购、购买、借阅行为事件，用于验证 Spark 离线分析链路。")
+    add_body(doc, "系统以 PySpark 3.5.3 为计算引擎，构建 ODS、DWD、DWS、ADS 四层数据仓库，使用 Spark SQL 计算品类、价格带、评分、月度趋势、渠道和畅销书等指标，使用 Spark MLlib KMeans 对用户 R/F/M 特征做四类分群。除 local[2] 模式外，项目还启动 Spark standalone master 和 worker（1 个 worker、2 个 core），在 Spark UI 中验证作业由独立 executor 调度执行。分析结果导出为轻量 JSON，由 FastAPI 后端提供 /api/dashboard、/api/books、/api/ai/insight 接口，Vue 3 + ECharts 前端优先调用 API、在静态环境回退到 JSON；LLM 接口在配置 Key 时调用 DeepSeek，无 Key 时使用规则版 Mock。")
     add_body(doc, "实验结果表明：在 100,000 条行为事件中，购买事件 21,963 次，销量 43,827 本，成交额 £1,376,552.40；£40 以上价格带的收入最高；RFM 四类用户中，高价值用户 277 人、活跃用户 700 人、低价值用户 797 人、流失风险用户 195 人，KMeans 轮廓系数约为 0.5947。公网大屏可正常访问，验证了从数据到展示的完整闭环。")
 
     p = doc.add_paragraph()
     p.paragraph_format.space_before = Pt(10)
     r = p.add_run("关键词：")
     set_run(r, "黑体", 11.5, True)
-    r2 = p.add_run("Spark；数据仓库；Spark SQL；MLlib；KMeans；数据可视化")
+    r2 = p.add_run("Spark；数据仓库；Spark SQL；MLlib；KMeans；FastAPI；LLM；Web 全栈")
     set_run(r2, "宋体", 11.5)
 
     # ---------------------------------------------------------------
     add_h1(doc, "一、项目背景与需求分析", page_break=True)
     add_body(doc, "图书零售既需要了解“哪些书好卖”，也需要回答“什么价格带贡献收入”“哪些用户值得重点运营”“不同渠道的效率如何”等问题。这些问题涉及海量、结构化的业务数据，适合用 Spark 做离线数据仓库和分析。")
-    add_body(doc, "本项目的目标不是做一个简单的图表页面，而是完成一套可复现的数据分析工程：数据从真实站点采集，经过清洗和分层建模，使用 Spark SQL 进行多维分析，用 MLlib 做用户分群，最终把结果固化为可公网访问的静态大屏。")
+    add_body(doc, "本项目的目标不是做一个简单的图表页面，而是完成一套可复现、可部署的 Web 全栈应用：数据从真实站点采集，经过 Spark 分层建模，通过 FastAPI 提供 API，使用 Vue 前端展示，并接入可选的 LLM 数据解读。")
 
     add_sub(doc, "1.1 功能需求")
     add_table(
@@ -92,14 +95,16 @@ def build():
             ["数据仓库", "完成 ODS → DWD → DWS → ADS 分层，支持重复运行"],
             ["统计分析", "品类、价格带、评分、月度趋势、渠道、畅销书 TOP 20"],
             ["用户分群", "提取 R/F/M 特征，用 KMeans 聚成四类用户"],
-            ["可视化", "Vue 3 + ECharts 大屏，包含总览、趋势、品类、用户、榜单和检索"],
-            ["公网部署", "静态站点部署到 GitHub Pages，提供公网 HTTPS 地址"],
+            ["Web 后端", "FastAPI 提供 /api/dashboard、/api/books、/api/ai/insight"],
+            ["前端交互", "Vue 3 + ECharts 大屏，包含总览、趋势、品类、用户、榜单、检索"],
+            ["AI 解读", "基于 Spark 聚合摘要调用 LLM，无 Key 时使用规则版 Mock"],
+            ["公网部署", "GitHub Pages 静态前端；FastAPI 可部署到 Render 等 Python 平台"],
         ],
         [3.4, 10.6],
         caption="表 1　系统功能需求",
         font_size=9.5,
     )
-    add_body(doc, "非功能需求包括：分析流程可复现；原始数据与模拟数据边界清晰；页面在桌面端和移动端可浏览；公网访问不依赖本机后端；报告中给出真实运行数据而不是占位数字。")
+    add_body(doc, "非功能需求包括：分析流程可复现；原始数据与模拟数据边界清晰；页面在桌面端和移动端可浏览；静态模式不依赖本机后端，API 模式通过 FastAPI 提供服务；报告中给出真实运行数据而不是占位数字。")
 
     add_sub(doc, "1.2 交付物")
     add_body(doc, "课程设计交付物包括三部分：一是设计报告（本文）；二是完整源码、数据、Spark 作业和运行说明；三是公网可访问网址。当前公网地址为 https://qia-111.github.io/spark-book-analytics/ ，源码仓库为 https://github.com/qia-111/spark-book-analytics 。")
@@ -152,7 +157,7 @@ def build():
 
     # ---------------------------------------------------------------
     add_h1(doc, "三、系统总体架构")
-    add_body(doc, "系统采用“批处理 + 静态可视化”的架构。Spark 负责离线的数据清洗、聚合和建模；计算完成后将所有图表所需数据导出为 dashboard.json；前端只需要读取 JSON 即可渲染，不需要数据库和常驻后端。")
+    add_body(doc, "项目采用前后端分离 + 静态托管的双模式。FastAPI 后端提供 /api/dashboard、/api/books、/api/ai/insight 接口，并可直接托管 Vue 前端；前端优先请求 /api/dashboard，若处于 GitHub Pages 静态托管环境则自动回退到 web/data/dashboard.json。")
     add_figure(doc, ASSETS / "architecture.png", "图 1　Book Pulse 数据平台总体架构", 15.0)
     add_body(doc, "这种架构有两个好处：第一，免费平台无法长期运行 Spark 集群时，公网页面仍然稳定可用；第二，Spark 计算和前端展示完全解耦，后续可以把离线作业替换成实时作业，而页面结构基本不变。")
 
@@ -165,8 +170,10 @@ def build():
             ["数据生成", "NumPy、Pandas", "生成用户与 100,000 条事件"],
             ["批处理", "PySpark 3.5.3", "ETL、Spark SQL、MLlib"],
             ["存储", "CSV / Parquet / JSON", "ODS、DWD、DWS、ADS"],
-            ["前端", "Vue 3、ECharts 5.5", "静态可视化大屏"],
-            ["部署", "GitHub Pages", "公网静态访问"],
+            ["前端", "Vue 3、ECharts 5.5", "可视化大屏与 AI 解读入口"],
+            ["后端", "FastAPI、Uvicorn", "数据 API、图书检索、AI 接口、静态托管"],
+            ["LLM", "DeepSeek Chat Completions / Mock", "经营数据解读，无 Key 时降级"],
+            ["部署", "GitHub Pages / Render", "静态前端与 Python Web 服务"],
         ],
         [3.0, 5.5, 6.0],
         caption="表 4　技术栈",
@@ -321,7 +328,7 @@ def build():
     add_body(doc, "从运营角度，高价值用户应做会员维护和专属推荐；活跃用户可通过提升购买频次向高价值迁移；低价值用户可通过低价品类和优惠券提升；流失风险用户适合做召回。上述建议基于模拟数据，真实业务中还需要结合利润、退货率和生命周期价值进一步验证。")
 
     # ---------------------------------------------------------------
-    add_h1(doc, "七、可视化平台")
+    add_h1(doc, "七、Web 全栈实现")
     add_body(doc, "前端使用 Vue 3 做数据驱动，ECharts 5.5 做图表渲染，所有依赖文件放在 vendor 目录中，不依赖外部 CDN。页面采用暖白底色、分段主题色块和轻阴影卡片：总览用米白，趋势区用浅蓝，品类区用浅绿，用户区用浅紫，榜单用白底表格，结论区用暖陶色，避免全篇单一深色。桌面端采用左侧导航 + 主内容区，移动端隐藏侧边栏并单列显示。")
     add_table(
         doc,
@@ -334,16 +341,52 @@ def build():
             ["畅销榜", "TOP 20 图书表格：书名、品类、价格、评分、订单、销量、成交额"],
             ["图书检索", "按书名/品类筛选 1,000 本图书，显示前 40 条"],
             ["分析结论", "品类集中度、价格带策略、用户价值三张结论卡片"],
+            ["AI 解读", "FastAPI + LLM 后端，输入问题生成经营分析建议（无 Key 用规则版）"],
         ],
         [3.4, 10.6],
         caption="表 10　可视化页面模块",
         font_size=9.5,
     )
-    add_body(doc, "页面最终读取 web/data/dashboard.json，不直接连接 Spark。Spark 作业可以在本地重新运行，生成新的 JSON 后再同步到 docs/，即可更新公网页面。")
+
+    add_sub(doc, "7.1 FastAPI 后端与接口")
+    add_body(doc, "项目使用 FastAPI 实现 Web 后端：启动时加载 Spark 导出的 dashboard.json，提供健康检查、看板数据、图书分页检索和 AI 解读接口；同时通过 StaticFiles 直接托管 Vue 前端。API Key 只放在服务端环境变量，浏览器只访问 /api/*。")
+    add_code(doc, [
+        "app = FastAPI()",
+        "@app.get('/api/dashboard')",
+        "def dashboard(): return load_dashboard()",
+        "",
+        "@app.get('/api/books')",
+        "def books(q='', category='', page=1, page_size=20): ...",
+        "",
+        "@app.post('/api/ai/insight')",
+        "def ai_insight(payload: InsightRequest): ...",
+    ])
+    add_table(
+        doc,
+        ["接口", "方法", "作用"],
+        [
+            ["/api/health", "GET", "服务与数据文件状态"],
+            ["/api/dashboard", "GET", "返回 KPI、品类、趋势、RFM 等看板数据"],
+            ["/api/books", "GET", "按关键词/品类筛选图书，支持分页"],
+            ["/api/ai/insight", "POST", "基于 Spark 聚合摘要生成经营建议"],
+        ],
+        [4.5, 2.0, 8.3],
+        caption="表 11　FastAPI 接口",
+        font_size=9.5,
+    )
+
+    add_sub(doc, "7.2 AI 数据解读与降级")
+    add_body(doc, "AI 接口把图书数、成交额、客单价、RFM 分群等摘要作为上下文，发送给 OpenAI 兼容的 DeepSeek Chat Completions 接口；若未配置 DEEPSEEK_API_KEY，则返回基于同一份 Spark 聚合结果的规则版回答，并明确标注为 Mock，不伪造真实模型输出。")
+    add_figure(doc, SHOTS / "ai_section.png", "图 8　Web 全栈页面中的 AI 数据解读模块", 15.0)
+    add_body(doc, "在课程演示环境中，AI 接口的调用需要 FastAPI 后端运行；静态 GitHub Pages 页面会自动隐藏 AI 模块，避免出现不可用按钮。")
+
+    add_sub(doc, "7.3 前端 API 优先与静态回退")
+    add_body(doc, "前端先请求 /api/dashboard；若返回成功，则进入 API 模式并显示 AI 解读区域；若处于 GitHub Pages 等静态托管环境，接口不存在，则自动回退读取 web/data/dashboard.json。这样同一份前端同时支持“FastAPI 全栈运行”和“静态大屏展示”两种部署方式。")
+    add_body(doc, "页面最终读取 web/data/dashboard.json 或 /api/dashboard，不直接连接 Spark。Spark 作业可以在本地重新运行，生成新的 JSON 后再同步到 docs/，即可更新公网页面。")
 
     # ---------------------------------------------------------------
     add_h1(doc, "八、系统测试与运行结果")
-    add_body(doc, "本次测试覆盖数据采集、Spark ETL、指标计算、MLlib 分群、Spark standalone 调度和前端加载等环节。日常环境为 Windows 11 + JDK 17 + PySpark 3.5.3；除 local[2] 外，还在 standalone Master + 1 个 Worker（2 core）上验证了 03 销售分析作业。")
+    add_body(doc, "本次测试覆盖数据采集、Spark ETL、指标计算、MLlib 分群、Spark standalone 调度、FastAPI API、AI 接口和前端加载等环节。日常环境为 Windows 11 + JDK 17 + PySpark 3.5.3；除 local[2] 外，还在 standalone Master + 1 个 Worker（2 core）上验证了 03 销售分析作业。")
 
     add_table(
         doc,
@@ -355,39 +398,42 @@ def build():
             ["Spark SQL", "03 作业", "指标完整", "overview 等指标与 JSON 输出正常"],
             ["Standalone 集群", "1 Master + 1 Worker", "独立 Executor 调度", "2 Executor、90 Task；应用 FINISHED 约 2.2 分钟"],
             ["MLlib", "04 作业", "4 类分群", "silhouette 0.5947；四类用户 797/700/277/195"],
+            ["FastAPI", "/api/health、/api/dashboard、/api/books", "API 可用", "health=ok；dashboard 返回；/api/books 支持检索与分页"],
+            ["AI 接口", "POST /api/ai/insight", "可返回解读", "无 Key 时 mode=mock，返回规则版解读"],
             ["前端加载", "打开本地页面", "图表有数据", "dashboard.json 加载成功，6 个图表正常渲染"],
         ],
         [2.7, 3.6, 2.4, 5.7],
-        caption="表 11　系统测试结果",
+        caption="表 12　系统测试结果",
         font_size=9.0,
     )
-    add_body(doc, "需要说明：表 11 中 Spark SQL 的“指标完整”以实际运行日志和 dashboard JSON 为依据；模拟数据规模为 10 万条事件，目的是验证分析流程，不代表生产级数据量。")
+    add_body(doc, "需要说明：表 12 中 Spark SQL 的“指标完整”以实际运行日志和 dashboard JSON 为依据；模拟数据规模为 10 万条事件，目的是验证分析流程，不代表生产级数据量。")
 
     # ---------------------------------------------------------------
     add_h1(doc, "九、公网部署与访问")
-    add_body(doc, "项目采用 GitHub Pages 部署静态站点。将 web 目录复制为 docs 目录，开启仓库的 Pages 功能并把来源设置为 main 分支的 /docs，即可获得公网 HTTPS 地址。部署过程不需要服务器、数据库或后端进程。")
+    add_body(doc, "项目支持两种部署方式：其一，GitHub Pages 托管 web 的静态大屏，前端自动回退到 dashboard.json，适合稳定展示；其二，FastAPI 同时托管前端与 /api/* 接口，适合 Web 全栈运行，可部署到 Render 等 Python Web 服务。当前静态公网地址已部署并验证。")
     add_table(
         doc,
         ["项目", "地址/说明"],
         [
             ["公网大屏", "https://qia-111.github.io/spark-book-analytics/"],
             ["GitHub 仓库", "https://github.com/qia-111/spark-book-analytics"],
-            ["部署目录", "仓库 /docs（由 web 同步）"],
-            ["部署方式", "GitHub Pages，main 分支 /docs"],
-            ["访问方式", "HTTPS 静态页面，无需登录"],
+            ["静态部署", "GitHub Pages，main 分支 /docs"],
+            ["全栈后端", "FastAPI：backend/main.py，可用 uvicorn 启动"],
+            ["接口前缀", "/api/dashboard、/api/books、/api/ai/insight"],
+            ["访问方式", "HTTPS，无需登录"],
         ],
         [3.4, 10.6],
-        caption="表 12　公网部署信息",
+        caption="表 13　公网部署信息",
         font_size=9.5,
     )
-    add_body(doc, "公网地址在 2026-12-21 完成部署并验证可以访问，页面加载了 100,000 条事件、1,000 本图书和 50 个品类的聚合结果。部署步骤、源码结构和复现命令已写入仓库 README。")
+    add_body(doc, "公网静态地址在 2026-12-21 完成部署并验证可以访问，页面加载了 100,000 条事件、1,000 本图书和 50 个品类的聚合结果。FastAPI 接口已在本地验证，前端在 API 模式下会显示 AI 解读区域，在静态模式下自动隐藏该区域。部署步骤、源码结构和复现命令已写入仓库 README。")
 
     # ---------------------------------------------------------------
     add_h1(doc, "十、总结与展望")
-    add_body(doc, "本项目完成了从数据采集到公网展示的完整链路：抓取 1,000 本真实图书，生成 100,000 条模拟行为事件；使用 PySpark 构建四层数据仓库，完成经营指标分析与 MLlib 用户分群；使用 Vue 3 + ECharts 搭建可视化大屏，并部署到 GitHub Pages。")
+    add_body(doc, "本项目完成了从数据采集到 Web 全栈展示的完整链路：抓取 1,000 本真实图书，生成 100,000 条模拟行为事件；使用 PySpark 构建四层数据仓库，完成经营指标分析与 MLlib 用户分群；使用 FastAPI 提供数据、检索和 AI 解读接口；使用 Vue 3 + ECharts 搭建可视化大屏，并部署到 GitHub Pages，同时支持 API 优先和静态回退。")
     add_body(doc, "项目中遇到并解决了几个实际问题：PySpark 3.5.3 与 Java 25 不兼容，改用 JDK 17；Python 3.12 缺少 distutils，导致 MLlib 导入失败，通过 setuptools 兼容层解决；Windows 下缺少 Hadoop winutils，配置 HADOOP_HOME 后本地 Parquet 读写正常；前端最初依赖外部 CDN，后来改为本地 vendor 文件，保证公网页面稳定。")
-    add_body(doc, "项目仍有明显局限：行为事件是模拟数据，不能直接指导真实经营；Spark 主要在单机 local[2] 和单机 standalone（1 个 Worker、2 个 core）上运行，没有多机物理集群，数据量只有 10 万条；可视化是静态 JSON，没有实时刷新；评分与评论字段来自站点，评论数基本为 0，因此没有做文本情感分析；用户分群只使用了 KMeans，尚未尝试更复杂的模型。")
-    add_body(doc, "后续可以扩展到：用 Kafka/Flink 替代离线模拟流，做实时销售监控；把 Parquet 存储迁移到 HDFS/Hive 或数据湖；接入真实订单和用户日志；增加 ALS 协同过滤、文本评论情感分析和预测模型；把 GitHub Pages 静态大屏升级为带 API 的可交互分析平台。")
+    add_body(doc, "项目仍有明显局限：行为事件是模拟数据，不能直接指导真实经营；Spark 主要在单机 local[2] 和单机 standalone（1 个 Worker、2 个 core）上运行，没有多机物理集群，数据量只有 10 万条；公网 GitHub Pages 当前采用静态 JSON 回退，FastAPI 全栈后端需要部署到 Python Web 服务；LLM 接口在无 API Key 时使用规则版 Mock；评分与评论字段来自站点，评论数基本为 0，因此没有做文本情感分析；用户分群只使用了 KMeans，尚未尝试更复杂的模型。")
+    add_body(doc, "后续可以扩展到：用 Kafka/Flink 替代离线模拟流，做实时销售监控；把 Parquet 存储迁移到 HDFS/Hive 或数据湖；接入真实订单和用户日志；配置 DeepSeek API Key 并使用真实 LLM；增加 ALS 协同过滤、文本评论情感分析和预测模型；将已实现的 FastAPI 后端部署到 Render 等云平台，形成完整的公网全栈应用。")
 
     # ---------------------------------------------------------------
     add_h1(doc, "参考文献")
@@ -397,7 +443,7 @@ def build():
         "[3] ECharts 官方文档. https://echarts.apache.org/",
         "[4] Vue.js 官方文档. https://vuejs.org/",
         "[5] books.toscrape.com. A demo website for web scraping practice. https://books.toscrape.com/",
-        "[6] 课程实验资料. 大数据平台与编程实践B：Spark SQL、Pandas on Spark 与 MLlib 实验.",
+        "[6] 课程资料. Web全栈开发课程设计：Web 应用与大数据分析实践资料.",
     ]:
         add_body(doc, ref)
 

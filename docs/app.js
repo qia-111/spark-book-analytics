@@ -13,6 +13,12 @@ const app = createApp({
       query: '',
       categoryFilter: '',
       rfmColors: COLORS,
+      apiMode: false,
+      aiQuestion: '',
+      aiAnswer: '',
+      aiError: '',
+      aiLoading: false,
+      aiModeLabel: '',
     };
   },
   computed: {
@@ -89,15 +95,42 @@ const app = createApp({
     },
     async load() {
       try {
-        const res = await fetch('./data/dashboard.json', { cache: 'no-store' });
-        if (!res.ok) throw new Error(`dashboard.json 加载失败：${res.status}`);
-        this.dashboard = await res.json();
+        let res = await fetch('/api/dashboard', { cache: 'no-store' });
+        if (res.ok) {
+          this.apiMode = true;
+          this.dashboard = await res.json();
+        } else {
+          this.apiMode = false;
+          res = await fetch('./data/dashboard.json', { cache: 'no-store' });
+          if (!res.ok) throw new Error(`dashboard.json 加载失败：${res.status}`);
+          this.dashboard = await res.json();
+        }
         this.loading = false;
         await nextTick();
         setTimeout(() => this.initCharts(), 60);
       } catch (e) {
         this.error = `加载失败：${e.message}`;
         this.loading = false;
+      }
+    },
+    async askAI() {
+      this.aiLoading = true;
+      this.aiError = '';
+      this.aiAnswer = '';
+      try {
+        const res = await fetch('/api/ai/insight', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ question: this.aiQuestion }),
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        this.aiAnswer = data.answer;
+        this.aiModeLabel = data.mode === 'llm' ? 'LLM 实时回答' : 'Mock / 规则版解读';
+      } catch (e) {
+        this.aiError = `AI 接口调用失败：${e.message}`;
+      } finally {
+        this.aiLoading = false;
       }
     },
     initCharts() {
