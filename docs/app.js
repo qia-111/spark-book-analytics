@@ -10,41 +10,13 @@ const app = createApp({
       loading: true,
       error: '',
       dashboard: null,
-      query: '',
-      categoryFilter: '',
       rfmColors: COLORS,
-      apiMode: false,
-      aiQuestion: '',
-      aiAnswer: '',
-      aiError: '',
-      aiLoading: false,
-      aiModeLabel: '',
     };
   },
   computed: {
     overview() { return this.dashboard?.overview || {}; },
     rfm() { return this.dashboard?.rfm || { clusters: [] }; },
-    books() { return this.dashboard?.books || []; },
     topBooks() { return this.dashboard?.top_books || []; },
-    categories() {
-      return [...new Set(this.books.map(b => b.category))].sort();
-    },
-    matchCount() {
-      return this.books.filter(b => {
-        const q = this.query.toLowerCase();
-        const matchQ = !q || b.title.toLowerCase().includes(q) || b.category.toLowerCase().includes(q);
-        const matchCat = !this.categoryFilter || b.category === this.categoryFilter;
-        return matchQ && matchCat;
-      }).length;
-    },
-    filteredBooks() {
-      const q = this.query.toLowerCase();
-      return this.books.filter(b => {
-        const matchQ = !q || b.title.toLowerCase().includes(q) || b.category.toLowerCase().includes(q);
-        const matchCat = !this.categoryFilter || b.category === this.categoryFilter;
-        return matchQ && matchCat;
-      }).slice(0, 40);
-    },
     kpis() {
       const o = this.overview;
       const convert = o.total_events ? (o.total_orders / o.total_events * 100).toFixed(1) : 0;
@@ -59,25 +31,6 @@ const app = createApp({
         { label: '平均评分', value: o.avg_rating, hint: '满分 5 星' },
         { label: '平均客单价', value: this.money(aov), hint: '成交额 / 订单数' },
       ];
-    },
-    insights() {
-      const cats = this.dashboard?.category || [];
-      const prices = this.dashboard?.price || [];
-      const clusters = this.rfm.clusters || [];
-      const totalRevenue = this.overview.total_revenue || 1;
-      const topCat = cats[0] || { category: '-', revenue: 0 };
-      const topPrice = [...prices].sort((a, b) => b.revenue - a.revenue)[0] || { price_band: '-', revenue: 0 };
-      const totalClusterMoney = clusters.reduce((s, c) => s + c.total_monetary, 0) || 1;
-      const high = clusters.find(c => c.name === '高价值用户') || { users: 0, total_monetary: 0 };
-      const risk = clusters.find(c => c.name === '流失风险用户') || { users: 0 };
-      return {
-        topCategory: topCat.category,
-        topCategoryShare: (topCat.revenue / totalRevenue * 100).toFixed(1),
-        topPriceBand: topPrice.price_band,
-        highValueUsers: high.users,
-        highValueShare: (high.total_monetary / totalClusterMoney * 100).toFixed(1),
-        riskUsers: risk.users,
-      };
     },
   },
   methods: {
@@ -96,50 +49,17 @@ const app = createApp({
     async load() {
       try {
         let res = await fetch('/api/dashboard', { cache: 'no-store' });
-        if (res.ok) {
-          this.apiMode = true;
-          this.dashboard = await res.json();
-        } else {
-          this.apiMode = false;
+        if (!res.ok) {
           res = await fetch('./data/dashboard.json', { cache: 'no-store' });
           if (!res.ok) throw new Error(`dashboard.json 加载失败：${res.status}`);
-          this.dashboard = await res.json();
         }
+        this.dashboard = await res.json();
         this.loading = false;
         await nextTick();
         setTimeout(() => this.initCharts(), 60);
       } catch (e) {
         this.error = `加载失败：${e.message}`;
         this.loading = false;
-      }
-    },
-    async askAI() {
-      this.aiLoading = true;
-      this.aiError = '';
-      this.aiAnswer = '';
-      if (!this.apiMode) {
-        const o = this.overview;
-        const high = (this.rfm.clusters || []).find(c => c.name === '高价值用户') || { users: 0 };
-        const risk = (this.rfm.clusters || []).find(c => c.name === '流失风险用户') || { users: 0 };
-        this.aiAnswer = `【静态规则版】当前有 1,000 本图书、100,000 条行为事件，成交额 £${Number(o.total_revenue || 0).toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}；高价值用户 ${high.users} 人，流失风险用户 ${risk.users} 人。建议优先维护高价值用户，并对流失风险用户做召回。\n\n说明：当前页面运行在静态 GitHub Pages 上，未连接 FastAPI 后端；启动 FastAPI 后可调用 /api/ai/insight 使用 LLM 或后端规则版。`;
-        this.aiModeLabel = '静态规则版（未连接 FastAPI）';
-        this.aiLoading = false;
-        return;
-      }
-      try {
-        const res = await fetch('/api/ai/insight', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ question: this.aiQuestion }),
-        });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = await res.json();
-        this.aiAnswer = data.answer;
-        this.aiModeLabel = data.mode === 'llm' ? 'LLM 实时回答' : 'Mock / 规则版解读';
-      } catch (e) {
-        this.aiError = `AI 接口调用失败：${e.message}`;
-      } finally {
-        this.aiLoading = false;
       }
     },
     initCharts() {

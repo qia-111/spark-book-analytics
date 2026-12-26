@@ -22,9 +22,6 @@
         <a href="#category"><span>03</span>品类与价格</a>
         <a href="#users"><span>04</span>用户分群</a>
         <a href="#ranking"><span>05</span>畅销榜</a>
-        <a href="#search"><span>06</span>图书检索</a>
-        <a href="#insights"><span>07</span>分析结论</a>
-        <a href="#ai"><span>08</span>AI 解读</a>
       </nav>
       <div class="side-note">
         <div class="dot"></div>
@@ -68,21 +65,6 @@
               <div class="kpi-label">{{ k.label }}</div>
               <div class="kpi-value">{{ k.value }}</div>
               <div class="kpi-hint">{{ k.hint }}</div>
-            </div>
-          </div>
-          <div class="hero-strip">
-            <div class="hero-copy">
-              <div class="quote-mark">“</div>
-              <p>数据不是目的，<em>看懂用户为什么买</em>才是。</p>
-              <span>从书名、品类、价格到购买频次，把 100,000 条行为事件，变成可以行动的经营判断。</span>
-            </div>
-            <div class="hero-stat">
-              <div class="hero-number">{{ money(overview.total_revenue) }}</div>
-              <div class="hero-label">累计成交金额</div>
-              <div class="hero-split">
-                <span>{{ num(overview.total_orders) }} 笔订单</span>
-                <span>{{ num(overview.total_units) }} 本图书</span>
-              </div>
             </div>
           </div>
         </section>
@@ -183,93 +165,6 @@
                 </tr>
               </tbody>
             </table>
-          </div>
-        </section>
-
-        <section id="search" class="section section--search">
-          <div class="section-head">
-            <div>
-              <div class="section-index">06 / BOOK EXPLORER</div>
-              <h2>翻一翻这 1,000 本书</h2>
-            </div>
-            <div class="section-note">按书名或品类筛选，最多显示 40 条</div>
-          </div>
-          <div class="panel table-panel">
-            <div class="filters">
-              <input v-model.trim="query" placeholder="搜索书名，例如：The / History / Python">
-              <select v-model="categoryFilter">
-                <option value="">全部品类（{{ categories.length }}）</option>
-                <option v-for="c in categories" :key="c" :value="c">{{ c }}</option>
-              </select>
-              <span class="count">{{ filteredBooks.length }} 本匹配</span>
-            </div>
-            <table>
-              <thead><tr><th>ID</th><th>书名</th><th>品类</th><th>价格</th><th>评分</th><th>库存</th><th>价格带</th></tr></thead>
-              <tbody>
-                <tr v-for="b in filteredBooks" :key="b.book_id">
-                  <td>{{ b.book_id }}</td>
-                  <td class="book-title">{{ b.title }}</td>
-                  <td><span class="tag">{{ b.category }}</span></td>
-                  <td>{{ money(b.price_gbp) }}</td>
-                  <td><span class="stars">{{ '★'.repeat(Math.round(b.rating)) }}{{ '☆'.repeat(5 - Math.round(b.rating)) }}</span></td>
-                  <td>{{ b.stock }}</td>
-                  <td>{{ b.price_band }}</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section id="insights" class="section section--insights">
-          <div class="section-head">
-            <div>
-              <div class="section-index">07 / TAKEAWAYS</div>
-              <h2>如果只记住三句话</h2>
-            </div>
-            <div class="section-note">从数据出发，而不是从感觉出发</div>
-          </div>
-          <div class="takeaway-grid">
-            <div class="takeaway">
-              <div class="takeaway-num">01</div>
-              <h3>品类集中度</h3>
-              <p>{{ insights.topCategory }} 贡献了 {{ insights.topCategoryShare }}% 的成交额。资源应该先向头部品类倾斜，但也要防止单一品类依赖。</p>
-            </div>
-            <div class="takeaway">
-              <div class="takeaway-num">02</div>
-              <h3>价格带策略</h3>
-              <p>{{ insights.topPriceBand }} 是收入最高的价格带；高价书贡献收入，但需搭配评分与库存做精细运营。</p>
-            </div>
-            <div class="takeaway">
-              <div class="takeaway-num">03</div>
-              <h3>用户价值</h3>
-              <p>高价值用户 {{ insights.highValueUsers }} 人，贡献 {{ insights.highValueShare }}% 的成交额；流失风险用户 {{ insights.riskUsers }} 人，值得单独召回。</p>
-            </div>
-          </div>
-        </section>
-
-        <section id="ai" class="section section--ai">
-          <div class="section-head">
-            <div>
-              <div class="section-index">08 / AI COPILOT</div>
-              <h2>让 AI 帮你读懂这盘生意</h2>
-            </div>
-            <div class="section-note">FastAPI 后端 · LLM 解读 · 无 Key 时使用规则版</div>
-          </div>
-          <div class="ai-panel">
-            <div class="ai-copy">
-              <div class="ai-badge">POST /api/ai/insight</div>
-              <h3>基于 Spark 聚合结果，生成经营分析建议</h3>
-              <p>问题由 FastAPI 后端接收，后端把销售额、价格带、RFM 分群等摘要交给大模型；未配置 API Key 时自动回退到可复现的规则化解读。</p>
-            </div>
-            <div class="ai-controls">
-              <textarea v-model="aiQuestion" rows="3" placeholder="例如：高价值用户有什么特征？下一步应该优先运营哪个品类？"></textarea>
-              <div class="ai-actions">
-                <button @click="askAI" :disabled="aiLoading">{{ aiLoading ? '生成中…' : '生成 AI 解读' }}</button>
-                <span v-if="aiModeLabel" class="ai-mode">{{ aiModeLabel }}</span>
-              </div>
-              <div v-if="aiError" class="ai-error">{{ aiError }}</div>
-              <div v-if="aiAnswer" class="ai-answer">{{ aiAnswer }}</div>
-            </div>
           </div>
         </section>
 

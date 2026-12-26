@@ -1,6 +1,6 @@
 # Book Pulse · 基于 Spark + FastAPI 的图书销售数据 Web 全栈平台
 
-Web 全栈开发课程设计：从图书元数据抓取、模拟行为事件、Spark 数据仓库与 MLlib 用户分群，到 FastAPI 接口、LLM 数据解读、Vue 前端与公网部署。
+Web 全栈开发课程设计：从图书元数据抓取、模拟行为事件、Spark 数据仓库与 MLlib 用户分群，到 FastAPI 接口、Vue 前端与公网部署。
 
 - 项目主页（GitHub Pages）：**https://qia-111.github.io/spark-book-analytics/**
 - 在线大屏：**https://qia-111.github.io/spark-book-analytics/**
@@ -13,8 +13,7 @@ Web 全栈开发课程设计：从图书元数据抓取、模拟行为事件、S
 - 使用 **PySpark 3.5.3 + Spark SQL** 构建 `ODS → DWD → DWS → ADS` 分层。
 - 使用 **Spark MLlib KMeans** 对用户 R / F / M 特征做 4 类分群，silhouette ≈ **0.5947**。
 - 使用 **Vue 3 + ECharts** 构建前端大屏，部署到 **GitHub Pages**。
-- 使用 **FastAPI** 提供 `/api/dashboard`、`/api/books`、`/api/ai/insight` 接口，并可托管前端。
-- 使用 **DeepSeek 兼容 LLM 接口**生成经营解读；未配置 API Key 时自动回退到规则版 Mock。
+- 使用 **FastAPI** 提供 `/api/dashboard` 接口，并可托管前端。
 
 ## 关键结果
 
@@ -45,7 +44,7 @@ book-analytics/
 │  ├─ jobs/                 5 个 PySpark 作业
 │  ├─ utils/common.py       SparkSession 与路径
 │  └─ run_pipeline.ps1      一键运行
-├─ backend/                 FastAPI 后端：API、静态托管、AI 接口
+├─ backend/                 FastAPI 后端：数据 API 与静态托管
 ├─ web/                     Vue3 + ECharts 源码
 ├─ docs/                    GitHub Pages 部署目录（由 web 复制）
 ├─ report/                  课程设计报告
@@ -84,39 +83,19 @@ python spark/jobs/04_rfm_clusters.py
 python spark/jobs/05_export_dashboard_data.py
 ```
 
-### 3. Spark Standalone 运行证据
-
-除 local[2] 外，项目还在一台机器上启动 Spark standalone Master + 1 个 Worker（2 core、1 GB），验证独立 Executor 调度：
-
-```powershell
-# 具体命令见 spark/README-cluster.md
-$env:SPARK_MASTER = "spark://127.0.0.1:7077"
-$env:SPARK_UI = "1"
-python spark/jobs/03_sales_analysis.py
-```
-
-- Master UI：http://127.0.0.1:8080
-- Worker UI：http://127.0.0.1:8082
-- Application UI：http://127.0.0.1:4050
-- 结果：2 个 Executor、90 个 Task，应用 `app-20261221225931-0000` FINISHED，约 2.2 分钟。
-
-截图位于 `web/screenshots/spark_master.png`、`spark_app.png`、`spark_executors.png`。
-
-### 4. 启动 FastAPI 全栈
+### 3. 启动 FastAPI 后端
 
 ```bash
 pip install -r requirements-web.txt
-set LLM_MOCK=1
 uvicorn backend.main:app --host 127.0.0.1 --port 8000
 # 打开 http://127.0.0.1:8000
 ```
 
-- 页面前端优先请求 `/api/dashboard`，并显示 AI 解读区域。
-- 接口：`/api/health`、`/api/dashboard`、`/api/books`、`/api/ai/insight`。
-- 不配置 API Key 时 AI 自动返回规则版 Mock；配置 `DEEPSEEK_API_KEY` 后调用真实模型。
+- 页面前端优先请求 `/api/dashboard`，静态环境自动回退。
+- 接口：`/api/health`、`/api/dashboard`。
 - Render 蓝本见 `render.yaml`，可一键部署为 Python Web 服务。
 
-### 5. 本地预览静态大屏
+### 4. 本地预览静态大屏
 
 ```bash
 cd web
@@ -124,7 +103,7 @@ python -m http.server 5500
 # 打开 http://127.0.0.1:5500
 ```
 
-### 6. 部署
+### 5. 部署
 
 `docs/` 是 GitHub Pages 的部署目录。把 `web/` 的更新同步到 `docs/`，提交并推送即可：
 

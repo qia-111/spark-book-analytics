@@ -2,7 +2,6 @@
 """Shared paths and Spark session for the book analytics project."""
 from __future__ import annotations
 
-import os
 from pathlib import Path
 
 from pyspark.sql import SparkSession
@@ -15,18 +14,14 @@ WEB_DATA = ROOT / "web" / "public" / "data"
 
 
 def spark_session(app_name: str) -> SparkSession:
-    master = os.getenv("SPARK_MASTER", "local[2]")
-    builder = (
+    spark = (
         SparkSession.builder
-        .master(master)
+        .master("local[2]")
         .appName(app_name)
         .config("spark.sql.shuffle.partitions", "4")
-        .config("spark.ui.enabled", "true" if os.getenv("SPARK_UI") == "1" else "false")
-        .config("spark.ui.port", os.getenv("SPARK_UI_PORT", "4040"))
+        .config("spark.ui.enabled", "false")
         .config("spark.sql.warehouse.dir", str(WAREHOUSE / "spark-warehouse"))
+        .getOrCreate()
     )
-    if master.startswith("spark://"):
-        builder = builder.config("spark.driver.host", "127.0.0.1").config("spark.executor.memory", "700m")
-    spark = builder.getOrCreate()
     spark.sparkContext.setLogLevel("WARN")
     return spark
